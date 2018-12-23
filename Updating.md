@@ -4,7 +4,7 @@ If you want to stay up to date with the latest features and easily update withou
 First, you have to link your Heroku app with your GitHub account
 
 1. Fork the repository if you haven't already
-2. Generate a personal access token by going into your [developer settings](https://github.com/settings/tokens). 
+2. Generate a personal access token with a repo scope by going into your [developer settings](https://github.com/settings/tokens). 
 ![](https://i.imgur.com/gKYjfT9.png)
 3. Go into your Heroku app dashboard > deploy > and click connect to GitHub.
 4. Search for `modmail` and click connect.

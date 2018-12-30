@@ -3,7 +3,7 @@ If you want to stay up to date with the latest features and easily update withou
 ## Setup
 First, you have to link your Heroku app with your GitHub account
 
-1. Fork the repository if you haven't already
+1. Fork the repository if you haven't already.
 2. Go into your Heroku app dashboard > deploy > and click connect to GitHub.
 3. Search for `modmail` and click connect.
 ![](https://i.imgur.com/zHiIeNu.png)

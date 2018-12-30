@@ -27,7 +27,7 @@ You need to make a Heroku account. Make one at [Heroku's Website](https://heroku
 
 You can add the bot to your server with [this tool](https://finitereality.github.io/permissions-calculator/?v=0). Your Client ID is retrived from the [applicatons page](https://discordapp.com/developers/applications/me)
 
-Now you should be done. Go over to discord and try it out! If you have any issues, join the [discord server](https://discord.gg/etJNHCQ). If you use the bot a star on this repository is appreciated!
+Now you should be done. Go over to discord and try it out! If you have any issues, join the [discord server](https://discord.gg/etJNHCQ). **If you use the bot a star on this repository is appreciated!**
 
 **Make sure to give the bot Manage Channels and Manage Messages permissions!**
 

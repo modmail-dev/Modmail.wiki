@@ -9,7 +9,13 @@ You need to make a Heroku account. Make one at [Heroku's Website](https://heroku
 2. Head over to the [applicatons page](https://discordapp.com/developers/applications/me).
 3. Click “new application”. Give it a name, picture and description.
 4. Click “Create Bot User” and click “Yes, Do It!” when the dialog pops up.
-5. Copy down the bot token. This is what is used to login to your bot and will be used at Step 8, or 11 if you are setting up on your PC. [Here's a GIF to explain the first 5 steps](https://i.imgur.com/Y2ouW7I.gif)
+5. Copy down the bot token. This is what is used to login to your bot and will be used at Step 3, or 11 if you are setting up on your PC. [Here's a GIF to explain the first 5 steps](https://i.imgur.com/Y2ouW7I.gif)
+
+### Getting the Mod Mail API Token
+This been made mandatory since v2.0.0 and is required if you wish to update from v1.x to v2.0
+
+1. Go to our website and login via Github, click [here](https://modmail.tk/login). If you are worried about security and what we will do with your token, you may read the bottom of this page.
+2. Copy down the API token. This is what is used to interact with our server-side API for features such as logs and auto-updating. This is what is used at Step 4.
 
 ### Deploying the bot
 [![Deploy](https://www.herokucdn.com/deploy/button.png)](https://heroku.com/deploy)
@@ -17,6 +23,7 @@ You need to make a Heroku account. Make one at [Heroku's Website](https://heroku
 1. Click the button above
 2. Input a name of your choosing for your app, the heroku app name is not important.
 3. Input your bot token into the `TOKEN` field.
+4. Input your API token into the `MODMAIL_API_TOKEN` field.
 4. Put the [ID of your Server](https://support.discordapp.com/hc/en-us/articles/206346498-Where-can-I-find-my-User-Server-Message-ID-) into the `GUILD_ID` field.
 5. Put the command prefix you want in the `PREFIX` field. e.g `?` The default prefix is `m.`
 6. Click the `deploy app` button and wait for it to finish.
@@ -32,6 +39,8 @@ Now you should be done. Go over to discord and try it out! If you have any issue
 **Make sure to give the bot Manage Channels and Manage Messages permissions!**
 
 # Self-Hosting on your own PC or VPS
+**This is highly discouraged and we will not help you along the way. Please use the Heroku method**
+
 ### Installing Python
 
 This is a bot written in the python programming language. So if you don't already have python correctly installed, you must [install it](http://www.ics.uci.edu/~pattis/common/handouts/pythoneclipsejava/python.html).
@@ -50,5 +59,35 @@ Now that you have python installed, you are good to go. Follow the steps below f
 8. Run the bot with `python bot.py` or on mac or linux `python3.6 bot.py`
 9. Enter your token and server ID in the wizard.
 10. Once the bot is online in your server, do `[your prefix]setup` and you are good to go!
-You can add the bot to your server with [this tool](https://finitereality.github.io/permissions-calculator/?v=0). Your Client ID is retrived from the [applicatons page](https://discordapp.com/developers/applications/me)
+You can add the bot to your server with [this tool](https://finitereality.github.io/permissions-calculator/?v=0). Your Client ID is retrieved from the [applicatons page](https://discordapp.com/developers/applications/me)
 
+## Transparency
+
+Your Modmail API Token provides us with the following information:
+
+- Your Github Access Token on the `public_repo` scope: Quoted directly from the [Github Developer Site](https://developer.github.com/apps/building-oauth-apps/understanding-scopes-for-oauth-apps/):
+```
+Grants read/write access to code, commit statuses, collaborators, and deployment statuses for public repositories and organizations. Also required for starring public repositories.
+```
+- We use this token to allow you to automatically update the repository.
+- The Client side code to interact with the API is opensource, [take a look](https://github.com/kyb3r/modmail/blob/master/utils/api.py#L62).
+- Our API Server code is opensource, [take a look](https://github.com/kyb3r/webserver).
+- We store your token and other associated data in a [cloud hosted MongoDB](https://www.mongodb.com/cloud) database.
+- The MongoDB URI is not public.
+- The following data is associated to your API Token:
+  - Modmail thread logs
+  - Github token
+  - Github username
+  - Config Data (in the future)
+  - Metadata (in the future)
+
+### Security Issues
+We take security very seriously. Please use the right avenues as stated below to report any security issues. For important updates, remember to [join our discord server](https://discord.gg/etJNHCQ)
+
+- If you have found a security issue, you can create a [Github issue](https://github.com/kyb3r/modmail/issues/new) and we will take a look at it.
+- If the issue is too dangerous and you are afraid that other people might abuse the bug, DM Mod Mail on the [Code Grok](https://discord.gg/etJNHCQ) discord server.
+- If you wish for us to delete all data associated with your API token and Github token, DM Mod Mail on the [Code Grok](https://discord.gg/etJNHCQ) discord server.
+- If you wish to view all data associated with your API token and Github token, DM Mod Mail on the [Code Grok](https://discord.gg/etJNHCQ) discord server.
+- If Mod Mail is down, you can DM `Kyber#6969` or `4JR#4895`.
+
+Other than that, enjoy the bot!

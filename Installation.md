@@ -73,6 +73,7 @@ Grants read/write access to code, commit statuses, collaborators, and deployment
 - The Client side code to interact with the API is opensource, [take a look](https://github.com/kyb3r/modmail/blob/master/utils/api.py#L62).
 - Our API Server code is opensource, [take a look](https://github.com/kyb3r/webserver).
 - We store your token and other associated data in a [cloud hosted MongoDB](https://www.mongodb.com/cloud) database.
+- We do not use your API Token anywhere else that is not opensource.
 - The MongoDB URI is not public.
 - The following data is associated to your API Token:
   - Modmail thread logs

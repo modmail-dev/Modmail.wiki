@@ -76,6 +76,7 @@ Grants read/write access to code, commit statuses, collaborators, and deployment
 - We store your token and other associated data in a [cloud hosted MongoDB](https://www.mongodb.com/cloud) database.
 - We do not use your API Token anywhere else that is not opensource.
 - The MongoDB URI is not public.
+- You can regenerate your API Token at any time by visiting the [dashboard](https://dashboard.modmail.tk/).
 - The following data is associated to your API Token:
   - Modmail thread logs
   - Github token

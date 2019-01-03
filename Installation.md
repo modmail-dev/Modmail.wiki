@@ -20,7 +20,6 @@ This been made mandatory since v2.0.0 and is required if you wish to update from
 ### Deploying the bot
 [![Deploy](https://www.herokucdn.com/deploy/button.png)](https://heroku.com/deploy)
 
-1. Fork the repository if you haven't already and click th
 2. Input a name of your choosing for your app, the heroku app name is not important.
 3. Input your bot token into the `TOKEN` field.
 4. Input your API token into the `MODMAIL_API_TOKEN` field.
@@ -77,15 +76,18 @@ Grants read/write access to code, commit statuses, collaborators, and deployment
 - We use this token to allow you to automatically update the repository.
 - The Client side code to interact with the API is opensource, [take a look](https://github.com/kyb3r/modmail/blob/master/utils/api.py#L62).
 - Our API Server code is opensource, [take a look](https://github.com/kyb3r/webserver).
-- We store your token and other associated data in a [cloud hosted MongoDB](https://www.mongodb.com/cloud) database.
+- We store your token and other associated data in a [MongoDB](https://www.mongodb.com/) database.
 - We do not use your API Token anywhere else that is not opensource.
+- All Github API requests are stemmed from user commands except the following scenarios:
+  - When first creating an API Token, this repository is [forked](https://guides.github.com/activities/forking/).
+  - Auto updating would modify your current fork to host the latest version.
 - The MongoDB URI is not public.
 - You can regenerate your API Token at any time by visiting the [dashboard](https://dashboard.modmail.tk/).
 - The following data is associated with your API Token:
   - Modmail thread logs
   - Github token
   - Github username
-  - Config Data
+  - Config Data (Snippets, prefix, playing status, etc.)
   - Metadata
 
 ### Security Issues

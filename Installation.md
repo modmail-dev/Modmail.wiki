@@ -1,5 +1,3 @@
-# Warning - You might be seeing wrong instructions
-This page has been updated in advance for [Modmail v2.0](https://github.com/kyb3r/modmail/pull/82). Check the instructions for v1.x (the current live version) [here](https://github.com/kyb3r/modmail/wiki/Installation/a0b4e1379187348679702d96e101d8e003213ba5).
 
 # Heroku Installation
 ### Heroku Account

@@ -70,7 +70,7 @@ Now that you have python installed, you are good to go. Follow the steps below f
 You can add the bot to your server with [this tool](https://finitereality.github.io/permissions-calculator/?v=0). Your Client ID is retrieved from the [applicatons page](https://discordapp.com/developers/applications/me)
 
 ## Transparency
-__THIS ONLY APPLIES TO Modmail v2.0.0 AND ABOVE. ANYTHING BELOW THAT DOES NOT MAKE USE OF A MODMAIL API TOKEN. v1.5.x makes use of Github OAuth for updating and has terms similar to this. You can DM Modmail to clarify if needed.__
+__This only applies to Modmail v2.0.0 and above. Anything below that does not make use of a Modmail API token. You can DM Modmail to clarify if needed.__
 
 Your Modmail API Token provides us with the following information:
 
@@ -85,7 +85,7 @@ Grants read/write access to code, commit statuses, collaborators, and deployment
 - We do not use your API Token anywhere else that is not opensource.
 - All Github API requests are stemmed from user commands except the following scenarios:
   - When first creating an API Token, this repository is [forked](https://guides.github.com/activities/forking/).
-  - Auto updating would modify your current fork to host the latest version.
+  - Auto-updating would modify your current fork to host the latest version.
 - The MongoDB URI is not public.
 - You can regenerate your API Token at any time by visiting the [dashboard](https://dashboard.modmail.tk/).
 - The following data is associated with your API Token:

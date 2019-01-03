@@ -20,17 +20,21 @@ This been made mandatory since v2.0.0 and is required if you wish to update from
 ### Deploying the bot
 [![Deploy](https://www.herokucdn.com/deploy/button.png)](https://heroku.com/deploy)
 
-1. Click the button above
+1. Fork the repository if you haven't already and click th
 2. Input a name of your choosing for your app, the heroku app name is not important.
 3. Input your bot token into the `TOKEN` field.
 4. Input your API token into the `MODMAIL_API_TOKEN` field.
 4. Put the [ID of your Server](https://support.discordapp.com/hc/en-us/articles/206346498-Where-can-I-find-my-User-Server-Message-ID-) into the `GUILD_ID` field.
-5. Put the command prefix you want in the `PREFIX` field. e.g `?` The default prefix is `m.`
+5. Put the command prefix you want in the `PREFIX` field. e.g `!` The default prefix is `?`
 6. Click the `deploy app` button and wait for it to finish.
-7. Click `manage app` and go into the `resources` tab.
-8. Now turn on the worker by clicking the pencil icon.
-9. If you want, you can go over and check the application logs to see if everything is running smoothly.
-10. Once the bot is online in your server, do `[your prefix]setup` and you are good to go!
+7. Go into your Heroku app dashboard > deploy > and click connect to GitHub.
+8. Search for `modmail` and click connect.
+![](https://i.imgur.com/zHiIeNu.png)
+9. Click `enable automatic deploys`
+10. Click `manage app` and go into the `resources` tab.
+11. Now turn on the worker by clicking the pencil icon.
+12. If you want, you can go over and check the application logs to see if everything is running smoothly.
+13. Once the bot is online in your server, do `[your prefix]setup` and you are good to go!
 
 You can add the bot to your server with [this tool](https://finitereality.github.io/permissions-calculator/?v=0). Your Client ID is retrived from the [applicatons page](https://discordapp.com/developers/applications/me)
 
@@ -39,7 +43,7 @@ Now you should be done. Go over to discord and try it out! If you have any issue
 **Make sure to give the bot Manage Channels and Manage Messages permissions!**
 
 # Self-Hosting on your own PC or VPS
-**This is highly discouraged and we will not help you along the way. Please use the Heroku method**
+**This is discouraged if you don't know what you are doing and we will not help you along the way. Please use the Heroku method** 
 
 ### Installing Python
 
@@ -77,12 +81,12 @@ Grants read/write access to code, commit statuses, collaborators, and deployment
 - We do not use your API Token anywhere else that is not opensource.
 - The MongoDB URI is not public.
 - You can regenerate your API Token at any time by visiting the [dashboard](https://dashboard.modmail.tk/).
-- The following data is associated to your API Token:
+- The following data is associated with your API Token:
   - Modmail thread logs
   - Github token
   - Github username
-  - Config Data (in the future)
-  - Metadata (in the future)
+  - Config Data
+  - Metadata
 
 ### Security Issues
 We take security very seriously. Please use the right avenues as stated below to report any security issues. For important updates, remember to [join our discord server](https://discord.gg/etJNHCQ)

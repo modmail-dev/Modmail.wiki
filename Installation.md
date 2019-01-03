@@ -47,7 +47,7 @@ Now you should be done. Go over to discord and try it out! If you have any issue
 **Make sure to give the bot Manage Channels and Manage Messages permissions!**
 
 # Self-Hosting on your own PC or VPS
-**This is discouraged if you don't know what you are doing and we will not help you along the way. Please use the Heroku method** 
+*This is discouraged if you don't know what you are doing and we will not help you along the way. Use the Heroku method instead, as commands such as `update` and auto-update functionality will only work with it.*
 
 ### Installing Python
 

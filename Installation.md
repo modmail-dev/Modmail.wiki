@@ -23,11 +23,11 @@ This been made mandatory since v2.0.0 and is required if you wish to update from
 ### Deploying the bot
 [![Deploy](https://www.herokucdn.com/deploy/button.png)](https://heroku.com/deploy)
 
-2. Input a name of your choosing for your app, the heroku app name is not important.
-3. Input your bot token into the `TOKEN` field.
-4. Input your API token into the `MODMAIL_API_TOKEN` field.
+1. Input a name of your choosing for your app, the heroku app name is not important.
+2. Input your bot token into the `TOKEN` field.
+3. Input your API token into the `MODMAIL_API_TOKEN` field.
 4. Put the [ID of your Server](https://support.discordapp.com/hc/en-us/articles/206346498-Where-can-I-find-my-User-Server-Message-ID-) into the `GUILD_ID` field.
-5. Put the command prefix you want in the `PREFIX` field. e.g `!` The default prefix is `?`
+5. Put your own ID in the `OWNERS` field.
 6. Click the `deploy app` button and wait for it to finish.
 7. Go into your Heroku app dashboard > deploy > and click connect to GitHub.
 8. Search for `modmail` and click connect. Note: it should say your GitHub name instead of `kyb3r`.

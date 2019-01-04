@@ -30,7 +30,7 @@ This been made mandatory since v2.0.0 and is required if you wish to update from
 5. Put the command prefix you want in the `PREFIX` field. e.g `!` The default prefix is `?`
 6. Click the `deploy app` button and wait for it to finish.
 7. Go into your Heroku app dashboard > deploy > and click connect to GitHub.
-8. Search for `modmail` and click connect.
+8. Search for `modmail` and click connect. Note: it should say your GitHub name instead of `kyb3r`.
 ![](https://i.imgur.com/zHiIeNu.png)
 9. Click `enable automatic deploys`
 10. Click `manage app` and go into the `resources` tab.

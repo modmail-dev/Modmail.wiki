@@ -47,25 +47,6 @@ Now you should be done. Go over to discord and try it out! If you have any issue
 # Self-Hosting on your own PC or VPS
 *This is discouraged if you don't know what you are doing and we will not help you along the way. Use the Heroku method instead, as commands such as `update` and auto-update functionality will only work with it.*
 
-### Installing Python
-
-This is a bot written in the python programming language. So if you don't already have python correctly installed, you must [install it](http://www.ics.uci.edu/~pattis/common/handouts/pythoneclipsejava/python.html).
-
-### Installing the Bot
-
-Now that you have python installed, you are good to go. Follow the steps below for a successful installation.
-
-1. Look at [Steps 1 to 5 of Setting up on Heroku](https://github.com/kyb3r/modmail/blob/master/README.md#setting-it-up)
-2. Download the bot from the [github page](https://github.com/kyb3r/modmail/archive/master.zip) or clone with git.
-3. Extract the zip file to the desktop or wherever you want.
-4. Open your terminal or cmd.
-5. Navigate to the bot folder. i.e `cd desktop/modmail-master`
-6. Install all the requirements: `pip3 install -r requirements.txt`
-7. Create a config.json file and fill it out with the stuff found in the `config.json.example` file.
-8. Run the bot with `python bot.py` or on mac or linux `python3.6 bot.py`
-9. Enter your token and server ID in the wizard.
-10. Once the bot is online in your server, do `[your prefix]setup` and you are good to go!
-You can add the bot to your server with [this tool](https://finitereality.github.io/permissions-calculator/?v=0). Your Client ID is retrieved from the [applicatons page](https://discordapp.com/developers/applications/me)
 
 ## Transparency
 __This only applies to Modmail v2.0.0 and above. Anything below that does not make use of a Modmail API token. You can DM Modmail to clarify if needed.__

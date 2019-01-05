@@ -48,7 +48,7 @@ Now you should be done. Go over to discord and try it out! If you have any issue
 *This is discouraged if you don't know what you are doing and we will not help you along the way. Use the Heroku method instead, as commands such as `update` and auto-update functionality will only work with it.*
 
 
-## Transparency
+### Transparency
 __This only applies to Modmail v2.0.0 and above. Anything below that does not make use of a Modmail API token. You can DM Modmail to clarify if needed.__
 
 Your Modmail API Token provides us with the following information:

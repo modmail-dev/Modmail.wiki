@@ -63,7 +63,6 @@ Grants read/write access to code, commit statuses, collaborators, and deployment
 - We store your token and other associated data in a [MongoDB](https://www.mongodb.com/) database.
 - We do not use your API Token anywhere else that is not opensource.
 - All Github API requests are stemmed from user commands except the following scenarios:
-  - When first creating an API Token, this repository is [forked](https://guides.github.com/activities/forking/).
   - Auto-updating would modify your current fork to host the latest version.
 - The MongoDB URI is not public.
 - You can regenerate your API Token at any time by visiting the [dashboard](https://dashboard.modmail.tk/).
@@ -72,7 +71,7 @@ Grants read/write access to code, commit statuses, collaborators, and deployment
   - Github token
   - Github username
   - Config Data (Snippets, prefix, playing status, etc.)
-  - Metadata
+  - Metadata (ping, member count, etc)
 
 ### Security Issues
 We take security very seriously. Please use the right avenues as stated below to report any security issues. For important updates, remember to [join our discord server](https://discord.gg/etJNHCQ)

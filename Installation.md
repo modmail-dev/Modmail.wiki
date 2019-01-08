@@ -2,7 +2,7 @@
 # Heroku Installation
 ### Heroku Account
 
-You need to make a Heroku account. Make one at [Heroku's Website](https://heroku.com/) and then follow the steps below:
+You need to make a Heroku account. Make one at [Heroku's Website](https://heroku.com/) and then follow the steps below or **[watch the video tutorial](https://youtu.be/TH_1QfKUl_k)**:
 
 ### Creating a bot account
 

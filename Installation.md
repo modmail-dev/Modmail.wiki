@@ -49,7 +49,6 @@ Now you should be done. Go over to discord and try it out! If you have any issue
 
 
 # Transparency
-__This only applies to Modmail v2.0.0 and above. Anything below that does not make use of a Modmail API token. You can DM Modmail to clarify if needed.__
 
 Your Modmail API Token provides us with the following information:
 

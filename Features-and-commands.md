@@ -23,7 +23,7 @@
 | status        | Set a custom playing status for the bot.                   |
 | status        | Set a custom playing status for the bot.                   |
 | blocked emoji | Emoji displayed when the User is blocked.                  |
-| sent emoji    | Changes the currently used emoji.                          |
+| sent emoji    | Emoji displayed when the User can send messages.           |
 
 ### Utility commands
 | Name        | Command                                                    |

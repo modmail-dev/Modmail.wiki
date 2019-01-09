@@ -3,25 +3,27 @@
 
 ### Modmail related 
 
-| Name         | Command                                                    |
-|--------------|------------------------------------------------------------|
-| setup        | Sets up a server for modmail                               |
-| reply        | Reply to users using this command.                         |
-| edit         | Edit a message that was sent using the reply command.      |
-| contact      | Create a thread with a specified member.                   |
-| close        | Close the current thread.                                  |
-| move         | Moves the thread channel to a specified category           |
-| logs         | Shows a list of previous modmail thread logs of a member.  |
-| block        | Block a user from using modmail.                           |
-| blocked      | Returns a list of blocked users                            |
-| unblock      | Unblocks a user from using modmail.                        |
-| nsfw         | Flags a modmail thread as nsfw.                            |
-| snippets     | Returns a list of snippets that are currently set.         |
-| snippets del | Removes a snippet from the bot config.                     |
-| snippets add | Add a snippet to the bot config.                           |
-| mention      | Changes what the bot mentions at the start of each thread. |
-| status       | Set a custom playing status for the bot.                   |
-
+| Name          | Command                                                    |
+|---------------|------------------------------------------------------------|
+| setup         | Sets up a server for modmail                               |
+| reply         | Reply to users using this command.                         |
+| edit          | Edit a message that was sent using the reply command.      |
+| contact       | Create a thread with a specified member.                   |
+| close         | Close the current thread.                                  |
+| move          | Moves the thread channel to a specified category           |
+| logs          | Shows a list of previous modmail thread logs of a member.  |
+| block         | Block a user from using modmail.                           |
+| blocked       | Returns a list of blocked users                            |
+| unblock       | Unblocks a user from using modmail.                        |
+| nsfw          | Flags a modmail thread as nsfw.                            |
+| snippets      | Returns a list of snippets that are currently set.         |
+| snippets del  | Removes a snippet from the bot config.                     |
+| snippets add  | Add a snippet to the bot config.                           |
+| mention       | Changes what the bot mentions at the start of each thread. |
+| status        | Set a custom playing status for the bot.                   |
+| status        | Set a custom playing status for the bot.                   |
+| blocked emoji | Blocks an emoji from being used.                           |
+| sent emoji    | Changes the currently used emoji.                          |
 
 ### Utility commands
 | Name        | Command                                                    |
@@ -41,7 +43,7 @@
 | config      | Manually change configuration for the bot.                 |
 | config del  | Sets a specifiied key from the config to nothing.          |
 | config get  | Shows the config variables that are currently set.         |
-| config set  | Sets a configuration variable and it's value.             |
+| config set  | Sets a configuration variable and it's value.              |
 | changelog   | Returns a list of recent changes made to the bot.          |
 
 ## Features

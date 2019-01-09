@@ -21,9 +21,7 @@
 | snippets add  | Add a snippet to the bot config.                           |
 | mention       | Changes what the bot mentions at the start of each thread. |
 | status        | Set a custom playing status for the bot.                   |
-| status        | Set a custom playing status for the bot.                   |
-| blocked emoji | Emoji displayed when the User is blocked.                  |
-| sent emoji    | Emoji displayed when the User can send messages.           |
+
 
 ### Utility commands
 | Name        | Command                                                    |
@@ -58,7 +56,7 @@ If you want the bot to mention a specific role instead of `@here`, use the `ment
 If you want the bot to use a specific emoji instead of ✅, use the `sent_emoji`  command. Blocked recipients will be displayed as 🚫. Can be changed with `blocked_emoji` command.
 
 ### Delete Linked Messages
-Did you accidentally send something you didnt mean to with the `reply` command? Dont fret, if you delete the original message on your side, this bot automatically deletes the corresponding message that was sent to the recipient of the thread! This also works with message edits in reverse.
+Did you accidentally send something you didn't mean to with the `reply` command? Don't fret, if you delete the original message on your side, this bot automatically deletes the corresponding message that was sent to the recipient of the thread! This also works with message edits in reverse.
 
 ### Thread Logs
 Thread conversations are automatically logged and a log link (logs.modmail.tk) is provided with each thread.

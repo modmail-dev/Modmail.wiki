@@ -22,7 +22,7 @@
 | mention       | Changes what the bot mentions at the start of each thread. |
 | status        | Set a custom playing status for the bot.                   |
 | status        | Set a custom playing status for the bot.                   |
-| blocked emoji | Blocks an emoji from being used.                           |
+| blocked emoji | Emoji displayed when the User is blocked.                  |
 | sent emoji    | Changes the currently used emoji.                          |
 
 ### Utility commands
@@ -55,7 +55,7 @@ Snippets are shortcuts for predefined messages that you can send. Add and remove
 If you want the bot to mention a specific role instead of `@here`, use the `mention` command.
 
 ### Custom Emojis
-If you want the bot to use a specific emoji instead of ✅, use the `sent_emoji`  command. You can block emojis from being used with the `config set blocked_emoji` defaulting back to ✅.
+If you want the bot to use a specific emoji instead of ✅, use the `sent_emoji`  command. Blocked recipients will be displayed as 🚫. Can be changed with `blocked_emoji` command.
 
 ### Delete Linked Messages
 Did you accidentally send something you didnt mean to with the `reply` command? Dont fret, if you delete the original message on your side, this bot automatically deletes the corresponding message that was sent to the recipient of the thread! This also works with message edits in reverse.

@@ -53,7 +53,7 @@ Snippets are shortcuts for predefined messages that you can send. Add and remove
 If you want the bot to mention a specific role instead of `@here`, use the `mention` command.
 
 ### Custom Emojis
-If you want the bot to use a specific emoji instead of ✅, use the `sent_emoji`  command. Blocked recipients will be displayed as 🚫. Can be changed with `blocked_emoji` command.
+If you want the bot to use a specific emoji instead of ✅, use the `sent_emoji`  config var. Blocked recipients will be displayed as 🚫. Can be changed with `blocked_emoji` config var.
 
 ### Delete Linked Messages
 Did you accidentally send something you didn't mean to with the `reply` command? Don't fret, if you delete the original message on your side, this bot automatically deletes the corresponding message that was sent to the recipient of the thread! This also works with message edits in reverse.

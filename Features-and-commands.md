@@ -18,6 +18,8 @@
 | nsfw     | Flags a modmail thread as nsfw.                            |
 | snippets | Returns a list of snippets that are currently set.         |
 | mention  | Changes what the bot mentions at the start of each thread. |
+| status   | Set a custom playing status for the bot.                   |
+
 
 ### Utility commands
 | Name        | Command                                                    |
@@ -35,6 +37,9 @@
 | ping        | Pong! Returns your websocket latency.                      |
 | eval        | Evaluates python code (Bot owner only)                     |
 | config      | Manually change configuration for the bot.                 |
+| config del  | Sets a specifiied key from the config to nothing.          |
+| config get  | Shows the config variables that are currently set.         |
+| config set  | Sets a configuration variable and it's value .             |
 | changelog   | Returns a list of recent changes made to the bot.          |
 
 ## Features

@@ -20,18 +20,19 @@
 | mention  | Changes what the bot mentions at the start of each thread. |
 
 ### Utility commands
-| Name     | Command                                                    |
-|----------|------------------------------------------------------------|
-| help     | Shows the help message.                                    |
-| update   | Checks for new versions and updates the bot                |
-| github   | Shows the github user your modmail api token is linked to. |
-| prefix   | Changes the prefix for the bot.                            |
-| alias    | Returns a list of aliases that are currently set.          |
-| about    | Shows information about the bot.                           |
-| status   | Set a custom playing status for the bot.                   |
-| ping     | Pong! Returns your websocket latency.                      |
-| eval     | Evaluates python code (Bot owner only)                     |
-| config   | Manually change configuration for the bot.                 |
+| Name        | Command                                                    |
+|-------------|------------------------------------------------------------|
+| help        | Shows the help message.                                    |
+| update      | Checks for new versions and updates the bot                |
+| github      | Shows the github user your modmail api token is linked to. |
+| prefix      | Changes the prefix for the bot.                            |
+| alias       | Returns a list of aliases that are currently set.          |
+| about       | Shows information about the bot.                           |
+| status      | Set a custom playing status for the bot.                   |
+| ping        | Pong! Returns your websocket latency.                      |
+| eval        | Evaluates python code (Bot owner only)                     |
+| config      | Manually change configuration for the bot.                 |
+| changelog   | Returns a list of recent changes made to the bot.          |
 
 ## Features
 

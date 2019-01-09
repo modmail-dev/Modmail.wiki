@@ -18,7 +18,6 @@
 | nsfw     | Flags a modmail thread as nsfw.                            |
 | snippets | Returns a list of snippets that are currently set.         |
 | mention  | Changes what the bot mentions at the start of each thread. |
-| mention  | Changes what the bot mentions at the start of each thread. |
 
 ### Utility commands
 | Name        | Command                                                    |

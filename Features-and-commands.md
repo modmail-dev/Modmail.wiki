@@ -18,15 +18,18 @@
 | nsfw     | Flags a modmail thread as nsfw.                            |
 | snippets | Returns a list of snippets that are currently set.         |
 | mention  | Changes what the bot mentions at the start of each thread. |
+| mention  | Changes what the bot mentions at the start of each thread. |
 
 ### Utility commands
 | Name        | Command                                                    |
 |-------------|------------------------------------------------------------|
 | help        | Shows the help message.                                    |
-| update      | Checks for new versions and updates the bot                |
+| update      | Checks for new versions and updates the bot.               |
 | github      | Shows the github user your modmail api token is linked to. |
 | prefix      | Changes the prefix for the bot.                            |
 | alias       | Returns a list of aliases that are currently set.          |
+| alias del   | Removes an alias from the bot config.                      |
+| alias add   | Adds an alias to the bot config.                           |
 | about       | Shows information about the bot.                           |
 | status      | Set a custom playing status for the bot.                   |
 | ping        | Pong! Returns your websocket latency.                      |

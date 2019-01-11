@@ -3,7 +3,7 @@
 
 ### Modmail related 
 
-| Name         | Command                                                    |
+| Command Name         | Description                                                    |
 |--------------|------------------------------------------------------------|
 | setup        | Sets up a server for modmail                               |
 | reply        | Reply to users using this command.                         |
@@ -20,21 +20,9 @@
 | snippets del | Removes a snippet from the bot config.                     |
 | snippets add | Add a snippet to the bot config.                           |
 
-### Config vars
-
-| Name                | Command                                                    |
-|---------------------|------------------------------------------------------------|
-| prefix              | Changes the prefix for the bot.                            |
-| mention             | Changes what the bot mentions at the start of each thread. |
-| status              | Set a custom playing status for the bot.                   |
-| disable autoupdates | Disables automated updates.                                |
-| log channel id      | Sets the channel logs are located in.                      |
-| main category id    | Defines category that spawns new threads.                  |
-| sent Emoji          | Changes the sent emoji.                                    |
-| blocked emoji       | Changes the blocked emoji.                                 |
-
 ### Utility commands
-| Name             | Command                                                    |
+
+| Command Name             | Description                                                    |
 |------------------|------------------------------------------------------------|
 | help             | Shows the help message.                                    |
 | update           | Checks for new versions and updates the bot.               |
@@ -52,6 +40,21 @@
 | config get       | Shows the config variables that are currently set.         |
 | config set       | Sets a configuration variable and it's value.              |
 | changelog        | Returns a list of recent changes made to the bot.          |
+
+### Config vars
+These are currently all the valid configuration variables you can change with the `config set` command.
+
+| Name                | Description                                                    |
+|---------------------|------------------------------------------------------------|
+| prefix              | The prefix that the bot has                            |
+| mention             | What the bot mentions at the start of each thread. |
+| status              | Set a custom playing status for the bot.                   |
+| disable_autoupdates | Disables automated updates.                                |
+| log_channel_id      | Sets the channel logs are located in.                      |
+| main_category_id    | Defines category that spawns new threads.                  |
+| sent_emoji          | Changes the sent emoji.                                    |
+| blocked_emoji       | Changes the blocked emoji.                                 |
+
 
 ## Features
 

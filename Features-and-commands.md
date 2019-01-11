@@ -43,8 +43,8 @@
 | config get       | Shows the config variables that are currently set.         |
 | config set       | Sets a configuration variable and it's value.              |
 | changelog        | Returns a list of recent changes made to the bot.          |
-| log channel ID   | Sets the channel logs are located in.                      |
-| main category ID | Defines category that spawns new threads.  .               |
+| log channel id   | Sets the channel logs are located in.                      |
+| main category id | Defines category that spawns new threads.  .               |
 | sent Emoji       | Changes the sent emoji.                                    |
 | blocked emoji    | Changes the blocked emoji.                                 |
 

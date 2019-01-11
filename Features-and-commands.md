@@ -45,7 +45,7 @@
 | changelog        | Returns a list of recent changes made to the bot.          |
 | log channel ID   | Sets the channel logs are located in.                      |
 | main category ID | Defines category that spawns new threads.  .               |
-| Sent Emoji       | Changes the sent emoji.                                    |
+| sent Emoji       | Changes the sent emoji.                                    |
 | blocked emoji    | Changes the blocked emoji.                                 |
 
 ## Features

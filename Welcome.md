@@ -1,0 +1,1 @@
+Hello and welcome to Modmail this is a helping bot for users if they need help. On the sidebar you can see the places where you can see all of the commands and installation of the bot.

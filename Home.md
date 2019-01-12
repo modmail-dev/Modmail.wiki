@@ -8,6 +8,8 @@ In the sidebar to your right, you will find how-to instructions and a detailed l
 
 # Use Cases
 
-There are a plethora of situations Modmail comes in handy. You can use it for example as a glorified heartache box when a user had a bad day and wants to talk about it or as a report system without airing any dirty laundry openly. Modmail can be a simple, but efficient tool to gather feedback and request new features without having to spam one specific person which in return means chances are less likely that something will be overlooked. You could also use it as an inbox for entries in your giveaways or other organisational purposes.
+There are a plethora of situations Modmail comes in handy. 
+
+You can use it for example as a glorified heartache box when a user had a bad day and wants to talk about it or as a report system without airing any dirty laundry openly. Modmail can be a simple, but efficient tool to gather feedback and request new features without having to spam one specific person which in return means chances are less likely that something will be overlooked. You could also use it as an inbox for entries in your giveaways or other organisational purposes.
 
 However what you **shouldn't** use Modmail for is to to harass or spam people, because there is no anonymity on your end. The discords rules, common sense and netiquette still apply.

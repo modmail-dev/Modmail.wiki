@@ -3,26 +3,27 @@
 
 ### Modmail related 
 
-| Command Name         | Description                                                    |
-|--------------|------------------------------------------------------------|
-| setup        | Sets up a server for modmail                               |
-| reply        | Reply to users using this command.                         |
-| edit         | Edit a message that was sent using the reply command.      |
-| contact      | Create a thread with a specified member.                   |
-| close        | Close the current thread.                                  |
-| move         | Moves the thread channel to a specified category           |
-| logs         | Shows a list of previous modmail thread logs of a member.  |
-| block        | Block a user from using modmail.                           |
-| blocked      | Returns a list of blocked users                            |
-| unblock      | Unblocks a user from using modmail.                        |
-| nsfw         | Flags a modmail thread as nsfw.                            |
-| snippets     | Returns a list of snippets that are currently set.         |
-| snippets del | Removes a snippet from the bot config.                     |
-| snippets add | Add a snippet to the bot config.                           |
+| Command Name         | Description                                          |
+|----------------|------------------------------------------------------------|
+| setup          | Sets up a server for modmail                               |
+| reply          | Reply to users using this command.                         |
+| edit           | Edit a message that was sent using the reply command.      |
+| contact        | Create a thread with a specified member.                   |
+| close          | Close the current thread.                                  |
+| close silently | Closes the current thread silently without mention.        |
+| move           | Moves the thread channel to a specified category           |
+| logs           | Shows a list of previous modmail thread logs of a member.  |
+| block          | Block a user from using modmail.                           |
+| blocked        | Returns a list of blocked users                            |
+| unblock        | Unblocks a user from using modmail.                        |
+| nsfw           | Flags a modmail thread as nsfw.                            |
+| snippets       | Returns a list of snippets that are currently set.         |
+| snippets del   | Removes a snippet from the bot config.                     |
+| snippets add   | Add a snippet to the bot config.                           |
 
 ### Utility commands
 
-| Command Name             | Description                                                    |
+| Command Name             | Description                                        |
 |------------------|------------------------------------------------------------|
 | help             | Shows the help message.                                    |
 | update           | Checks for new versions and updates the bot.               |
@@ -40,14 +41,17 @@
 | config get       | Shows the config variables that are currently set.         |
 | config set       | Sets a configuration variable and it's value.              |
 | changelog        | Returns a list of recent changes made to the bot.          |
+| notify [role]    | Pings once when a new reply in the thread has been sent.   |
+| sub [role]       | Pings for every new message until you unsubscribe.         |
+| unsub [role]     | Removes you from the notification list.                    |
 
 ### Config vars
 These are currently all the valid configuration variables you can change with the `config set` command.
 
-| Name                | Description                                                    |
+| Name                | Description                                                |
 |---------------------|------------------------------------------------------------|
-| prefix              | The prefix that the bot has                            |
-| mention             | What the bot mentions at the start of each thread. |
+| prefix              | The prefix that the bot has                                |
+| mention             | What the bot mentions at the start of each thread.         |
 | status              | Set a custom playing status for the bot.                   |
 | disable_autoupdates | Disables automated updates.                                |
 | log_channel_id      | Sets the channel logs are located in.                      |

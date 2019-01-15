@@ -33,7 +33,7 @@
 | alias add        | Adds an alias to the bot config.                           |
 | about            | Shows information about the bot.                           |
 | github           | Show to which github user your access token is linked to.  |
-| status           | Set a custom playing status for the bot.                   |
+| activity         | Set a custom playing status for the bot.                   |
 | ping             | Pong! Returns your websocket latency.                      |
 | eval             | Evaluates python code (Bot owner only)                     |
 | config           | Manually change configuration for the bot.                 |

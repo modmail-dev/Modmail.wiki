@@ -52,7 +52,9 @@ These are currently all the valid configuration variables you can change with th
 |---------------------|------------------------------------------------------------|
 | prefix              | The prefix that the bot has                                |
 | mention             | What the bot mentions at the start of each thread.         |
-| status              | Set a custom playing status for the bot.                   |
+| activity_type       | The activity type, accepted values: `0-3`. 0: playing, 1: streaming, 2: listening, 3: watching |
+| activity_message    | The activity message                                       |
+| twitch_url          | The twitch URL when activity_type is set to 1 (streaming)  |                    
 | disable_autoupdates | Disables automated updates.                                |
 | log_channel_id      | Sets the channel logs are located in.                      |
 | main_category_id    | Defines category that spawns new threads.                  |
@@ -75,4 +77,4 @@ If you want the bot to use a specific emoji instead of ✅, use the `sent_emoji`
 Did you accidentally send something you didn't mean to with the `reply` command? Don't fret, if you delete the original message on your side, this bot automatically deletes the corresponding message that was sent to the recipient of the thread! This also works with message edits in reverse.
 
 ### Thread Logs
-Thread conversations are automatically logged and a log link (logs.modmail.tk) is provided with each thread.
+Thread conversations are automatically logged and a log link ([logs.modmail.tk](logs.modmail.tk)) is provided with each thread.

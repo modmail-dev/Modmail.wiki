@@ -44,6 +44,7 @@
 | notify [role]    | Pings once when a new reply in the thread has been sent.   |
 | sub [role]       | Pings for every new message until you unsubscribe.         |
 | unsub [role]     | Removes you from the notification list.                    |
+| note             | Leave a note in the thread for context purposes.           |
 
 ### Config vars
 These are currently all the valid configuration variables you can change with the `config set` command.

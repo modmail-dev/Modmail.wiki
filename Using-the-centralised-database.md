@@ -1,5 +1,3 @@
-# Using the Centralised Database
-
 If you choose to use our API service to store your logs, you will need to acquire an API token. This token will let your bot store data on our server. 
 
 ### Getting the Mod Mail API Token

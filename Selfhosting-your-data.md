@@ -17,6 +17,10 @@ Make sure to fork (and star 😉) this repository before you start.
 3. Put the [ID of your Server](https://support.discordapp.com/hc/en-us/articles/206346498-Where-can-I-find-my-User-Server-Message-ID-) into the `GUILD_ID` field.
 4. Put your own ID in the `OWNERS` field.
 5. Input your MongoDB connection URI into the `MONGO_URI` field.
+6. Input the URL of your log viewer Heroku app (`https://yourlogviewerappname.herokuapp.com`) into the `LOG_URL` field.
+
+*Note: You do not require a `MODMAIL_API_TOKEN` when you are self-hosting your data.*
+
 
 ### Deploying
 

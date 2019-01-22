@@ -1,4 +1,4 @@
-## Notable Features
+# Notable Features
 
 ### Snippets and aliases
 Snippets are shortcuts for predefined messages that you can send. Add and remove snippets with the `snippets` command. Custom command aliases are also supported.

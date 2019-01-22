@@ -10,7 +10,7 @@ There is a range of configuration variables you can change with the `config` com
 Did you accidentally send something you didn't mean to with the `reply` command? Don't fret, if you delete the original message on your side, this bot automatically deletes the corresponding message that was sent to the recipient of the thread! This is due to the bot having linked messages, this also works when you use the `edit` command to edit a message you have sent.
 
 ### Thread Logs
-Thread conversations are automatically logged and a log link ([logs.modmail.tk](logs.modmail.tk)) is provided with each thread. 
+Thread conversations are automatically logged and a log link ([logs.modmail.tk](logs.modmail.tk)) is provided with each thread. Logs are rendered with HTML and are presented in an aesthetically pleasing way, exactly like on discord.
 
 
 # Commands

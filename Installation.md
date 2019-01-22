@@ -16,7 +16,9 @@ You need to make a Heroku account. Make one at [Heroku's Website](https://heroku
 
 You have two options for storing data and logs. One is to use our centralized database, and the other is to use your own database. Using your own database will require a few more steps.
 
-# Using the Centralised Database
+
+
+### Using the Centralised Database
 
 If you choose to use our API service to store your logs, you will need to acquire an API token. This token will let your bot store data on our server. 
 
@@ -47,12 +49,8 @@ You can add the bot to your server with [this tool](https://finitereality.github
 
 Now you should be done. Go over to discord and try it out! If you have any issues, join the [discord server](https://discord.gg/etJNHCQ). **If you use the bot a star on this repository is appreciated!**
 
-**Make sure to give the bot Manage Channels and Manage Messages permissions!**
-
-# Self-Hosting on your own PC or VPS
-*This is discouraged if you don't know what you are doing and we will not help you along the way. Use the Heroku method instead, as commands such as `update` and auto-update functionality will only work with it.*
-
-
+**Make sure to give the bot Manage Channels, Manage Messages and View Audit Logs permissions!**
+=
 # Transparency
 
 Your Modmail API Token provides us with the following information:
@@ -74,4 +72,4 @@ Grants read/write access to code, commit statuses, collaborators, and deployment
   - Config Data (Snippets, prefix, playing status, etc.)
   - Metadata (ping, member count, etc)
 
-If you don't trust us with your data, it's totally fine, you can have all the same functionality by using your own database for storing data. 
+If you don't trust us with your data, it's totally fine, you can have all the same functionality by using your own database for storing data. In fact, we recommend using your own database for storing logs if you have a large server and value security and stability. The reason we have the centralized database is to provide a streamlined installation process for the people that don't want or need to go through the extra steps of setting up their own database for logs. 

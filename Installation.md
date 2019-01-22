@@ -54,13 +54,10 @@ Your Modmail API Token provides us with the following information:
 Grants read/write access to code, commit statuses, collaborators, and deployment statuses for public repositories and organizations. Also required for starring public repositories.
 ```
 - We use this token to allow you to automatically update the repository.
-- The Client side code to interact with the API is opensource, [take a look](https://github.com/kyb3r/modmail/blob/master/utils/api.py#L62).
+- The Client side code to interact with the API is open source, [take a look](https://github.com/kyb3r/modmail/blob/master/utils/api.py#L62).
 - Our API Server code is opensource, [take a look](https://github.com/kyb3r/webserver).
-- We store your token and other associated data in a [MongoDB](https://www.mongodb.com/) database.
-- We do not use your API Token anywhere else that is not opensource.
 - All Github API requests are stemmed from user commands except the following scenarios:
   - Auto-updating would modify your current fork to host the latest version.
-- The MongoDB URI is not public.
 - You can regenerate your API Token at any time by visiting the [dashboard](https://dashboard.modmail.tk/).
 - The following data is associated with your API Token:
   - Modmail thread logs
@@ -69,13 +66,4 @@ Grants read/write access to code, commit statuses, collaborators, and deployment
   - Config Data (Snippets, prefix, playing status, etc.)
   - Metadata (ping, member count, etc)
 
-### Security Issues
-We take security very seriously. Please use the right avenues as stated below to report any security issues. For important updates, remember to [join our discord server](https://discord.gg/etJNHCQ)
-
-- If you have found a security issue, you can create a [Github issue](https://github.com/kyb3r/modmail/issues/new) and we will take a look at it.
-- If the issue is too dangerous and you are afraid that other people might abuse the bug, DM Mod Mail on the [Code Grok](https://discord.gg/etJNHCQ) discord server.
-- If you wish for us to delete all data associated with your API token and Github token, DM Mod Mail on the [Code Grok](https://discord.gg/etJNHCQ) discord server.
-- If you wish to view all data associated with your API token and Github token, DM Mod Mail on the [Code Grok](https://discord.gg/etJNHCQ) discord server.
-- If Mod Mail is down, you can DM `Kyber#6969` or `4JR#4895`.
-
-Other than that, enjoy the bot!
+If you don't trust us with your data, it's totally fine, you can have all the same functionality by using your own database for storing data. 

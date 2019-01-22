@@ -19,4 +19,4 @@ You have two options for storing configuration and logs. One is to use our centr
 
 - If you want to self-host your data, [click here](https://github.com/kyb3r/modmail/wiki/Selfhosting-your-data)
 
-- If you dont want to go through the trouble, [click here](https://github.com/kyb3r/modmail/wiki/Selfhosting-your-data)
+- If you dont want to go through the trouble, [click here](https://github.com/kyb3r/modmail/wiki/Using-the-centralised-database)

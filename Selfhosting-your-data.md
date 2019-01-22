@@ -2,10 +2,9 @@
 
 If you want complete control over your data and do not want to use the centralized API service, you can self-host your logs. We recommend this if you want stability and security for your bot.
 
-You will need to input a MongoDB connection URI, you can get a free 500 MB cluster from [MongoDB Atlas](https://www.mongodb.com/cloud/atlas). 
+You will need to input a MongoDB connection URI, you can get a free 500 MB cluster from [MongoDB Atlas](https://www.mongodb.com/cloud/atlas). Make sure to whitelist all IPs so that the bot can connect to the database.
 
-You will also need to deploy a separate log viewer application from [here](https://github.com/kyb3r/logviewer)
-
+You will also need to deploy a separate log viewer application from [here](https://github.com/kyb3r/logviewer). This is a simple website which will be used to show your thread logs.
 
 ### Starting config
 
@@ -33,7 +32,7 @@ Make sure to fork (and star 😉) this repository before you start.
 
 You can add the bot to your server with [this tool](https://finitereality.github.io/permissions-calculator/?v=0). Your Client ID is retrieved from the [applicatons page](https://discordapp.com/developers/applications/me)
 
-Now you should be done. Go over to discord and try it out! If you have any issues, join the [discord server](https://discord.gg/etJNHCQ). **If you use the bot a star on this repository is appreciated!**
+Now you should be done. Go over to discord and try it out! If you have any issues, join the [discord server](https://discord.gg/etJNHCQ).
 
 **Make sure to give the bot Manage Channels, Manage Messages and View Audit Logs permissions!**
 

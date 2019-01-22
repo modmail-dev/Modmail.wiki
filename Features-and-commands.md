@@ -1,3 +1,17 @@
+## Notable Features
+
+### Snippets and aliases
+Snippets are shortcuts for predefined messages that you can send. Add and remove snippets with the `snippets` command. Custom command aliases are also supported.
+
+### Customizability
+There is a range of configuration variables you can change with the `config` command to change the appearance of the bot. For example embed color, responses, reactions etc. The list of things you can change is ever growing thanks to the community for code contributions.
+
+### Linked Messages
+Did you accidentally send something you didn't mean to with the `reply` command? Don't fret, if you delete the original message on your side, this bot automatically deletes the corresponding message that was sent to the recipient of the thread! This is due to the bot having linked messages, this also works when you use the `edit` command to edit a message you have sent.
+
+### Thread Logs
+Thread conversations are automatically logged and a log link ([logs.modmail.tk](logs.modmail.tk)) is provided with each thread. 
+
 
 # Commands
 
@@ -62,20 +76,3 @@ These are currently all the valid configuration variables you can change with th
 | sent_emoji          | Changes the sent emoji.                                    |
 | blocked_emoji       | Changes the blocked emoji.                                 |
 
-
-## Features
-
-### Snippets and aliases
-Snippets are shortcuts for predefined messages that you can send. Add and remove snippets with the `snippets` command.
-
-### Custom Mentions
-If you want the bot to mention a specific role instead of `@here`, use the `mention` command.
-
-### Custom Emojis
-If you want the bot to use a specific emoji instead of ✅, use the `sent_emoji`  config var. Blocked recipients will be displayed as 🚫. Can be changed with `blocked_emoji` config var.
-
-### Delete Linked Messages
-Did you accidentally send something you didn't mean to with the `reply` command? Don't fret, if you delete the original message on your side, this bot automatically deletes the corresponding message that was sent to the recipient of the thread! This also works with message edits in reverse.
-
-### Thread Logs
-Thread conversations are automatically logged and a log link ([logs.modmail.tk](logs.modmail.tk)) is provided with each thread.

@@ -10,12 +10,20 @@ You need to make a Heroku account. Make one at [Heroku's Website](https://heroku
 2. Head over to the [applicatons page](https://discordapp.com/developers/applications/me).
 3. Click “new application”. Give it a name, picture and description.
 4. Click “Create Bot User” and click “Yes, Do It!” when the dialog pops up.
-5. Copy down the bot token. This is what is used to login to your bot and will be used at Step 3, or 11 if you are setting up on your PC. 
+5. Copy down the bot token. This is what is used to login to your bot. Make sure this token is private as anyone who has it can log in to your bot with it and potentially cause malicious damage.
+
+# Storing Data
+
+You have two options for storing data and logs. One is to use our centralized database, and the other is to use your own database. Using your own database will require a few more steps.
+
+# Using the Centralised Database
+
+If you choose to use our API service to store your logs, you will need to acquire an API token. This token will let your bot store data on our server. 
 
 ### Getting the Mod Mail API Token
 
 1. Go to our website and login via Github, click [here](https://modmail.tk/login).
-2. Copy down the API token. This is what is used to interact with our server-side API for features such as logs and auto-updating. This is what is used at Step 4.
+2. Copy down the API token. 
 
 ### Deploying the bot
 [![Deploy](https://www.herokucdn.com/deploy/button.png)](https://heroku.com/deploy)

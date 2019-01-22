@@ -12,12 +12,9 @@ You need to make a Heroku account. Make one at [Heroku's Website](https://heroku
 4. Click “Create Bot User” and click “Yes, Do It!” when the dialog pops up.
 5. Copy down the bot token. This is what is used to login to your bot and will be used at Step 3, or 11 if you are setting up on your PC. 
 
-![Here's a GIF to explain the first 5 steps](https://i.imgur.com/Y2ouW7I.gif)
-
 ### Getting the Mod Mail API Token
-This been made mandatory since v2.0.0 and is required if you wish to update from v1.x to v2.0
 
-1. Go to our website and login via Github, click [here](https://modmail.tk/login). If you are worried about security and what we will do with your token, you may read the bottom of this page.
+1. Go to our website and login via Github, click [here](https://modmail.tk/login).
 2. Copy down the API token. This is what is used to interact with our server-side API for features such as logs and auto-updating. This is what is used at Step 4.
 
 ### Deploying the bot

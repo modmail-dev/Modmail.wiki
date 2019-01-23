@@ -1,4 +1,4 @@
-- [Features](https://github.com/kyb3r/modmail/wiki/Features-and-commands)
+- [Commands](https://github.com/kyb3r/modmail/wiki/Commands)
 - [Installation](https://github.com/kyb3r/modmail/wiki/Installation)
   - [Self-hosted database](https://github.com/kyb3r/modmail/wiki/Selfhosting-your-data)
   - [Centralised database](https://github.com/kyb3r/modmail/wiki/Using-the-centralised-database)

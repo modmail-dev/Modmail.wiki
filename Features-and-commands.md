@@ -12,7 +12,7 @@ Did you accidentally send something you didn't mean to with the `reply` command?
 ### Thread Logs
 Thread conversations are automatically logged and a log link ([logs.modmail.tk](logs.modmail.tk)) is provided with each thread. Logs are rendered with HTML and are presented in an aesthetically pleasing way, exactly like on discord, this especially integrates seamlessly with the mobile version of discord.
 
-<img src='https://i.imgur.com/eo3CwLm.png' height=500></img>
+<img src='https://i.imgur.com/eo3CwLm.png' height=400></img>
 
 
 # Commands

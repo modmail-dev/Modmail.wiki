@@ -4,8 +4,8 @@ If you want complete control over your data and do not want to use the centraliz
 
 You will need to acquire a MongoDB connection URI, you can get a free 500 MB cluster from [MongoDB Atlas](https://www.mongodb.com/cloud/atlas).
 
-<img src='https://i.imgur.com/OMI977u.png' width=310></img>
-<img src='https://i.imgur.com/2BcVMGh.png' width=310 align='top'></img>
+<img src='https://i.imgur.com/OMI977u.png' width=350></img>
+<img src='https://i.imgur.com/2BcVMGh.png' width=350 align='top'></img>
 
 Make sure to whitelist all IPs so that the bot can connect to the database.
 <img src='https://i.imgur.com/mILuQ5U.png'></img>

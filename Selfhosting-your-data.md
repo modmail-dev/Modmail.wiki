@@ -7,7 +7,8 @@ You will need to acquire a MongoDB connection URI, you can get a free 500 MB clu
 <img src='https://i.imgur.com/OMI977u.png' width=350></img>
 <img src='https://i.imgur.com/2BcVMGh.png' width=350 align='top'></img>
 
-Make sure to whitelist all IPs so that the bot can connect to the database.
+**Make sure to whitelist all IPs so that the bot can connect to the database.**
+
 <img src='https://i.imgur.com/mILuQ5U.png'></img>
 
 

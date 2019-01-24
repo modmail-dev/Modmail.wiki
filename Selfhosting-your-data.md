@@ -2,7 +2,13 @@
 
 If you want complete control over your data and do not want to use the centralized API service, you can self-host your logs. We recommend this if you want stability and security for your bot.
 
-You will need to input a MongoDB connection URI, you can get a free 500 MB cluster from [MongoDB Atlas](https://www.mongodb.com/cloud/atlas). Make sure to whitelist all IPs so that the bot can connect to the database.
+You will need to acquire a MongoDB connection URI, you can get a free 500 MB cluster from [MongoDB Atlas](https://www.mongodb.com/cloud/atlas).
+
+<img src='https://i.imgur.com/OMI977u.png'></img><img src='https://i.imgur.com/2BcVMGh.png'></img>
+
+Make sure to whitelist all IPs so that the bot can connect to the database.
+<img src='https://i.imgur.com/mILuQ5U.png'></img>
+
 
 You will also need to deploy a separate log viewer application from [here](https://github.com/kyb3r/logviewer). This is a simple website which will be used to show your thread logs.
 

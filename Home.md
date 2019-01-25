@@ -23,6 +23,7 @@ Thread conversations are automatically logged and a log link ([logs.modmail.tk](
 |----------------|------------------------------------------------------------|
 | setup          | Sets up a server for modmail                               |
 | reply          | Reply to users using this command.                         |
+| anonreply      | Reply to users anonymously.                                |
 | edit           | Edit a message that was sent using the reply command.      |
 | contact        | Create a thread with a specified member.                   |
 | close          | Close the current thread.                                  |

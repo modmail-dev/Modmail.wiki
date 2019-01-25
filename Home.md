@@ -17,6 +17,8 @@ Thread conversations are automatically logged and a log link ([logs.modmail.tk](
 
 # Commands
 
+In discord, do `help commandname` for help on a command. 
+
 ### Modmail related 
 
 | Command Name         | Description                                          |

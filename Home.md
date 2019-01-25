@@ -77,4 +77,8 @@ These are currently all the valid configuration variables you can change with th
 | main_category_id    | Defines category that spawns new threads.                  |
 | sent_emoji          | Changes the sent emoji.                                    |
 | blocked_emoji       | Changes the blocked emoji.                                 |
-
+| mod_tag | The footer text in the mod reply embed. Defaults to your highest role name |
+| mod_color | The color of the mod reply embed (hex code) |
+| recipient_color | the color of the recipient message embed (hex code)|
+| anon_username | The name of the anonymous user for use with the `anonreply` command. Defaults to `mod_tag`. |
+| anon_avatar_url | The icon url in the anon reply embed. Defaults to your guild's icon url |

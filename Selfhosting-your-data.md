@@ -1,6 +1,6 @@
 # Using your own database
 
-If you want complete control over your data and do not want to use the centralized API service, you can self-host your logs. We recommend this if you want stability and security for your bot.
+To be able to store data such as logs, you need to use your own database.
 
 You will need to acquire a MongoDB connection URI, you can get a free 500 MB cluster from [MongoDB Atlas](https://www.mongodb.com/cloud/atlas).
 
@@ -53,3 +53,5 @@ Now you should be done. Go over to discord and try it out! If you have any issue
 If you want your bot to have auto-update functionality so you can stay up to date with new features, you will need to add another config variable:
 
 - `GITHUB_ACCESS_TOKEN` - Personal access token you can get from your GitHub developer settings.
+
+<img src='https://cdn.discordapp.com/attachments/529240018934431744/536071833401950208/unknown.png'/>

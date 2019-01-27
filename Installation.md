@@ -14,9 +14,7 @@ You need to make a Heroku account. Make one at [Heroku's Website](https://heroku
 
 # Storing Data
 
-You have two options for storing configuration and logs. One is to use our centralized database, and the other is to use your own database. Using your own database will require a few more steps. We recommend using your own database for storing logs if you have a large server and/or value privacy, security, and stability. The reason we have the centralized database is to provide a streamlined and easy installation process for the people that don't want or need to go through the extra steps of setting up their own database for logs.
+To store configuration and logs, you need to use your own database. Using your own database will require a few more steps. We recommend using your own database for storing logs if you have a large server and/or value privacy, security, and stability.
 
 
 - If you want to self-host your data, [click here](https://github.com/kyb3r/modmail/wiki/Selfhosting-your-data)
-
-- If you dont want to go through the trouble, [click here](https://github.com/kyb3r/modmail/wiki/Using-the-centralised-database)

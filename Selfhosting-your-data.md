@@ -12,7 +12,7 @@ You will need to acquire a MongoDB connection URI, you can get a free 500 MB clu
 <img src='https://i.imgur.com/mILuQ5U.png'></img>
 
 
-You will also need to deploy a separate log viewer application from [here](https://github.com/kyb3r/logviewer). This is a simple website which will be used to show your thread logs.
+**You will also need to deploy a separate log viewer application from [here](https://github.com/kyb3r/logviewer). This is a simple website which will be used to show your thread logs.**
 
 ### Starting config
 

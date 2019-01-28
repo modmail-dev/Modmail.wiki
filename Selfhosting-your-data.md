@@ -1,22 +1,24 @@
 # Using your own database
 
+## Log Viewer
+
 To be able to store data such as logs, you need to use your own database.
 
 You will need to acquire a MongoDB connection URI, you can get a free 500 MB cluster from [MongoDB Atlas](https://www.mongodb.com/cloud/atlas).
 
-<img src='https://i.imgur.com/OMI977u.png' width=350></img>
-<img src='https://i.imgur.com/2BcVMGh.png' width=350 align='top'></img>
+<img src='https://i.imgur.com/OMI977u.png' height=200></img>
+<img src='https://i.imgur.com/2BcVMGh.png' height=200></img>
 
 **Make sure to whitelist all IPs so that the bot can connect to the database.**
 
-<img src='https://i.imgur.com/mILuQ5U.png'></img>
+![whitelisting](https://i.imgur.com/mILuQ5U.png')
 
+### You will also need to deploy a separate log viewer application from [HERE](https://github.com/kyb3r/logviewer). Follow the turtorial there to finish log viewer set up. This website will be used to show your thread logs.
+---
 
-**You will also need to deploy a separate log viewer application from [here](https://github.com/kyb3r/logviewer). This is a simple website which will be used to show your thread logs.**
+## Modmail
 
-### Starting config
-
-Make sure to fork (and star 😉) this repository before you start.
+Make sure to **fork** (and star 😉) this repository before you start.
 
 [![Deploy](https://www.herokucdn.com/deploy/button.png)](https://heroku.com/deploy)
 
@@ -24,21 +26,19 @@ Make sure to fork (and star 😉) this repository before you start.
 2. Input your bot token into the `TOKEN` field.
 3. Put the [ID of your Server](https://support.discordapp.com/hc/en-us/articles/206346498-Where-can-I-find-my-User-Server-Message-ID-) into the `GUILD_ID` field.
 4. Put your own ID in the `OWNERS` field.
-5. Input your MongoDB connection URI into the `MONGO_URI` field.
+5. Input your MongoDB connection URI from the previous section into the `MONGO_URI` field.
 6. Input the URL of your log viewer Heroku app (`https://yourlogviewerappname.herokuapp.com`) into the `LOG_URL` field.
 
 
-### Deploying
-
-1. Click the `deploy app` button and wait for it to finish.
-2. Go into your Heroku app dashboard > deploy > and click connect to GitHub.
-3. Search for `modmail` and click connect. Note: it should say your GitHub name instead of `kyb3r`.
+7. Click the `deploy app` button and wait for it to finish.
+8. Go into your Heroku app dashboard > deploy > and click connect to GitHub.
+9. Search for `modmail` and click connect. Note: it should say your GitHub name instead of `kyb3r`.
 ![](https://i.imgur.com/zHiIeNu.png)
-4. Click `enable automatic deploys`
-5. Click `manage app` and go into the `resources` tab.
-6. Now turn on the worker by clicking the pencil icon.
-7. If you want, you can go over and check the application logs to see if everything is running smoothly.
-8. Once the bot is online in your server, do `[your prefix]setup` and you are good to go!
+10. Click `enable automatic deploys`
+11. Click `manage app` and go into the `resources` tab.
+12. Now turn on the worker by clicking the pencil icon.
+13. If you want, you can go over and check the application logs to see if everything is running smoothly.
+14. Once the bot is online in your server, do `[your prefix]setup` and you are good to go!
 
 You can add the bot to your server with [this tool](https://finitereality.github.io/permissions-calculator/?v=0). Your Client ID is retrieved from the [applicatons page](https://discordapp.com/developers/applications/me)
 

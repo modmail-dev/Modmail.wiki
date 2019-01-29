@@ -27,7 +27,8 @@ You will need to create a bot application for Discord API.
  11. Congratulations! You should now see your bot offline in your server. 
 
 --- 
+——-
 
-## You're now ready for the next step to set up Modmail itself.
+## You're now ready for the next step to set up Modmail.
 
-[**Click Here**](https://github.com/kyb3r/modmail/wiki/Selfhosting-your-data)
+[**CLICK HERE TO CONTINUE**](https://github.com/kyb3r/modmail/wiki/Selfhosting-your-data)

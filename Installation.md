@@ -28,6 +28,6 @@ You will need to create a bot application for Discord API.
 
 --- 
 
-## You're now ready for the next step:
+## You're now ready for the next step to set up Modmail itself.
 
 [**Click Here**](https://github.com/kyb3r/modmail/wiki/Selfhosting-your-data)

@@ -44,7 +44,7 @@ You will also need to deploy another separate log viewer application from [this 
 **You must [fork](https://github.com/kyb3r/modmail/fork) this repository before you start.** 
 (And while you're at it, click on the "star" button to :wink:)
 
-![fork](https://i.imgur.com/kpjBizh.png)
+![fork](https://imgur.com/a/CJlXb2x)
 
 [![Deploy](https://www.herokucdn.com/deploy/button.png)](https://heroku.com/deploy?template=https://github.com/kyb3r/modmail)
 

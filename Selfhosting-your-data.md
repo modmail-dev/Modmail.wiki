@@ -40,8 +40,6 @@ Make sure to **fork** (and star 😉) this repository before you start.
 13. If you want, you can go over and check the application logs to see if everything is running smoothly.
 14. Once the bot is online in your server, do `[your prefix]setup` and you are good to go!
 
-You can add the bot to your server with [this tool](https://finitereality.github.io/permissions-calculator/?v=0). Your Client ID is retrieved from the [applicatons page](https://discordapp.com/developers/applications/me)
-
 Now you should be done. Go over to discord and try it out! If you have any issues, join the [discord server](https://discord.gg/etJNHCQ).
 
 **Make sure to give the bot Manage Channels, Manage Messages and View Audit Logs permissions!**

@@ -1,10 +1,18 @@
-# Using your own database
-
 ## Log Viewer
 
-To be able to store data such as logs, you need to use your own database.
+To be able to store data such as logs, you will need to use your own database.
 
-You will need to acquire a MongoDB connection URI, you can get a free 500 MB cluster from [MongoDB Atlas](https://www.mongodb.com/cloud/atlas).
+Modmail supports MongoDB, and you are required to provide a MongoDB connection URI to the bot. You can get a **free** 500MB cluster from [MongoDB Atlas](https://www.mongodb.com/cloud/atlas).
+
+Upon creating an account, you will be greeted with this page:
+
+![Free Tier](https://i.imgur.com/shZ7Sey.png)
+
+Select the one of the servers marked with "FREE TIER AVAILABLE" for the free option and click on "Create Cluster".
+ 
+<img src="https://i.imgur.com/jF3nISZ.png" align="right" height="300"></img>
+
+Follow the Getting Started tutorial on the bottom left, by creating a database user, white listing your IP, and connect to the cluster.
 
 <img src='https://i.imgur.com/OMI977u.png' height=200></img>
 <img src='https://i.imgur.com/2BcVMGh.png' height=200></img>

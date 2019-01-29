@@ -11,7 +11,7 @@ You will need to create a bot application for Discord API.
  1. Head over to the [Applicatons Page](https://discordapp.com/developers/applications/me).
  2. Click on "New Application". Give your bot a name, and optionally, a picture and a description.
  3. From the sidebar (or navigation bar), navigate to the "Bot" page.
- 4. Under "BUILD-A-BOT", click on "Add Bot". Then confirm by pressing "Yes, Do it!".
+ 4. Under "BUILD-A-BOT", click on "Add Bot". Then confirm by pressing "Yes, do it!".
  5. Click "Click to Reveal Token", and copy down the bot token. This is what you'll be using to login to your bot. 
 
 **Make sure to keep this token private as anyone who has it can control (or "hack") your bot and potentially cause malicious damages. If you feel that your token has been leaked, click on "Regenerate" to void and create a new bot token.**

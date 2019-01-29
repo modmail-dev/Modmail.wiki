@@ -24,10 +24,10 @@ You will need to create a bot application for Discord API.
  8. For the bot to function correctly, after step 7, scroll down to the bottom, and check "View Audit Log", "Manage Channels", and "Manage Messages". 
  9. To finish inviting your bot, locate the URL (which looks something like: `https://discordapp.com/api/oauth2/authorize?client_id=539678006717841449&permissions=8336&scope=bot`), and open that in the browser.
  10. You may need to log in to Discord, select your guild, check all the permissions (there should be three), and click "Authorize".
- 11. Congratulations! You should now see your bot offline in your server. 
-
+ 11. Congratulations! You should now see your bot offline in your server.
+ 
+---
 --- 
-—--
 
 ## You're now ready for the next step to set up Modmail.
 

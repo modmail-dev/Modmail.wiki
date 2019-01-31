@@ -87,6 +87,7 @@ These are currently all the valid configuration variables you can change with th
 | blocked_emoji       | Changes the blocked emoji (defaults to 🚫).                |
 | mod_tag             | The footer text in the mod reply embed (defaults to your highest role name). |
 | mod_color           | The color of the mod reply embed in hexadecimal format (defaults to green - `2ecc71`). |
-| recipient_color     | the color of the recipient's message embed in hexadecimal format (defaults to gold - `f1c40f`). |
+| recipient_color     | The color of the recipient's message embed in hexadecimal format (defaults to gold - `f1c40f`). |
+| main_color          | The general color of Modmail (defaults to blurple - `7289da`). |
 | anon_username       | The name of the anonymous user for use with the anonreply command (defaults to be the same as mod_tag configuration). |
 | anon_avatar_url     | The icon URL in the anonymous reply embed (defaults to the guild's icon URL). |

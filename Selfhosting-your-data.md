@@ -9,8 +9,6 @@ Upon creating an account, you will be greeted with this page:
 ![Free Tier](https://i.imgur.com/shZ7Sey.png)
 
 Select one of the servers marked with "FREE TIER AVAILABLE" for the free option and click on "Create Cluster".
- 
----
 
 <img src="https://i.imgur.com/Hem2OKc.png" align="right" height="200"></img>
 <img src="https://i.imgur.com/jF3nISZ.png" align="right" height="200"></img>
@@ -31,13 +29,9 @@ This will show a URI under "Copy the SRV address:", copy that, and replace `<PAS
 
 If your URI is followed by `test?retryWrites=true` or anything else, don't include it.
 
----
+# Deploying the Log Viewer
 
-## Deploying the Log Viewer
-
-You will also need to deploy another separate log viewer application from [this repo](https://github.com/kyb3r/logviewer). Click on the deploy button over there and fill in the configurations upon request. This is the website that will be used to show your thread logs.
-
----
+You will also need to deploy another separate log viewer application from [this repo](https://github.com/kyb3r/logviewer). Click on the deploy button over there and fill in the configurations upon request. This is a separate Heroku application from the bot and is a simple website that will be used to display your thread logs.
 
 # Modmail
 

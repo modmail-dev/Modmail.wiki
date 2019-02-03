@@ -35,10 +35,7 @@ You will also need to deploy another separate log viewer application from [this 
 
 # Modmail
 
-**You must [fork](https://github.com/kyb3r/modmail/fork) this repository before you start.** 
-(And while you're at it, click on the "star" button to :wink:)
-
-![fork](https://imgur.com/a/CJlXb2x)
+Star the repository before you start 😉 
 
 [![Deploy](https://www.herokucdn.com/deploy/button.png)](https://heroku.com/deploy?template=https://github.com/kyb3r/modmail)
 
@@ -49,22 +46,27 @@ You will also need to deploy another separate log viewer application from [this 
  5. Input your MongoDB connection URI from the previous section into the `MONGO_URI` field.
  6. Input the URL of your log viewer Heroku app (`https://yourlogviewerappname.herokuapp.com`) into the `LOG_URL` field.
  7. Click the `deploy app` button and wait for it to finish.
- 8. Go into your Heroku app dashboard > deploy > and click connect to GitHub.
- 9. Search for `modmail` and click connect. Note: it should say your GitHub name instead of `kyb3r`.
-![sample](https://i.imgur.com/zHiIeNu.png)
- 10. Click `Enable Automatic Deploys`.
- 11. Click `Manage App` and go into the `Resources` tab.
- 12. Now turn on the worker by clicking the pencil icon.
- 13. If you want, you can go over and check the application logs to see if everything is running smoothly.
- 14. Once the bot is online in your server, do `[your prefix]setup` (defaults `?`) and you are good to go!
+ 8. Click `Manage App` and go into the `Resources` tab.
+ 9. Now turn on the worker by clicking the pencil icon.
+ 10. If you want, you can go over and check the application logs to see if everything is running smoothly.
+ 11. Once the bot is online in your server, do `[your prefix]setup` (defaults `?`) and you are good to go!
 
 Your bot is ready! Head over to Discord and try it out! If you have any issues, join the [Discord server](https://discord.gg/etJNHCQ).
 
 **Make sure to give the bot Manage Channels, Manage Messages and View Audit Logs permissions!**
 
-### Optional step
+# Optional steps (Updating functionality)
 
-If you want your bot to have auto-update functionality so you can stay up-to-date with new features, you will need to add another configuration variable:
+**You must [**fork**](https://github.com/kyb3r/modmail/fork) for this to work** 
+
+If you want your bot to have auto-update functionality so you can stay up-to-date with new features, do the following steps.
+
+ 1. Go into your Heroku app dashboard > deploy > and click connect to GitHub.
+ 2. Search for `modmail` and click connect. Note: it should say your GitHub name instead of `kyb3r`.
+![sample](https://i.imgur.com/zHiIeNu.png)
+ 3. Click `Enable Automatic Deploys`.
+
+You will need to add another configuration variable:
 
 - `GITHUB_ACCESS_TOKEN` - Personal access token you can get from your GitHub developer settings.
 

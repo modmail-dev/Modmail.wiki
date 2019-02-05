@@ -8,6 +8,8 @@ To get approved and officially verified, you need to ensure you follow these gui
 - The plugin cannot be a feature pending to be added into [Modmail](https://github.com/kyb3r/modmail/issues). You can submit a PR to add it into core modmail.
 - No DM interaction 
 - Core modmail still needs to 100% function
+- Class name cannot be the same as any current class (`Core`, `Modmail`)
+- Try not to be the same class name as another approved plugin
 
 # Creating Plugins
 We use [discord.py rewrite](http://discordpy.readthedocs.io/en/rewrite/) for the bot.

@@ -12,6 +12,7 @@ To get approved and officially verified, you need to ensure you follow these gui
 # Creating Plugins
 We use [discord.py rewrite](http://discordpy.readthedocs.io/en/rewrite/) for the bot.
 
+## Folder Structure
 Your plugin has to be uploaded on Github on a **public repository** (private repositories might be supported in the future). Repository folder structure has to be as follows:
 ```
 root:

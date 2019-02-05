@@ -1,0 +1,40 @@
+# Guidelines
+To get approved and officially verified, you need to ensure you follow these guidelines:
+- Supporting Python 3.6 (and above)
+- No malicious intent
+- The plugin cannot be a feature pending to be added into [Modmail](https://github.com/kyb3r/modmail/issues). You can submit a PR to add it into core modmail.
+- No DM interaction 
+- Core modmail still needs to 100% function
+
+# Creating Plugins
+We use [discord.py rewrite](http://discordpy.readthedocs.io/en/rewrite/) for the bot.
+
+Your plugin has to be uploaded on Github on a **public repository** (private repositories might be supported in the future). Repository folder structure has to be as follows:
+```
+root:
+    plugin_name:
+        ..
+        plugin_name.py
+        requirements.txt [optional]
+    plugin_name:
+        ..
+        plugin_name.py
+        requirements.txt [optional]
+```
+
+An example can be seen at [fourjr/modmail-plugins](https://github.com/fourjr/modmail-plugins).
+
+## Database Interfacing
+Do **not** interact with `bot.db` directly. Fetch a partition and use it:
+```python
+def __init__(self, bot):  # in the class init
+    self.db = bot.plugin_db.get_partition(self)
+```
+
+`self.db` is a [motor.motor_asyncio.AsyncIOMotorCollection](https://motor.readthedocs.io/en/stable/api-asyncio/asyncio_motor_collection.html)
+
+## Additional PIP requirements
+Create a [`requirements.txt` file](https://pip.pypa.io/en/stable/user_guide/#requirements-files) in the plugin folder. Packages listed here would be installed via something similar to the following command:
+```
+python3 -m pip install -r requirements.txt --user -q -q
+```

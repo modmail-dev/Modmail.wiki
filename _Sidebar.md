@@ -3,3 +3,4 @@
   - [Self-hosted database](https://github.com/kyb3r/modmail/wiki/Selfhosting-your-data)
 - Misc
   - [Separate server setup](https://github.com/kyb3r/modmail/wiki/Seperate-Server-Setup)
+- [Plugins](https://github.com/kyb3r/modmail/wiki/Plugins)

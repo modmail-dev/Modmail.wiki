@@ -1,6 +1,6 @@
 - [Commands](https://github.com/kyb3r/modmail/wiki/)
 - [Installation](https://github.com/kyb3r/modmail/wiki/Installation)
-  - [Self-hosted database](https://github.com/kyb3r/modmail/wiki/Selfhosting-your-data)
+  - [Configure Modmail and Logviewer](https://github.com/kyb3r/modmail/wiki/Configure-Modmail-and-Logviewer)
 - Misc
   - [Separate server setup](https://github.com/kyb3r/modmail/wiki/Seperate-Server-Setup)
 - [Plugins](https://github.com/kyb3r/modmail/wiki/Plugins)

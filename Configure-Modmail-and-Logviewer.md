@@ -70,4 +70,8 @@ You will need to add another configuration variable:
 
 - `GITHUB_ACCESS_TOKEN` - Personal access token you can get from your GitHub developer settings.
 
+**Note: you must grant the access token write access to repositories.**
+
 <img src='https://cdn.discordapp.com/attachments/529240018934431744/536071833401950208/unknown.png'/>
+
+![token page](https://i.imgur.com/PrYBTEJ.png)

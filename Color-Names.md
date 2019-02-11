@@ -1150,3 +1150,14 @@ To force use xkcd color, use `xkcd:<color name>` (ie. `xkcd:light olive green`).
 | yellowgreen          | ![#9ACD32](https://placehold.it/15/9ACD32/000000?text=+) `#9ACD32` |
 
 To force use CSS4 color, use `css:<color name>` (ie. `css:thistle`).
+
+---
+
+# Note:
+
+If no color group prefix is provided, the color name will be retrieved in the following order:
+
+ - Tableau
+ - XKCD
+ - CSS4
+ - Base 

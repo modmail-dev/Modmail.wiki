@@ -27,3 +27,5 @@
 | gray       | `#7f7f7f` |
 | olive      | `#bcbd22` |
 | cyan       | `#17becf` |
+
+To force use tableau color, use `tab:<color name>` (ie. `tab:red`).

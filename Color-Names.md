@@ -1,4 +1,10 @@
-# Base Colors:
+# Color Names
+
+Color names can be used for `mod_color`, `recipient_color`, and `main_color` configuration variables.
+
+---
+
+## Base Colors:
 
 | Color Name | Hex Code  |
 |------------|-----------|
@@ -13,7 +19,7 @@
 
 ---
 
-# Tableau Colors:
+## Tableau Colors:
 
 | Color Name | Hex Code  |
 |------------|-----------|
@@ -32,7 +38,7 @@ To force use tableau color, use `tab:<color name>` (ie. `tab:red`).
 
 ---
 
-# XKCD Colors:
+## XKCD Colors:
 
 | Color Name                 | Hex Code  |
 |----------------------------|-----------|
@@ -990,7 +996,7 @@ To force use xkcd color, use `xkcd:<color name>` (ie. `xkcd:light olive green`).
 
 ---
 
-# CSS4 Colors:
+## CSS4 Colors:
 
 | Color Name           | Hex Code  |
 |----------------------|-----------|

@@ -55,7 +55,7 @@ Your bot is ready! Head over to Discord and try it out! If you have any issues, 
 
 **Make sure to give the bot Manage Channels, Manage Messages and View Audit Logs permissions!**
 
-# Optional steps (Updating functionality)
+# Optional steps (Auto-update)
 
 **You must [**fork**](https://github.com/kyb3r/modmail/fork) for this to work** 
 

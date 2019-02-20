@@ -1,5 +1,8 @@
 # Prerequisites
 
+You may choose to follow this tutorial or visit the interactive tutorial by Taki's Blog here:
+https://taaku18.github.io/posts/modmail/.
+
 ## Heroku Account
 
 You need to make a Heroku account. Make one at https://www.heroku.com/. 

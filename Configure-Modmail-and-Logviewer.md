@@ -54,24 +54,3 @@ Star the repository before you start 😉
 Your bot is ready! Head over to Discord and try it out! If you have any issues, join the [Discord server](https://discord.gg/etJNHCQ).
 
 **Make sure to give the bot Manage Channels, Manage Messages and View Audit Logs permissions!**
-
-# Optional steps (Auto-update)
-
-**You must [**fork**](https://github.com/kyb3r/modmail/fork) for this to work** 
-
-If you want your bot to have auto-update functionality so you can stay up-to-date with new features, do the following steps.
-
- 1. Go into your Heroku app dashboard > deploy > and click connect to GitHub.
- 2. Search for `modmail` and click connect. Note: it should say your GitHub name instead of `kyb3r`.
-![sample](https://i.imgur.com/zHiIeNu.png)
- 3. Click `Enable Automatic Deploys`.
-
-You will need to add another configuration variable:
-
-- `GITHUB_ACCESS_TOKEN` - Personal access token you can get from your GitHub developer settings.
-
-**Note: you must grant the access token write access to repositories.**
-
-<img src='https://cdn.discordapp.com/attachments/529240018934431744/536071833401950208/unknown.png'/>
-
-![token page](https://i.imgur.com/PrYBTEJ.png)

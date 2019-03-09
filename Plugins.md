@@ -1,5 +1,4 @@
 # LIVE STATUS
-**This is not live.** Check out the [plugin branch](https://github.com/kyb3r/modmail/tree/plugin) or the [pull request](https://github.com/kyb3r/modmail/pull/156)
 
 # Guidelines
 To get approved and officially verified, you need to ensure you follow these guidelines:

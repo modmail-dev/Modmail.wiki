@@ -1,5 +1,3 @@
-# LIVE STATUS
-
 # Guidelines
 To get approved and officially verified, you need to ensure you follow these guidelines:
 - Supporting Python 3.6 (and above)

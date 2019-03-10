@@ -6,6 +6,8 @@ Snippets are shortcuts for predefined messages that you can send. Add or remove 
 
 ## Customizability
 
+All customizable features are shown in details here: https://taaku18.github.io/modmail/customization/.
+
 Modmail has a range of configuration variables that you can dynamically alter with the `?config` command. You can use them to change the different aspects of the bot, for example, the embed color, responses, reactions, status, etc. The level of customization is ever growing thanks to our exceptional contributors.
 To view the full list of colors you can use for your embeds please visit this [link](https://github.com/kyb3r/modmail/blob/master/core/_color_data.py)
 

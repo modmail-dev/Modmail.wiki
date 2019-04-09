@@ -94,5 +94,6 @@ These are currently all the valid configuration variables you can change with th
 | main_color          | The general color of Modmail in hexadecimal format or accepted color name (defaults to blurple - `7289da`). |
 | anon_username       | The name of the anonymous user for use with the anonreply command (defaults to be the same as mod_tag configuration). |
 | anon_avatar_url     | The icon URL in the anonymous reply embed (defaults to the guild's icon URL). |
+| disable_recipient_thread_close | By default, the recipients can close their ticket. Use this command to disable it. |
 
 Accepted color names can be found here: https://github.com/kyb3r/modmail/wiki/Color-Names.

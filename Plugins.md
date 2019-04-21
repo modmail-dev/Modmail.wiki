@@ -1,6 +1,6 @@
 # Guidelines
 To get approved and officially verified, you need to ensure you follow these guidelines:
-- Supporting Python 3.6 (and above)
+- Supporting Python 3.7 (and above)
 - No malicious intent
 - The plugin cannot be a feature pending to be added into [Modmail](https://github.com/kyb3r/modmail/issues). You can submit a PR to add it into core modmail.
 - No DM interaction 

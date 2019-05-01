@@ -40,17 +40,16 @@ Star the repository before you start 😉
 [![Deploy](https://www.herokucdn.com/deploy/button.png)](https://heroku.com/deploy?template=https://github.com/kyb3r/modmail)
 
  1. Input a name of your choice for your app, the Heroku app name is not important.
- 2. Add a GitHub Access Token in order to use `?update`. [GitHub Access Token](https://help.github.com/en/articles/creating-a-personal-access-token-for-the-command-line). Keep in mind, this is not required. This is just to update the bot when developers roll out new updates.
- 3. Input your bot token into the `TOKEN` field.
- 4. Put the [ID of your Server](https://support.discordapp.com/hc/en-us/articles/206346498-Where-can-I-find-my-User-Server-Message-ID-) into the `GUILD_ID` field. 
- 5. Put your own ID in the `OWNERS` field (if there are multiple owners, separate them by a comma: `123455,234567,456782`).
- 6. Input your MongoDB connection URI from the previous section into the `MONGO_URI` field.
- 7. Input the URL of your log viewer Heroku app (`https://yourlogviewerappname.herokuapp.com`) into the `LOG_URL` field.
- 8. Click the `deploy app` button and wait for it to finish.
- 9. Click `Manage App` and go into the `Resources` tab.
- 10. Now turn on the worker by clicking the pencil icon.
- 11. If you want, you can go over and check the application logs to see if everything is running smoothly.
- 12. Once the bot is online in your server, do `[your prefix]setup` (defaults `?`) and you are good to go!
+ 2. Input your bot token into the `TOKEN` field.
+ 3. Put the [ID of your Server](https://support.discordapp.com/hc/en-us/articles/206346498-Where-can-I-find-my-User-Server-Message-ID-) into the `GUILD_ID` field.
+ 4. Put your own ID in the `OWNERS` field (if there are multiple owners, separate them by a comma: `123455,234567,456782`).
+ 5. Input your MongoDB connection URI from the previous section into the `MONGO_URI` field.
+ 6. Input the URL of your log viewer Heroku app (`https://yourlogviewerappname.herokuapp.com`) into the `LOG_URL` field.
+ 7. Click the `deploy app` button and wait for it to finish.
+ 8. Click `Manage App` and go into the `Resources` tab.
+ 9. Now turn on the worker by clicking the pencil icon.
+ 10. If you want, you can go over and check the application logs to see if everything is running smoothly.
+ 11. Once the bot is online in your server, do `[your prefix]setup` (defaults `?`) and you are good to go!
 
 Your bot is ready! Head over to Discord and try it out! If you have any issues, join the [Discord server](https://discord.gg/etJNHCQ).
 

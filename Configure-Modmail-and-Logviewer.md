@@ -23,7 +23,9 @@ The last part is to generate a MongoDB URI, navigate to "Clusters" and click on 
 <img src='https://i.imgur.com/OMI977u.png' height=200></img>
 <img src='https://i.imgur.com/2BcVMGh.png' height=200></img>
 
-This will show a URI under "Copy the SRV address:", copy that, and replace `<PASSWORD>` with the database user password (**not your account password**). The final URI should look something like this:
+This will show a URI under "Copy the SRV address:", copy that, and replace `<PASSWORD>` with the database user password (**not your account password**). Make sure to [urlencode](https://www.urlencoder.io/) your password if it contains any special characters.
+
+The final URI should look something like this:
 
     mongodb+srv://username:password@cluster0-abcde.mongodb.net/
 
@@ -33,9 +35,7 @@ If your URI is followed by `test?retryWrites=true` or anything else, don't inclu
 
 You will also need to deploy another separate log viewer application from [this repo](https://github.com/kyb3r/logviewer). Click on the deploy button over there and fill in the configurations upon request. This is a **separate** Heroku application from the bot and is a simple website that will be used to display your thread logs.
 
-# Modmail
-
-Star the repository before you start 😉 
+# Modmail 
 
 [![Deploy](https://www.herokucdn.com/deploy/button.png)](https://heroku.com/deploy?template=https://github.com/kyb3r/modmail)
 
@@ -51,6 +51,7 @@ Star the repository before you start 😉
  10. If you want, you can go over and check the application logs to see if everything is running smoothly.
  11. Once the bot is online in your server, do `[your prefix]setup` (defaults `?`) and you are good to go!
 
-Your bot is ready! Head over to Discord and try it out! If you have any issues, join the [Discord server](https://discord.gg/etJNHCQ).
+Your bot is ready! Head over to Discord and try it out! If you have any issues, join the [Discord server](https://discord.gg/etJNHCQ). If you like the bot, consider giving the repo a star! ⭐️
 
 **Make sure to give the bot Manage Channels, Manage Messages and View Audit Logs permissions!**
+

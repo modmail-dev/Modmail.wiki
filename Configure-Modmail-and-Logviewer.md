@@ -2,7 +2,7 @@
 
 To be able to store data such as logs, you will need to use your own database.
 
-Modmail supports MongoDB, and you are required to provide a MongoDB connection URI to the bot. You can get a **free** 500MB cluster from [MongoDB Atlas](https://www.mongodb.com/cloud/atlas).
+Modmail supports MongoDB, and you are required to provide a MongoDB connection URI to the bot. You can get a **free** 500MB cluster from [MongoDB Atlas](https://www.mongodb.com/cloud/atlas). (Enough to store 3 million messages)
 
 Upon creating an account, you will be greeted with this page:
 

@@ -51,7 +51,9 @@ You will also need to deploy another separate log viewer application from [this 
  10. If you want, you can go over and check the application logs to see if everything is running smoothly.
  11. Once the bot is online in your server, do `[your prefix]setup` (defaults `?`) and you are good to go!
 
-Your bot is ready! Head over to Discord and try it out! If you have any issues, join the [Discord server](https://discord.gg/etJNHCQ). **If you like the bot, consider giving the repo a star!** ⭐️ 
+Your bot is ready! Head over to Discord and try it out! If you have any issues, join the [Discord server](https://discord.gg/etJNHCQ). 
+
+If you like the bot, consider giving this repository a star 😉 
 
 **Make sure to give the bot Manage Channels, Manage Messages and View Audit Logs permissions!**
 

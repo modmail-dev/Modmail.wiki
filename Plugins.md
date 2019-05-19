@@ -9,7 +9,7 @@ To get approved and officially verified, you need to ensure you follow these gui
 - Try not to be the same class name as another approved plugin
 
 # Creating Plugins
-We use [discord.py rewrite](http://discordpy.readthedocs.io/en/rewrite/) for the bot.
+We use [discord.py](https://discordpy.readthedocs.io/en/latest/) for the bot.
 
 ## Folder Structure
 Your plugin has to be uploaded on Github on a **public repository** (private repositories might be supported in the future). Repository folder structure has to be as follows:
@@ -41,3 +41,6 @@ Create a [`requirements.txt` file](https://pip.pypa.io/en/stable/user_guide/#req
 ```
 python3 -m pip install -r requirements.txt --user -q -q
 ```
+
+## Approval request
+Create a [Pull Request](https://github.com/kyb3r/modmail/pulls) adding your plugin into [`plugins/registry.json`](https://github.com/kyb3r/modmail/blob/master/plugins/registry.json) and we will take a look at it.

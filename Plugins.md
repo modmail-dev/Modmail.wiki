@@ -5,8 +5,8 @@ To get approved and officially verified, you need to ensure you follow these gui
 - The plugin cannot be a feature pending to be added into [Modmail](https://github.com/kyb3r/modmail/issues). You can submit a PR to add it into core modmail.
 - No DM interaction 
 - Core modmail still needs to 100% function
-- Class name cannot be the same as any current class (`Core`, `Modmail`)
-- Try not to be the same class name as another approved plugin
+- Cog name cannot be the same as any current class (`Core`, `Modmail`)
+- Do not to be the same class name as another approved plugin
 
 # Creating Plugins
 We use [discord.py](https://discordpy.readthedocs.io/en/latest/) for the bot.
@@ -25,7 +25,13 @@ root:
         requirements.txt [optional]
 ```
 
-An example can be seen at [fourjr/modmail-plugins](https://github.com/fourjr/modmail-plugins).
+The plugin will be loaded with something similar to
+```py
+# essentially, this means that the main file that contains the cog class should be named after the folder and your plugin name
+bot.load_extension('plugin_name.plugin_name')
+```
+
+An example of a plugin can be seen at [`fourjr/modmail-plugins`](https://github.com/fourjr/modmail-plugins) or any of the plugins in our [registry](https://github.com/kyb3r/modmail/blob/master/plugins/registry.json).
 
 ## Database Interfacing
 Do **not** interact with `bot.db` directly. Fetch a partition and use it:

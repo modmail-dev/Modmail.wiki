@@ -1,33 +1,9 @@
-# Notable Features
-
-## Snippets and Aliases
-
-Snippets are shortcuts for predefined messages that you can send. Add or remove snippets with the `?snippets` command. Custom command aliases are also supported with the `?alias` command.
-
-## Customizability
-
-All customizable features are shown in details here: https://taaku18.github.io/modmail/customization/.
-
-Modmail has a range of configuration variables that you can dynamically alter with the `?config` command. You can use them to change the different aspects of the bot, for example, the embed color, responses, reactions, status, etc. The level of customization is ever growing thanks to our exceptional contributors.
-To view the full list of colors you can use for your embeds please visit this [link](https://github.com/kyb3r/modmail/blob/master/core/_color_data.py)
-
-## Linked Messages
-
-Have you sent something with the `?reply` command by accident? Don't fret, you can delete your original message, and the bot will automatically delete the corresponding message sent to the recipient of the thread! You can also use the `?edit` command to edit a message you sent.
-
-## Thread Logs
-
-Thread conversations are automatically logged with a generated viewable website of the complete thread. Logs are rendered with styled HTML and presented in an aesthetically pleasing way—it blends seamlessly with the mobile version of Discord.
-
-<img src="https://i.imgur.com/6L9aaNw.png" align="center" height="350">
-
----
 
 # Commands
 
-In Discord, type `?help command-name` for help on a specific command. 
+In Discord, type `?help` do get a full list of commands and `?help command-name` to get more detailed help for each command.
 
-## Modmail Commands 
+## Modmail Commands (Out of date)
 
 | Command Name   | Description                                                |
 |----------------|------------------------------------------------------------|

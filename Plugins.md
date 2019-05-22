@@ -10,7 +10,7 @@ To get approved and officially verified, you need to ensure you follow these gui
 # Creating Plugins
 We use [discord.py](https://discordpy.readthedocs.io/en/latest/) for the bot and plugins take the form of [Cog](https://discordpy.readthedocs.io/en/latest/ext/commands/cogs.html).
 
-Short example
+Short example:
 ```py
 from discord.ext import commands
 

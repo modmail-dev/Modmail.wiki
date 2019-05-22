@@ -12,7 +12,7 @@ We use [discord.py](https://discordpy.readthedocs.io/en/latest/) for the bot. An
 
 ## Folder Structure
 Your plugin has to be uploaded on Github on a **public repository** (private repositories might be supported in the future). Repository folder structure has to be as follows:
-```
+```yaml
 root:
     plugin_name:
         ..

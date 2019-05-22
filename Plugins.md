@@ -48,5 +48,21 @@ Create a [`requirements.txt` file](https://pip.pypa.io/en/stable/user_guide/#req
 python3 -m pip install -r requirements.txt --user -q -q
 ```
 
+## Exposed events
+
+The bot dispatches custom events in order to aid plugin developers to extend Modmail functionality.
+
+Currently, the only custom event is `on_thread_ready` which is dispatched when a thread channel is created and `genesis_message` (info embed) is sent.
+
+e.g. 
+
+```py
+@commands.Cog.listener()
+async def on_thread_ready(self, thread):
+    msg = thread.genesis_message
+    ... # do stuff
+```
+
+
 ## Approval request
 Create a [Pull Request](https://github.com/kyb3r/modmail/pulls) adding your plugin into [`plugins/registry.json`](https://github.com/kyb3r/modmail/blob/master/plugins/registry.json) and we will take a look at it.

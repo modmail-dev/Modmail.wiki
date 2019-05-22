@@ -46,10 +46,13 @@ root:
 
 The plugin will be loaded with something similar to
 ```py
-# essentially, this means that the main file that contains the cog class should be named after the folder and your plugin name
-bot.load_extension('plugin_name.plugin_name')
+bot.load_extension('username.plugin_name.plugin_name')
 ```
 
+To install a plugin that is not in the official registry, type:
+```
+?plugin add githubusername/plugin_name/plugin_name
+``
 An example of a plugin can be seen at [`fourjr/modmail-plugins`](https://github.com/fourjr/modmail-plugins) or any of the plugins in our [registry](https://github.com/kyb3r/modmail/blob/master/plugins/registry.json).
 
 ## Database Interfacing

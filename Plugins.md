@@ -37,10 +37,10 @@ An example of a plugin can be seen at [`fourjr/modmail-plugins`](https://github.
 Do **not** interact with `bot.db` directly. Fetch a partition and use it:
 ```python
 def __init__(self, bot):  # in the class init
-    self.db = bot.plugin_db.get_partition(self)
+    self.coll = bot.plugin_db.get_partition(self)
 ```
 
-`self.db` is a [motor.motor_asyncio.AsyncIOMotorCollection](https://motor.readthedocs.io/en/stable/api-asyncio/asyncio_motor_collection.html)
+`self.coll` is a [motor.motor_asyncio.AsyncIOMotorCollection](https://motor.readthedocs.io/en/stable/api-asyncio/asyncio_motor_collection.html)
 
 ## Additional PIP requirements
 Create a [`requirements.txt` file](https://pip.pypa.io/en/stable/user_guide/#requirements-files) in the plugin folder. Packages listed here would be installed via something similar to the following command:

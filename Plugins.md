@@ -3,10 +3,9 @@ To get approved and officially verified, you need to ensure you follow these gui
 - Supporting Python 3.7 (and above)
 - No malicious intent
 - The plugin cannot be a feature pending to be added into [Modmail](https://github.com/kyb3r/modmail/issues). You can submit a PR to add it into core modmail.
-- No DM interaction 
-- Core modmail still needs to 100% function
+- Core modmail still needs to 100% function.
 - Cog name cannot be the same as any current class (`Core`, `Modmail`)
-- Do not to be the same class name as another approved plugin
+- Cannot be the same class name as another approved plugin
 
 # Creating Plugins
 We use [discord.py](https://discordpy.readthedocs.io/en/latest/) for the bot.

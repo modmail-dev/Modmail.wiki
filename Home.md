@@ -1,7 +1,7 @@
 
 # Commands
 
-In Discord, type `?help` do get a full list of commands and `?help command-name` to get more detailed help for each command.
+In Discord, type `?help` to get a full list of commands and `?help command-name` to get more detailed help for each command.
 
 ## Configuration Variables (Config Vars)
 

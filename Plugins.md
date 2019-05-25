@@ -75,7 +75,9 @@ python3 -m pip install -r requirements.txt --user -q -q
 
 The bot dispatches custom events in order to aid plugin developers to extend Modmail functionality.
 
-Currently, the only custom event is `on_thread_ready` which is dispatched when a thread channel is created and `genesis_message` (info embed) is sent.
+Currently, we have two custom events:
+- `on_plugin_ready` which is dispatched when the plugin is fully loaded and ready to be used.
+- `on_thread_ready` which is dispatched when a thread channel is created and the `genesis_message` (info embed) is sent.
 
 e.g. 
 

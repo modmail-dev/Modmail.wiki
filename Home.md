@@ -3,52 +3,7 @@
 
 In Discord, type `?help` do get a full list of commands and `?help command-name` to get more detailed help for each command.
 
-## Modmail Commands (Out of date)
-
-| Command Name   | Description                                                |
-|----------------|------------------------------------------------------------|
-| setup          | Sets up the server for Modmail.                            |
-| reply          | Replies to users using this command.                       |
-| anonreply      | Replies to users anonymously.                              |
-| edit           | Edits a message that was sent using the reply command.     |
-| contact        | Creates a thread with a specified member.                  |
-| close          | Closes the current thread.                                 |
-| close silently | Closes the current thread silently without mention.        |
-| move           | Moves the thread channel to a specified category.          |
-| logs           | Shows a list of previous Modmail thread logs of a member.  |
-| block          | Blocks a user from using Modmail.                          |
-| unblock        | Unblocks a user from using Modmail.                        |
-| blocked        | Returns a list of blocked users.                           |
-| nsfw           | Flags a Modmail thread as nsfw.                            |
-| snippets       | Returns a list of snippets that are currently set.         |
-| snippets del   | Removes a snippet from the bot config.                     |
-| snippets add   | Adds a snippet to the bot config.                          |
-
-## Utility Commands
-
-| Command Name     | Description                                                  |
-|------------------|--------------------------------------------------------------|
-| help             | Shows the help message.                                      |
-| update           | Checks for new versions and updates the bot.                 |
-| github           | Shows the GitHub user your bot is linked to.                 |
-| alias            | Returns a list of aliases that are currently set.            |
-| alias del        | Removes an alias from the bot configuration.                 |
-| alias add        | Adds an alias to the bot configuration.                      |
-| about            | Shows information about the bot.                             |
-| activity         | Sets a custom activity status for the bot.                   |
-| ping             | Pong! Returns your websocket latency.                        |
-| eval             | Execute Python code (Bot owner only)                         |
-| config           | Manually change configuration for the bot.                   |
-| config del       | Deletes a key from the config.                               |
-| config get       | Shows the configuration variables that are currently set.    |
-| config set       | Sets a configuration variable.                               |
-| changelog        | Returns a list of recent changes made to the bot.            |
-| notify [role]    | Pings once when a new reply in the thread has been received. |
-| sub [role]       | Pings for every new message until you unsubscribe.           |
-| unsub [role]     | Removes you from the notification list of the thread.        |
-| note             | Leave a note in the thread for the log history.              |
-
-## Configuation Variables (Config Vars)
+## Configuration Variables (Config Vars)
 
 These are currently all the valid configuration variables you can change with the `config set` command.
 
@@ -56,8 +11,6 @@ These are currently all the valid configuration variables you can change with th
 |---------------------|------------------------------------------------------------|
 | prefix              | The prefix of the bot (defaults to `?`).                   |
 | mention             | The message at the start of each thread.                   |
-| activity_type       | The activity type, accepted values: `0-3`. 0: playing, 1: streaming, 2: listening, 3: watching |
-| activity_message    | The activity message. (ie. playing **tic-tac-toe**)        |
 | twitch_url          | The twitch URL when activity_type is set to 1 (streaming). |                    
 | disable_autoupdates | Set to "true" or "yes" will disables automated updates.    |
 | log_channel_id      | Set the channel where bot logs will be sent.               |

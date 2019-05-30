@@ -2,58 +2,75 @@
 
 To be able to store data such as logs, you will need to use your own database.
 
-Modmail supports MongoDB, and you are required to provide a MongoDB connection URI to the bot. You can get a **free** 500MB cluster from [MongoDB Atlas](https://www.mongodb.com/cloud/atlas). (Enough to store 3 million messages)
+Modmail supports MongoDB and you are required to provide a MongoDB connection string to the bot. You can get a **free** 500MB cluster from [MongoDB Atlas](https://www.mongodb.com/cloud/atlas), which is enough to store around 3 million messages.
 
 Upon creating an account, you will be greeted with this page:
 
-![Free Tier](https://i.imgur.com/shZ7Sey.png)
+![Free Tier](https://docs.atlas.mongodb.com/_images/build-cluster-prompt.png)
 
-Select one of the servers marked with "FREE TIER AVAILABLE" for the free option and click on "Create Cluster".
+Select one of the servers marked with `FREE TIER AVAILABLE` and click on `Create Cluster`. It will only take a couple of minutes to configure everything for you.
 
-<img src="https://i.imgur.com/Hem2OKc.png" align="right" height="200"></img>
-<img src="https://i.imgur.com/jF3nISZ.png" align="right" height="200"></img>
+Follow the "Getting Started" tutorial on the bottom left:
 
-Follow the "Getting Started" tutorial on the bottom left, by creating a database user, whitelisting your IP, and connect to the cluster. When whitelisting you IP, be sure to select ALLOW ACCESS FROM ANYWHERE since Heroku does not grant a fixed IP. 
+### Creating a database user
 
-Your IP should look something like this, with `0.0.0.0/0`:
+Go to the `Database Access` section in the `security` tab. Click on `+ Add New User` to create a new user, whereupen a new screen will pop up. Select `Read and write to any database`, so the bot can properly store the data. Choose a username and password, but make sure the password doesn't contain any special character like `!`, `-`, `?`, ... Finally, click `Add User` to finish the creation.
 
-![whitelisting](https://i.imgur.com/mILuQ5U.png')
+![Create User](https://i.imgur.com/pdo8GLg.png)
 
-The last part is to generate a MongoDB URI, navigate to "Clusters" and click on "CONNECT" (as shown in "Getting Started"). From the popup, select the middle option "Connect Your Application", and then the first option "Short SRV connection string". 
-<img src='https://i.imgur.com/OMI977u.png' height=200></img>
-<img src='https://i.imgur.com/2BcVMGh.png' height=200></img>
+### Whitelisting IPs
 
-This will show a URI under "Copy the SRV address:", copy that, and replace `<PASSWORD>` with the database user password (**not your account password**). Make sure to [urlencode](https://www.urlencoder.io/) your password if it contains any special characters.
+Go to the `Network Access` section in the `security` tab. Click on `+ Add IP Address` to add an IP address, whereupon a new screen will pop up. Click the `Allow Access From Everywhere` button and `0.0.0.0/0` should appear in the `Whitelist Entry:`. If not, make sure to put it there manually. Finally, click `Confirm` to confirm your changes.
 
-The final URI should look something like this:
+![Whitelisting IPs](https://i.imgur.com/hMEZw4Q.png)
 
-    mongodb+srv://username:password@cluster0-abcde.mongodb.net/
+### Obtaining a connection string
 
-If your URI is followed by `test?retryWrites=true` or anything else, don't include it.
+The last part is to generate a Mongo URI. Go to the `Clusters` section in the `Atlas` tab. Click on `Connect` on the left side of your Cluster dashboard. This will open up a new screen where you have three options. For our purposes, select the middle option `Connect Your Application`
 
-# Deploying the Log Viewer
+![Connection String](https://i.imgur.com/RlvSgmh.png)
 
-You will also need to deploy another separate log viewer application from [this repo](https://github.com/kyb3r/logviewer). Click on the deploy button over there and fill in the configurations upon request. This is a **separate** Heroku application from the bot and is a simple website that will be used to display your thread logs.
+A second screen will pop up, asking for your driver version. You can leave this as is. You need to copy the connection string, which can be easily done by clicking the `Copy` button. Paste this in Notepad or elsewhere as you will need it later on. Mongo Atlas automaticly adds some things to the connection string, but you don't need those: delete the `test?retryWrites=true&w=majority` part. The last thing you need to do is replacing the `<password>` with the password for your user, which you created in the first step.
 
-# Modmail 
+The final URI should look something like this: `mongodb+srv://Papiersnipper:MyPassword@modmail-rdm99.mongodb.net/`
+
+![Connection String - 2](https://i.imgur.com/UIAhrZ1.png)
+
+## Deploying the Log Viewer
+
+You will need to deploy another separate log viewer application from [this repository](https://github.com/kyb3r/logviewer). Scroll down and click the `Deploy to Heroku` button over there. This Heroku application is **separate** from the bot; it's a simple website that will be used to display your thread logs. Choose a name for your app and paste your Mongo URI in the config vars. After you click the `Deploy App` button, it will start creating the website.
+
+After that's done building, click the `View` button. It will redirect you to the logviewer homescreen. Copy the link in the address bar and paste it in Notepad or elsewhere as you will need it later on.
+
+![Heroku Logviewer](https://i.imgur.com/tmiPfTL.png)
+
+# Modmail
 
 [![Deploy](https://www.herokucdn.com/deploy/button.png)](https://heroku.com/deploy?template=https://github.com/kyb3r/modmail)
 
- 1. Input a name of your choice for your app, the Heroku app name is not important.
- 2. Input your bot token into the `TOKEN` field.
- 3. Put the [ID of your Server](https://support.discordapp.com/hc/en-us/articles/206346498-Where-can-I-find-my-User-Server-Message-ID-) into the `GUILD_ID` field.
- 4. Put your own ID in the `OWNERS` field (if there are multiple owners, separate them by a comma: `123455,234567,456782`).
- 5. Input your MongoDB connection URI from the previous section into the `MONGO_URI` field.
- 6. Input the URL of your log viewer Heroku app (`https://yourlogviewerappname.herokuapp.com`) into the `LOG_URL` field.
- 7. Click the `deploy app` button and wait for it to finish.
- 8. Click `Manage App` and go into the `Resources` tab.
- 9. Now turn on the worker by clicking the pencil icon.
- 10. If you want, you can go over and check the application logs to see if everything is running smoothly.
- 11. Once the bot is online in your server, do `[your prefix]setup` (defaults `?`) and you are good to go!
+Step 1: Choose name of choice for your app, the Heroku app name is not important.
 
-Your bot is ready! Head over to Discord and try it out! If you have any issues, join the [Discord server](https://discord.gg/etJNHCQ). 
+Step 2: Put your [bot's token](https://github.com/kyb3r/modmail/wiki/Installation#creating-a-bot-account) in the `TOKEN` field.
 
-If you like the bot, consider giving this repository a star 😉 
+Step 3: Put the [ID of your Server](https://support.discordapp.com/hc/en-us/articles/206346498-Where-can-I-find-my-User-Server-Message-ID-) into the `GUILD_ID` field.
 
-**Make sure to give the bot Manage Channels, Manage Messages and View Audit Logs permissions!**
+Step 4: Put your own ID in the `OWNERS` field. If there are multiple owners, separate them by a comma: `180314310298304512, 355790471219511297, 325012556940836864`.
 
+Step 5: Put your Mongo connection URI from the previous section in the `MONGO_URI` field.
+
+Step 6: Put the URL of your log viewer Heroku app (`https://yourlogviewerappname.herokuapp.com`) in the `LOG_URL` field.
+
+Step 7: Click the `deploy app` button and wait for it to finish.
+
+Step 8: Click `Manage App` and go into the `Resources` tab, turn on the worker by clicking the pencil icon next to it.
+
+Step 9: If you want, you can go over and check the application logs to see if everything is running smoothly. If any unexpected errors pop up, join the [support server](https://discord.gg/etJNHCQ) and DM Modmail. Our support members will help you figuering out the issue and show you how to fix it.
+
+Step 10: Once the bot is online in your server, 
+make sure to give it `Manage Channels`, `Manage Messages` and `View Audit Logs` permissions. Then run the `?setup` command and you are good to go!
+
+---
+
+Congratulations! Your bot is ready! Head over to Discord and try it out! If you have any issues or questions, join the [Discord server](https://discord.gg/etJNHCQ).
+
+If you like the bot, consider giving this repository a star 😉. If you want to support the developers financially, subscribe to the [Patreon page](https://www.patreon.com/kyber).

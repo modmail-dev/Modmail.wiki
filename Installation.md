@@ -1,35 +1,43 @@
 # Prerequisites
 
-Star the repo before you get started 😉. You may choose to follow this tutorial or visit the interactive tutorial by Taki's Blog here
-https://taaku18.github.io/modmail/installation/. 
+> Star the repo before you get started 😉. You may choose to follow this tutorial or visit the interactive tutorial by Taki's Blog here: https://taaku18.github.io/modmail/installation/. 
 
-## Heroku Account
+## 1: Heroku Account
 
-You need to make a Heroku account. Make one at https://www.heroku.com/. 
+You need to make a Heroku account to host the bot. Make one at https://www.heroku.com/. 
 
-## Creating a bot account
+## 2: Discord Bot Account
 
-You will need to create a bot application for Discord API.
+## 2.1: Create a bot
 
- 1. Head over to the [Applicatons Page](https://discordapp.com/developers/applications/me).
- 2. Click on "New Application". Give your bot a name, and optionally, a picture and a description.
- 3. From the sidebar (or navigation bar), navigate to the "Bot" page.
- 4. Under "BUILD-A-BOT", click on "Add Bot". Then confirm by pressing "Yes, do it!".
- 5. Click "Click to Reveal Token", and copy down the bot token. This is what you'll be using to login to your bot. 
+You will need to create a bot application to interact with the Discord API. Head over to the [applications page](https://discordapp.com/developers/applications/me). Log in - if you're not already logged in - and click on `New Application`. Give it a name and click `Confirm` to register your bot.
 
-**Make sure to keep this token private as anyone who has it can control (or "hack") your bot and potentially cause malicious damages. If you feel that your token has been leaked, click on "Regenerate" to void and create a new bot token.**
+![Discord New Application](https://i.imgur.com/sTsk6wz.png)
 
- 6. To invite the bot to your server, from the sidebar (or navigation bar), navigate to the "OAuth2" page.
- 7. Scroll down and check the "bot" box (as seen below).
+A new screen should pop up. Navigate to the `Bot` section and click on `Add Bot`. Click on `Yes, do it!` to confirm.
 
-![sample image](https://i.imgur.com/znQdjyj.png)
+![Discord Build-A-Bot](https://i.imgur.com/6MikkYq.png)
 
- 8. For the bot to function correctly, after step 7, scroll down to the bottom, and check "View Audit Log", "Manage Channels", and "Manage Messages". 
- 9. To finish inviting your bot, locate the URL (which looks something like: `https://discordapp.com/api/oauth2/authorize?client_id=539678006717841449&permissions=8336&scope=bot`), and open that in the browser.
- 10. You may need to log in to Discord, select your guild, check all the permissions (there should be three), and click "Authorize".
- 11. Congratulations! You should now see your bot offline in your server.
- 
----
+### 2.2: Obtain a token
+
+After this, a dashboard for your bot will open. Give your bot a nice profile picture if you want to. It's recommended you switch off the `Public Bot` option: no one, except you, will be able to add this bot to his/her server. The last thing you want to do here, is copying the token. Paste this in Notepad or elsewhere as you will need it later on.
+
+**Make sure to keep this token private since anyone who has it can control (or "hack") your bot and potentially cause malicious damages. If you feel that your token has been leaked, click on `Regenerate` to invalidate the old one and create a new bot token.**
+
+![Discord Token](https://i.imgur.com/w8aR2bK.png)
+
+### 2.3: Get an invite link
+
+The last thing you need to do on Discord's side in obtaining an invite link for the bot. To do this, head over to the `OAuth2` tab. Scroll down a bit and select the `Bot` section. Scroll a bit further down and you will see a few permissions. Make sure to select `View Audit Log`, `Manage Channels` and `Manage Messages`.
+
+![Discord Invite Link](https://i.imgur.com/eK8gQbf.png)
+
+### 2.4: Invite the bot
+
+`Copy` the link and paste it in your address bar. A new screen will open; choose your server and select all options. Click on authorize and your bot should be offline in your server.
+
+![Discord Invite](https://i.imgur.com/iAQ2u0w.png)
+
 --- 
 
 ## You're now ready for the next step to set up Modmail.

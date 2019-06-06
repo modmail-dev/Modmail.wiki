@@ -52,9 +52,20 @@ bot.load_extension('username.plugin_name.plugin_name')
 To install a plugin that is not in the official registry, type:
 
 ```
-?plugin add githubusername/plugin_name/plugin_name
+?plugin add githubusername/plugin_name/plugin_name[@branch]
 ```
 An example of a plugin can be seen at [`fourjr/modmail-plugins`](https://github.com/fourjr/modmail-plugins) or any of the plugins in our [registry](https://github.com/kyb3r/modmail/blob/master/plugins/registry.json).
+
+### Branch parameter 
+The branch parameter is **optional** (default to `master`) and can be used to test in-development/unstable plugins with a development branch. 
+
+Users will always be updated to the latest version. Thus, if there is a broken plugin on the latest version, users would not be able to use the plugin. 
+
+#### Best Practices 
+1. Create a development branch 
+2. Push to it until you are confident that your code is stable 
+3. Merge it into `master` using pull requests or `git merge -v dev --squash `
+4. Update your plugin! 
 
 ## Database Interfacing
 Do **not** interact with `bot.db` directly. Fetch a partition and use it:

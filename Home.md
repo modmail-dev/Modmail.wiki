@@ -1,31 +1,21 @@
+# Modmail Wiki
 
-# Commands
+## Getting Started with Modmail
 
-In Discord, type `?help` to get a full list of commands and `?help command-name` to get more detailed help for each command.
+To get started with Modmail first you will need to deploy your own bot, you can do so by following the [Installation Wiki Page](https://github.com/kyb3r/modmail/wiki/Installation) After you have done that don't forget to star the wiki! If you are confused on how to use the bot read the [Usage Page (coming soon)] If you have questions about the bot view the [FAQ(getting moved to Wiki very very soon)](https://github.com/StephenDaDev/modmailfaq/blob/master/faq.md) or [Join our Server](https://discord.gg/j5e9p8w)
 
-## Configuration Variables (Config Vars)
+## Setting up your Permissions
 
-These are currently all the valid configuration variables you can change with the `config set` command.
+Once you have deployed your Modmail bot you will need to set up the bot permissions, there is a [Permissions Help Page](https://github.com/kyb3r/modmail/wiki/Permissions) If you have read the page and still need assistance reach out to our Support Team by DMing Modmail in [Our Server](https://discord.gg/j5e9p8w)
 
-| Name                | Description                                                |
-|---------------------|------------------------------------------------------------|
-| prefix              | The prefix of the bot (defaults to `?`).                   |
-| mention             | The message at the start of each thread.                   |
-| twitch_url          | The twitch URL when activity_type is set to 1 (streaming). |                    
-| disable_autoupdates | Set to "true" or "yes" will disables automated updates.    |
-| log_channel_id      | Set the channel where bot logs will be sent.               |
-| main_category_id    | Set the category where new threads spawn.                  |
-| sent_emoji          | Changes the sent emoji (defaults to ✅).                   |
-| blocked_emoji       | Changes the blocked emoji (defaults to 🚫).                |
-| mod_tag             | The footer text in the mod reply embed (defaults to your highest role name). |
-| mod_color           | The color of the mod reply embed in hexadecimal format or accepted color name (defaults to green - `2ecc71`). |
-| recipient_color     | The color of the recipient's message embed in hexadecimal format or accepted color name (defaults to gold - `f1c40f`). |
-| main_color          | The general color of Modmail in hexadecimal format or accepted color name (defaults to blurple - `7289da`). |
-| anon_username       | The name of the anonymous user for use with the anonreply command (defaults to be the same as mod_tag configuration). |
-| anon_avatar_url     | The icon URL in the anonymous reply embed (defaults to the guild's icon URL). |
-| disable_recipient_thread_close | By default, the recipients can close their ticket. Use this command to disable it. |
-| activity playing, listening to, watching, streaming  |You can set a custom activity for the bot using the activity command. Do [p]activity for more info. Note: Listening MUST be followed by to, When activity type is set to streaming, you        can set the linked twitch page: ?config set twitch_url https://www.twitch.tv/somechannel/ and finally, you can clear the activity by using the command ?activity clear |
-   
+## Editing your Config
 
+If you don't like how your Modmail is right now that's OK! Our Core Dev team has added tons of configuration options to the bot! You can find out what you can do by viewing the [Config Vars Page](https://github.com/kyb3r/modmail/wiki/Config) You can see how to use these on the [Config Command Usage Page (coming soon)]
 
-Accepted color names can be found here: https://github.com/kyb3r/modmail/wiki/Color-Names.
+## Contributing to the Project
+
+Here at Modmail, we love new contributions to the project, you can do this via two ways, you can add a plugin (for less Modmail related things) or you can add core functionality to the bot by making a pull request. For info on how to make a plugin and what is allowed in plugins please view the [Plugin Development Page]
+
+## Supporting the Devs
+
+If you like what the Dev's are doing you can Star the Repo or check out [kyb3r's patreon](https://www.patreon.com/kyber)

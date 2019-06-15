@@ -2,7 +2,7 @@
 
 ## Getting Started with Modmail
 
-To get started with Modmail first you will need to deploy your own bot, you can do so by following the [Installation Wiki Page](https://github.com/kyb3r/modmail/wiki/Installation) After you have done that don't forget to star the wiki! If you are confused on how to use the bot read the [Usage Page (coming soon)] If you have questions about the bot view the [FAQ(getting moved to Wiki very very soon)](https://github.com/StephenDaDev/modmailfaq/blob/master/faq.md) or [Join our Server](https://discord.gg/j5e9p8w)
+To get started with Modmail first you will need to deploy your own bot, you can do so by following the [Installation Wiki Page](https://github.com/kyb3r/modmail/wiki/Installation) After you have done that don't forget to star the wiki! If you are confused on how to use the bot read the [Usage Page (coming soon)] If you have questions about the bot view the [FAQ](https://github.com/kyb3r/modmail/wiki/Frequently-Asked-Questions-(FAQ)) or [Join our Server](https://discord.gg/j5e9p8w)
 
 ## Setting up your Permissions
 

@@ -5,3 +5,4 @@
   - [Separate server setup](https://github.com/kyb3r/modmail/wiki/Seperate-Server-Setup)
 - [Color Names](https://github.com/kyb3r/modmail/wiki/Color-Names)
 - [Permissions](https://github.com/kyb3r/modmail/wiki/Permissions)
+- [Config](https://github.com/kyb3r/modmail/wiki/Config)

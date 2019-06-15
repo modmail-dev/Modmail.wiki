@@ -1,4 +1,5 @@
 - [Home](https://github.com/kyb3r/modmail/wiki)
+- [FAQ](https://github.com/kyb3r/modmail/wiki/Frequently-Asked-Questions-(FAQ))
 - [Plugins](https://github.com/kyb3r/modmail/wiki/Plugins)
 - [Commands](https://github.com/kyb3r/modmail/wiki/)
 - [Installation](https://github.com/kyb3r/modmail/wiki/Installation)

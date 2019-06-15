@@ -1,4 +1,5 @@
-- [**Plugins**](https://github.com/kyb3r/modmail/wiki/Plugins)
+- [Home](https://github.com/kyb3r/modmail/wiki)
+- [Plugins](https://github.com/kyb3r/modmail/wiki/Plugins)
 - [Commands](https://github.com/kyb3r/modmail/wiki/)
 - [Installation](https://github.com/kyb3r/modmail/wiki/Installation)
   - [Configure Modmail and Logviewer](https://github.com/kyb3r/modmail/wiki/Configure-Modmail-and-Logviewer)

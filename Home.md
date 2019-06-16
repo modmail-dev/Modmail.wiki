@@ -19,3 +19,7 @@ Here at Modmail, we love new contributions to the project, you can do this via t
 ## Supporting the Devs
 
 If you like what the Dev's are doing you can Star the Repo or check out [kyb3r's patreon](https://www.patreon.com/kyber)
+Patreon Benefits also include:
+1. Bot Setup & Hosting
+2. Patreon Role in [Discord](https://discord.gg/j5e9p8w)
+3. Access to a behind the scenes 

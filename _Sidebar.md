@@ -1,6 +1,6 @@
 - [Home](https://github.com/kyb3r/modmail/wiki)
 - [FAQ](https://github.com/kyb3r/modmail/wiki/Frequently-Asked-Questions-(FAQ))
-- [Installation](https://github.com/kyb3r/modmail/wiki/Installation)
+- [Heroku Installation](https://github.com/kyb3r/modmail/wiki/Installation)
   - [Configure Modmail and Logviewer](https://github.com/kyb3r/modmail/wiki/Configure-Modmail-and-Logviewer)
   - [Separate Server Setup](https://github.com/kyb3r/modmail/wiki/Seperate-Server-Setup)
 - [Permissions](https://github.com/kyb3r/modmail/wiki/Permissions)

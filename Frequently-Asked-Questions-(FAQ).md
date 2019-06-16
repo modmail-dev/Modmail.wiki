@@ -1,5 +1,5 @@
 # Modmail's Frequently Asked Questions
-## Last Updated ~ July 10th, 2019
+## Last Updated ~ June 10th, 2019
 
 #### 1. What is Modmail?
 ##### Modmail is akin to Reddit's Modmail both in functionality and purpose. It serves as a shared inbox for server staff to communicate with their users, and vice versa, in a seamless way.

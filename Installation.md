@@ -1,7 +1,5 @@
 # Prerequisites
 
-> Star the repo before you get started 😉. You may choose to follow this tutorial or visit the interactive tutorial by Taki's Blog here: https://taaku18.github.io/modmail/installation/. 
-
 ## 1: Heroku Account
 
 You need to make a Heroku account to host the bot. Make one at https://www.heroku.com/. 

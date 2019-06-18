@@ -1,6 +1,7 @@
 # Prerequisites
 
 > Star the repo before you get started 😉. If you want to setup Modmail locally, follow Taki's Blog: https://taaku18.github.io/modmail/local-hosting/. 	
+*Many of our users have been looking for the interactive guide. It has been deleted, please use this guide to setup Modmail on Heroku, If you are confused please contact out support team.*
 
 ## 1: Heroku Account
 

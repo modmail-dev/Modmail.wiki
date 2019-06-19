@@ -8,6 +8,18 @@ These are currently all the valid configuration variables you can change with th
 | mention             | The message at the start of each thread.                   |
 | twitch_url          | The twitch URL when activity_type is set to 1 (streaming). |                    
 | disable_autoupdates | Set to "true" or "yes" will disable automated updates.    |
+| guild_age           | Specific date that member must be in guild before using modmail. |  
+| close_emoji         | Emoji used if user accidentally made a thread. Only if `disable_recipient_thread_close` is not set. (defaults to 🔒)
+| mod_typing          | Shows when moderator starts typing in thread channel. (default is off)|
+| user_typing         | Shows when user starts typing to bot. (default is off) |
+| thread_close_title  | Title of the message the user will receive when thread is closed. |
+| thread_close_response | Content message user will receive when the thread is closed. | 
+| thread_close_footer | Footer of message that user will receive when thread is closed.|
+| thread_close_self_response | Message that the user will receive if the thread was closed by themselves.|
+| thread_creation_response | Message that shows when user has opened a thread. |
+| reply_without_command | Making all non-command messaged to be forwarded to the user without command. `?reply` |
+| thread_creation_title | Title of the message the user will receive when the thread is opened. | 
+| account_age         | Specific time accounts must have before using modmail. (Prevents spam.) |
 | log_channel_id      | Set the channel where bot logs will be sent.               |
 | main_category_id    | Set the category where new threads spawn.                  |
 | sent_emoji          | Changes the sent emoji (defaults to ✅).                   |

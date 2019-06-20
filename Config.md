@@ -29,6 +29,7 @@ These are currently all the valid configuration variables you can change with th
 | recipient_color     | The color of the recipient's message embed in hexadecimal format or accepted color name (defaults to gold - `f1c40f`). |
 | main_color          | The general color of Modmail in hexadecimal format or accepted color name (defaults to blurple - `7289da`). |
 | anon_username       | The name of the anonymous user for use with the anonreply command (defaults to be the same as mod_tag configuration). |
+| anon_tag            | Sets the tag for author section of an embed for anonreply. (Default is `Response`) |
 | anon_avatar_url     | The icon URL in the anonymous reply embed (defaults to the guild's icon URL). |
 | disable_recipient_thread_close | By default, the recipients can close their ticket. Use this command to disable it. |
 | activity playing, listening to, watching, streaming  |You can set a custom activity for the bot using the activity command. Do [p]activity for more info. Note: Listening MUST be followed by to, When activity type is set to streaming, you can set the linked twitch page: ?config set twitch_url https://www.twitch.tv/somechannel/ and finally, you can clear the activity by using the command ?activity clear |

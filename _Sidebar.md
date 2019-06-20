@@ -8,5 +8,4 @@
 - [Config](https://github.com/kyb3r/modmail/wiki/Config)
 - [Usage](https://github.com/kyb3r/modmail/wiki/Modmail-Usage)
 - [Plugins](https://github.com/kyb3r/modmail/wiki/Plugins)
-- [Commands](https://github.com/kyb3r/modmail/wiki/)
 - [Color Names](https://github.com/kyb3r/modmail/wiki/Color-Names)

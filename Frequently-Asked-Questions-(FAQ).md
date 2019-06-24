@@ -2,10 +2,10 @@
 ## Last Updated ~ June 17th, 2019
 
 #### 1. What is Modmail?
-##### Modmail is akin to Reddit's Modmail both in functionality and purpose. It serves as a shared inbox for server staff to communicate with their users, and vice versa, in a seamless way.
+##### Modmail is similar to Reddit's Modmail both in functionality and purpose. It serves as a shared inbox for server staff to communicate with their users in a seamless way.
 
 #### 2. Can I invite Modmail?
-##### Due to the nature of how Modmail works, you can't invite the bot. You need to deploy your own by following the [tutorial on the wiki](https://github.com/kyb3r/modmail/wiki/Installation). Alternatively, you can make use of the hosting service for Patrons. For more details, visit [Kyber's patreon](https://patreon.com/kyber) or the [support server for Modmail](https://discord.gg/j5e9p8w).
+##### Due to the nature of how Modmail works, you can't invite a global instance. You need to deploy your own by following the [tutorial on the wiki](https://github.com/kyb3r/modmail/wiki/Installation). We understand that this may be overwhelming for some, but that is the tradeoff for complete customizability and control over your bot and data. Alternatively, you can make use of the hosting service for Patrons. For more details, visit [Kyber's patreon](https://patreon.com/kyber) or the [support server for Modmail](https://discord.gg/j5e9p8w). 
 
 #### 3. How does Modmail work?
 ##### Modmail utilizes the Discord API to interact with the platform. When someone sends a DM to the bot, it will create a new thread. Members of the moderation team can reply by using the ``?reply`` command, whereupon the bot will redirect that message to the recipient. Once a conversation is over,  you can use the ``?close`` command. After a thread is closed you will be given a highly complex log on your own logviewer. You can also make snippets and command aliases for ease of use.

@@ -27,4 +27,6 @@ Patreon Benefits also include:
 1. Bot Setup & Hosting 
 2. Patreon Role in [Discord](https://discord.gg/j5e9p8w)
 3. Access to a behind the scenes
-4.A special place for you în the sponsors section! 
+Sponsor Tier:
+1. All Other Benefits
+2. Card in Sponsors Command

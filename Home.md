@@ -2,7 +2,7 @@
 
 ## Getting Started with Modmail
 
-To get started with Modmail first you will need to deploy your own bot, you can do so by following the [Installation Wiki Page](https://github.com/kyb3r/modmail/wiki/Installation) After you have done that don't forget to star the wiki!We would be happy for you to do so If you are confused on how to use the bot read the [Usage Page](https://github.com/kyb3r/modmail/wiki/Modmail-Usage) If you have questions about the bot view the [FAQ](https://github.com/kyb3r/modmail/wiki/Frequently-Asked-Questions-(FAQ)) or [Join our Server](https://discord.gg/j5e9p8w)
+To get started with Modmail first you will need to deploy your own bot, you can do so by following the [Installation Wiki Page](https://github.com/kyb3r/modmail/wiki/Installation) After you have done that don't forget to star the wiki!If you are confused on how to use the bot read the [Usage Page](https://github.com/kyb3r/modmail/wiki/Modmail-Usage) If you have questions about the bot view the [FAQ](https://github.com/kyb3r/modmail/wiki/Frequently-Asked-Questions-(FAQ)) or [Join our Server](https://discord.gg/j5e9p8w)
 
 ## Setting up your Permissions
 
@@ -24,6 +24,7 @@ Here at Modmail, we love new contributions to the project, you can do this via t
 
 If you like what the Dev's are doing you can Star the Repo or check out [kyb3r's patreon](https://www.patreon.com/kyber)
 Patreon Benefits also include:
-1. Bot Setup & Hosting
+1. Bot Setup & Hosting 
 2. Patreon Role in [Discord](https://discord.gg/j5e9p8w)
-3. Access to a behind the scenes 
+3. Access to a behind the scenes
+4.A special place for you în the sponsors section! 

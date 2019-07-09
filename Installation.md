@@ -1,7 +1,8 @@
 # Prerequisites
 
 > Star the repo before you get started 😉. If you want to setup Modmail locally, follow Taki's Blog: https://taaku18.github.io/modmail/local-hosting/. 	
-*Many of our users have been looking for the interactive guide. It has been deleted, please use this guide to setup Modmail on Heroku, If you are confused please contact our support team.*
+
+> Many of our users have been looking for the interactive guide. It has been deleted, please use this guide to setup Modmail on Heroku, If you are confused please contact our support team.*
 
 ## 1: Heroku Account
 
@@ -29,7 +30,7 @@ After this, a dashboard for your bot will open. Give your bot a nice profile pic
 
 ### 2.3: Get an invite link
 
-The last thing you need to do on Discord's side in obtaining an invite link for the bot. To do this, head over to the `OAuth2` tab. Scroll down a bit and select the `Bot` section. Scroll a bit further down and you will see a few permissions. Make sure to select `View Audit Log`, `Manage Channels` and `Manage Messages`.
+The last thing you need to do on Discord's side in obtaining an invite link for the bot. To do this, head over to the `OAuth2` tab. Scroll down a bit and select the `Bot` section. Scroll a bit further down and you will see a few permissions. Make sure to select `View Audit Log`, `Manage Channels` and `Manage Messages`. (If you would like to give the bot all permissions, *therefore, eliminating any need to give the bot more permissions in the future for plugins or new features* check `Administrator`
 
 ![Discord Invite Link](https://i.imgur.com/eK8gQbf.png)
 

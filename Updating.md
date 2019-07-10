@@ -4,9 +4,9 @@ You can update Modmail on your Heroku account whenever changes are made to the r
 
 # Forking the repo
 
-Before you get started, you must fork the repo first if you are using Heroku and want to update the bot.. 
+Before you get started, you must fork the repo first if you are using Heroku and want to update the bot. 
 
-**If you proceed to fork the repo and you don't also star the repo, I'm going to be very dissapointed 😠**
+**If you proceed to fork the repo and you don't also star the repo, I'm going to be very dissapointed 😢**
 
 ## I want to enable automatic updates
 

@@ -30,9 +30,13 @@ After this, a dashboard for your bot will open. Give your bot a nice profile pic
 
 ### 2.3: Get an invite link
 
-The last thing you need to do on Discord's side in obtaining an invite link for the bot. To do this, head over to the `OAuth2` tab. Scroll down a bit and select the `Bot` section. Scroll a bit further down and you will see a few permissions. Make sure to select `View Audit Log`, `Manage Channels` and `Manage Messages`. (If you would like to give the bot all permissions, *therefore, eliminating any need to give the bot more permissions in the future for plugins or new features* check `Administrator`
+The last thing you need to do on Discord's side in obtaining an invite link for the bot. To do this, head over to the `OAuth2` tab. Scroll down a bit and select the `Bot` section. Scroll a bit further down and you will see a few permissions. Make sure to select `View Audit Log`, `Manage Channels` and `Manage Messages`. (If you would like to give the bot all permissions, *therefore, eliminating any need to give the bot more permissions in the future for plugins or new features* check `Administrator`).
 
 ![Discord Invite Link](https://i.imgur.com/eK8gQbf.png)
+
+Before you press "copy", scroll down and select the following permissions:
+
+![Permissions](https://i.imgur.com/KT6thXx.png)
 
 ### 2.4: Invite the bot
 

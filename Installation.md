@@ -4,6 +4,8 @@
 
 > Many of our users have been looking for the interactive guide. It has been deleted, please use this guide to setup Modmail on Heroku, If you are confused please contact our support team.*
 
+> Video tutorial: https://youtu.be/pqtN2MIbPYk.
+
 > ## What you'll need:
 > - An internet connection.
 > - A notepad (digital or physical; possibilities: Notepad, Textedit, Notes, literally anything).

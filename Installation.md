@@ -4,6 +4,12 @@
 
 > Many of our users have been looking for the interactive guide. It has been deleted, please use this guide to setup Modmail on Heroku, If you are confused please contact our support team.*
 
+> ## What you'll need:
+> - An internet connection.
+> - A notepad (digital or physical; possibilities: Notepad, Textedit, Notes, literally anything).
+> - Working up-to-date internet browser.
+> - An email account.
+
 ## 1: Heroku Account
 
 You need to make a Heroku account to host the bot. Make one at https://www.heroku.com/. 
@@ -22,7 +28,7 @@ A new screen should pop up. Navigate to the `Bot` section and click on `Add Bot`
 
 ### 2.2: Obtain a token
 
-After this, a dashboard for your bot will open. Give your bot a nice profile picture if you want to. It's recommended you switch off the `Public Bot` option: no one, except you, will be able to add this bot to his/her server. The last thing you want to do here is copying the token. Paste this in Notepad or elsewhere as you will need it later on.
+After this, a dashboard for your bot will open. Give your bot a nice profile picture if you want to. It's recommended you switch off the `Public Bot` option: no one, except you, will be able to add this bot to his/her server. The last thing you want to do here is copying the token. Paste this in your notepad.
 
 **Make sure to keep this token private since anyone who has it can control (or "hack") your bot and potentially cause malicious damages. If you feel that your token has been leaked, click on `Regenerate` to invalidate the old one and create a new bot token.**
 

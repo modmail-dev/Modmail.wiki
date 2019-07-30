@@ -48,6 +48,6 @@ Before you press "copy", scroll down and select the following permissions:
 
 ### Next steps...
 
-[**Page 2**](https://github.com/kyb3r/modmail/wiki/Configure-Modmail-and-Logviewer)
+[**Page 2**](https://github.com/kyb3r/modmail/wiki/Installation-(cont.))
 
 ---

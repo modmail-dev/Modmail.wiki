@@ -46,6 +46,5 @@ Before you press "copy", scroll down and select the following permissions:
 
 --- 
 
-## You're now ready for the next step to set up Modmail.
-
-[**CLICK HERE TO CONTINUE**](https://github.com/kyb3r/modmail/wiki/Configure-Modmail-and-Logviewer)
+Next steps...
+[**Page 2**](https://github.com/kyb3r/modmail/wiki/Configure-Modmail-and-Logviewer)

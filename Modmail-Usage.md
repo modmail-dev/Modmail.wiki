@@ -12,5 +12,7 @@ You can use snippets to shorten text like "Thanks for Contacting Modmail Support
 
 You can use times with the close command for example ``[p]close 20m Bye`` to close in 20 minutes with the reason "Bye" if you don't want to close on a timer but still add a reason you can use ``[p]close Bye`` which will close the thread with the reason "Bye"
 
+## Anonymous Snippets
+[p]alias add [snippetname] anonreply [snippet text]
 
-*Note: In this page the meaning of ``[p]`` is ``bot prefix`` this defaults to ``?`` but can be changed with the ``[p]prefix`` command*
+*Note: In this page, the meaning of ``[p]`` is ``bot prefix`` this defaults to ``?`` but can be changed with the ``[p]prefix`` command*

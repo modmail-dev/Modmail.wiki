@@ -66,7 +66,7 @@ After that's done configuring, click the `View` button. It will redirect you to 
 
 # Modmail
 
-[![Deploy](https://www.herokucdn.com/deploy/button.png)](https://heroku.com/deploy?template=https://github.com/kyb3r/modmail)
+[![Deploy](https://www.herokucdn.com/deploy/button.svg)](https://heroku.com/deploy?template=https://github.com/kyb3r/modmail)
 
 Step 1: Choose any name for your app, the this name **doesn't matter**.
 

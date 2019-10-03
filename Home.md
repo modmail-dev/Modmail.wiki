@@ -4,7 +4,7 @@ Welcome to the wiki page for Modmail. This wiki contains information about the p
 
 - Get started with the [installation guide](https://github.com/kyb3r/modmail/wiki/Installation-(cont.)).
 
-- Take a look at some [frequently asked questions](https://github.com/kyb3r/modmail/wiki/Frequently-Asked-Questions-(FAQ)).
+- Take a look at some [frequently asked questions](https://github.com/kyb3r/modmail/wiki/FAQ).
 
 - Browse the [configurable options](https://github.com/kyb3r/modmail/wiki/Config).
 

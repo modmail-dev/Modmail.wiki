@@ -1,81 +1,41 @@
-# Info
+# Permissions
 
-Modmail has 5 permissions levels, each level has different more permissions. 
-The levels are:
+Modmail comes with an advanced permission system.
+The different permission levels are:
+
 - Owner [5]
 - Administrator [4]
 - Moderator [3]
 - Supporter [2]
 - Regular [1]
 
-To see which commands are available to which permission you can see the numbers next to the command in the help menu. 
+To see which commands are available to which permission, you can see the numbers next to the command in the help menu. 
 
-![alt text](https://i.imgur.com/At1FlBO.png?4 "Example of Level Indicators")
+![Imgur](https://i.imgur.com/yNl7Ept.png)
+## Setting Up
 
+You can add permissions in 2 different ways.
 
+### Adding a level to a role or user
 
-# Setup
-
-You can add permissions in 4 different ways, they are
-Adding a level to a role
-Adding a command to a role
-Adding a level to a user
-Adding a command to a user
-
-
-*[p] = bot's prefix - defaults to ``?``*
-
-*permission command default is ``permissions`` and has a global alias of ``perms``*
-
-### Adding a level to a role
-
-``[p]permissions add level [level] [role mention, name, or ID]``
+`?permissions add level [name] [role/user]`
 
 Examples:
 
-``[p]permissions add level Owner @Owner``
+- `?perms add level Regular everyone`
+- `?perms add level Moderator @mods`
+- `?perms add level Owner @user`
 
-``[p]permissions add level Administrator H-Admin``
+### Adding a command to a role or user
 
-``[p]permissions add level Moderator 548495258829455361``
-
-**NOTE: As of [v2.24.1](https://github.com/kyb3r/modmail/blob/master/CHANGELOG.md#v2241) you must use the FULL name (ie. Administrator or Moderator) numbers (ie. 4 or 3) will NOT work**
-
-### Adding a command to a role
-
-``[p]permissions add command [command] [role mention, name, or ID]``
+`?permissions add command [name] [role/user]`
 
 Examples:
 
-``[p]permissions add command ping @Staff``
+- `?perms add command reply @user`
+- `?perms add command "plugin enabled" @role` 
+- `?perms add command help 984301093849028`
 
-``[p]permissions add command contact Support``
+---
 
-``[p]permissions add command permissions 567941643978801162``
-
-### Adding a level to a user
-
-``[p]permissions add level [level] [user mention, username, or ID]``
-
-Examples:
-
-``[p]permissions add level Owner @Stephen#2806``
-
-``[p]permissions add level Administrator kyb3r``
-
-``[p]permissions add level Moderator 229695200082132993``
-
-
-**NOTE: As of [v2.24.1](https://github.com/kyb3r/modmail/blob/master/CHANGELOG.md#v2241) you must use the FULL name (ie. Administrator or Moderator) numbers (ie. 4 or 3) will NOT work**
-
-### Adding a command to a user
-
-``[p]permissions add command [command] [user mention, username or ID]``
-
-Examples:
-
-``[p]permissions add command ping @Stephen#2806``
-
-``[p]permissions add command contact kyb3r``
-
-``[p]permissions add command permissions 229695200082132993``
+If you need help setting up permissions, feel free to join our [Discord server](https://discord.gg/etJNHCQ) and DM Modmail. One of our support members will help you.

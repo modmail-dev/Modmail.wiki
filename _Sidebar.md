@@ -1,5 +1,5 @@
 - [Home](https://github.com/kyb3r/modmail/wiki)
-- [FAQ](https://github.com/kyb3r/modmail/wiki/Frequently-Asked-Questions-(FAQ))
+- [FAQ](https://github.com/kyb3r/modmail/wiki/FAQ)
 - [Installation](https://github.com/kyb3r/modmail/wiki/Installation)
   - [Installation (cont.)](https://github.com/kyb3r/modmail/wiki/Installation-(cont.))
   - [Separate Server Setup](https://github.com/kyb3r/modmail/wiki/Seperate-Server-Setup)

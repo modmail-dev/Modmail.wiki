@@ -11,7 +11,7 @@
 >   - ...
 > ```
 >
-> `plugin-name` is the approved name of the plugin as appeared in the registry for approved plugins and `plugin-name` should be in the format of `username/repo/plugin-name` for unapproved plugins.
+> `plugin-name` is the approved name of the plugin as appeared in the registry for approved plugins or in the format of `username/repo/plugin-name` for not-yet approved plugins.
 
  - **Taki**:
     - [`colors`](https://github.com/Taaku18/modmail-plugins/tree/master/colors)

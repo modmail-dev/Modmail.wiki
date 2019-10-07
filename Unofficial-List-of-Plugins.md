@@ -15,7 +15,8 @@
 
  - **Taki**:
     - [`colors`](https://github.com/Taaku18/modmail-plugins/tree/master/colors)
-
+ - **Akhil**:
+    - [`fun`](https://github.com/TheKinG2149/modmail-plugins/tree/master/fun)
 ---
 
 To add any of the plugins listed above, do `?plugins add plugin-name`, where `plugin-name` is the name of the plugin.

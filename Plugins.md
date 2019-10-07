@@ -1,3 +1,7 @@
+# Plugins
+
+Visit the[Unofficial List of Plugins](https://github.com/kyb3r/modmail/wiki/Unofficial-List-of-Plugins) for a list of plugins.
+
 # Guidelines
 To get approved and officially verified, you need to ensure you follow these guidelines:
 - Supporting Python 3.7 (and above)

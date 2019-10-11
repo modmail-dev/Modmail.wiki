@@ -19,6 +19,9 @@
     - [`fun`](https://github.com/TheKinG2149/modmail-plugins/tree/master/fun)
  - **MiTonder**:
     - [`stats`](https://github.com/MiTonder/modmail-plugins/tree/master/stats)
+ - **DAzVise**:
+    - [`serverstats`](https://github.com/DAzVise/modmail-plugins/tree/master/serverstats)
+    - [`DAzVise/modmail-plugins/reports`](https://github.com/DAzVise/modmail-plugins/tree/master/reports)
 ---
 
 To add any of the plugins listed above, do `?plugins add plugin-name`, where `plugin-name` is the name of the plugin.

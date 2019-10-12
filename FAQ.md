@@ -1,5 +1,5 @@
 # Frequently Asked Questions
->  Last Updated: October 3rd, 2019
+>  Last Updated: October 12th, 2019
 
 #### What is Modmail?
 
@@ -15,19 +15,23 @@ Modmail uses the Discord API to interact with the platform. When someone sends a
 
 #### Is Modmail safe?
 
-Your Modmail bot is safe as long as you don't share your bot's token. If you share your token, a "hacker" can take control over your bot.
+Your Modmail bot is safe as long as you don't share your bot's token. If you share your token, a "hacker" can take control over your bot. If you shared your bot token by mistake, regenerate a new token via the Discord Developer Portal.
+
+#### Where is my data stored?
+
+All your data including settings, blocked users, logs, installed plugins etc. are stored in your MongoDB database. The bot files only contain the stuff needed to run the bot. This means you can move your bot to a different host and still have your data intact, as long as you use the same MongoDB URI.
 
 #### Can I request new features?
 
-Modmail is an open-source project, which means you can easily add or request new features. You can make an issue or submit a pull request  on the repository.
+Modmail is an open-source project, which means you can easily add or request new features. You can make an issue or submit a pull request to the development branch on the repository. [Check out the contribution guidelines.](https://github.com/kyb3r/modmail/blob/master/CONTRIBUTING.md)
 
-#### How do I become support member?
+#### How do I become a support member?
 
 To join our support team, join our [Discord server](https://discord.gg/etJNHCQ). One of the more experienced members will hold an interview to check if you fit the requirements.
 
 #### Can I add commands to the bot?
 
-You can add commands to the bot using plugins. All currently approved plugins can be found in the ``?plugin registry`` command. 
+You can add commands to the bot using plugins. All currently approved plugins can be found in the ``?plugin registry`` command. You can also see [this page](https://github.com/kyb3r/modmail/wiki/Unofficial-List-of-Plugins) for an unofficial list of plugins.
 
 #### My bot is offline, what do I do?
 
@@ -42,4 +46,3 @@ You can support the developers on the [Patreon page](https://patreon.com/kyber).
 #### Answer not found?
 
 Feel free to join our [Discord server](https://discord.gg/etJNHCQ). People will gladly help you with any questions that you have!
-

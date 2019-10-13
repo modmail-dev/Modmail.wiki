@@ -15,6 +15,7 @@
 
  - **Taki**:
     - [`colors`](https://github.com/Taaku18/modmail-plugins/tree/master/colors)
+    - [`Taaku18/modmail-plugins/bettercalc`](https://github.com/Taaku18/modmail-plugins/tree/master/bettercalc) (IN DEVELOPMENT, BETA)
  - **Akhil**:
     - [`fun`](https://github.com/TheKinG2149/modmail-plugins/tree/master/fun)
  - **MiTonder**:

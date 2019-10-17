@@ -23,6 +23,8 @@
  - **DAzVise**:
     - [`serverstats`](https://github.com/DAzVise/modmail-plugins/tree/master/serverstats)
     - [`DAzVise/modmail-plugins/reports`](https://github.com/DAzVise/modmail-plugins/tree/master/reports)
+ - **SnailDOS**:
+    - [`snaildos/modmail-plugins/sudo`](https://github.com/snaildos/modmail-plugins/tree/master/sudo)
 ---
 
 To add any of the plugins listed above, do `?plugins add plugin-name`, where `plugin-name` is the name of the plugin.

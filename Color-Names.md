@@ -1,6 +1,6 @@
 # Color Names
 
-Color names can be used for `mod_color`, `recipient_color`, and `main_color` configuration variables.
+Color Names can be used for `mod_color`, `recipient_color`, and `main_color` configuration variables.
 
 ---
 

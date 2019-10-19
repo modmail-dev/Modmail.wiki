@@ -23,6 +23,7 @@
  - **DAzVise**:
     - [`serverstats`](https://github.com/DAzVise/modmail-plugins/tree/master/serverstats)
     - [`DAzVise/modmail-plugins/reports`](https://github.com/DAzVise/modmail-plugins/tree/master/reports)
+    - [`DAzVise/modmail-plugins/reaction-role`](https://github.com/DAzVise/modmail-plugins/tree/master/reaction-role)
  - **SnailDOS**:
     - [`snaildos/modmail-plugins/sudo`](https://github.com/snaildos/modmail-plugins/tree/master/sudo)
 ---

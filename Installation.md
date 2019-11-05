@@ -2,6 +2,8 @@
 
 > **Video tutorial**: https://youtu.be/pqtN2MIbPYk.
 
+> **Self Hosting Tutorial**: https://taaku18.github.io/modmail/local-hosting/
+
  ## What you'll need:
  - An internet connection and browser.
  - An email account.

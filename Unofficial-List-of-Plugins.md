@@ -1,17 +1,6 @@
 # The Unofficial List of Plugins
 
-> Plugin developers, feel free to add your plugins on this page.
->
-> Format:
->
-> ``` 
-> - **Your Name**: 
->   - [`plugin-name#1`](link to GitHub directory of the first plugin)
->   - [`plugin-name#2`](link to GitHub directory of the second plugin)
->   - ...
-> ```
->
-> `plugin-name` is the approved name of the plugin as appeared in the registry for approved plugins or in the format of `username/repo/plugin-name` for not-yet approved plugins.
+To add any of the plugins listed below, do `?plugins add plugin-name`, where `plugin-name` is the name of the plugin.
 
  - **Taki**:
     - [`colors`](https://github.com/Taaku18/modmail-plugins/tree/master/colors)
@@ -27,8 +16,22 @@
     - [`DAzVise/modmail-plugins/reaction-role`](https://github.com/DAzVise/modmail-plugins/tree/master/reaction-role)
  - **SnailDOS**:
     - [`snaildos/modmail-plugins/sudo`](https://github.com/snaildos/modmail-plugins/tree/master/sudo)
+
 ---
 
-To add any of the plugins listed above, do `?plugins add plugin-name`, where `plugin-name` is the name of the plugin.
-
 **Beware**, this is a community project, all plugins listed above may or may not be safe, only add plugins from developers you trust!
+
+---
+
+> Plugin developers, feel free to add your plugins on this page.
+>
+> Format:
+>
+> ``` 
+> - **Your Name**: 
+>   - [`plugin-name#1`](link to GitHub directory of the first plugin)
+>   - [`plugin-name#2`](link to GitHub directory of the second plugin)
+>   - ...
+> ```
+>
+> `plugin-name` is the approved name of the plugin as appeared in the registry for approved plugins or in the format of `username/repo/plugin-name` for not-yet approved plugins.

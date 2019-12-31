@@ -4,12 +4,12 @@ Visit the [Unofficial List of Plugins](https://github.com/kyb3r/modmail/wiki/Uno
 
 # Guidelines
 To get approved and officially verified, you need to ensure you follow these guidelines:
-- Supporting Python 3.7 (and above)
-- No malicious intent
-- The plugin cannot be a feature pending to be added into [Modmail](https://github.com/kyb3r/modmail/issues). You can submit a PR to add it into core modmail.
-- Core modmail still needs to 100% function.
-- Cog name cannot be the same as any current class (`Core`, `Modmail`)
-- Cannot be the same class name as another approved plugin
+- Supporting Python 3.7 (and above).
+- No malicious intent.
+- The plugin cannot be a feature pending to be added into [Modmail](https://github.com/kyb3r/modmail/issues). You can submit a PR to add it to the core Modmail.
+- Core Modmail still needs to 100% function.
+- Cog name cannot be the same as any current class (`Core`, `Modmail`).
+- It cannot be the same class name as another approved plugin.
 
 # Creating Plugins
 We use [discord.py](https://discordpy.readthedocs.io/en/latest/) for the bot and plugins take the form of [Cog](https://discordpy.readthedocs.io/en/latest/ext/commands/cogs.html).
@@ -35,7 +35,7 @@ def setup(bot):
 ```
 
 ## Folder Structure
-Your plugin has to be uploaded on Github on a **public repository** (private repositories might be supported in the future). Repository folder structure has to be as follows:
+Your plugin has to be uploaded on Github on a **public repository** (private repositories might be supported in the future). The repository folder structure has to be as follows:
 ```yaml
 root:
     plugin_name:
@@ -88,7 +88,7 @@ python3 -m pip install -r requirements.txt --user -q -q
 
 ## Exposed events
 
-The bot dispatches custom events in order to aid plugin developers to extend Modmail functionality.
+The bot dispatches custom events to aid plugin developers to extend Modmail functionality.
 
 Currently, we have two custom events:
 - `on_plugin_ready` which is dispatched when the plugin is fully loaded and ready to be used.

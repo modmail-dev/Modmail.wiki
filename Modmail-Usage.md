@@ -4,7 +4,7 @@ Once someone DMs the bot a channel will be created for their thread. You can rep
 
 ## Ease of Use
 
-You can configure aliases and snippets, this is something that is highly recommended. For example, you can shorten the ``reply`` command to ``r`` (In case you want to do this you can use the command ``[p]alias add r reply``)
+You can configure aliases and snippets, which is highly recommended. For example, you can shorten the ``reply`` command to ``r`` (In case you want to do this you can use the command ``[p]alias add r reply``)
 
 You can use snippets to shorten text like "Thanks for Contacting Modmail Support! How can I help you today?" to a simple command such as ``[p]hi`` (In case you want to do this you can use the command ``[p]snippets add hi Thanks for Contacting Modmail Support! How can I help you today?``)
 

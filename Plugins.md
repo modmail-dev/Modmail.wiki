@@ -56,7 +56,7 @@ bot.load_extension('username.plugin_name.plugin_name')
 To install a plugin that is not in the official registry, type:
 
 ```
-?plugin add githubusername/plugin_name/plugin_name[@branch]
+?plugin add githubusername/plugin_repo/plugin_name[@branch]
 ```
 An example of a plugin can be seen at [`fourjr/modmail-plugins`](https://github.com/fourjr/modmail-plugins) or any of the plugins in our [registry](https://github.com/kyb3r/modmail/blob/master/plugins/registry.json).
 

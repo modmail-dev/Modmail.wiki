@@ -7,7 +7,6 @@ These are currently all the valid configuration variables you can change with th
 | prefix              | The prefix of the bot (defaults to `?`).                   |
 | mention             | The message at the start of each thread.                   |
 | twitch_url          | The twitch URL when activity_type is set to 1 (streaming). |                    
-| disable_autoupdates | Set to "true" or "yes" will disable automated updates.    |
 | guild_age           | Specific date that member must be in guild before using modmail. |  
 | close_emoji         | Emoji used if user accidentally made a thread. Only if `disable_recipient_thread_close` is not set. (defaults to 🔒)
 | mod_typing          | Shows when moderator starts typing in thread channel. (default is off)|
@@ -33,7 +32,7 @@ These are currently all the valid configuration variables you can change with th
 | anon_username       | The name of the anonymous user for use with the anonreply command (defaults to be the same as mod_tag configuration). |
 | anon_tag            | Sets the tag for author section of an embed for anonreply. (Default is `Response`) |
 | anon_avatar_url     | The icon URL in the anonymous reply embed (defaults to the guild's icon URL). |
-| disable_recipient_thread_close | By default, the recipients can close their ticket. Use this command to disable it. |
+| recipient_thread_close | By default, the recipients can't close their ticket. Use this command to enable it. |
 | activity playing, listening to, watching, streaming  |You can set a custom activity for the bot using the activity command. Do [p]activity for more info. Note: Listening MUST be followed by to, When activity type is set to streaming, you can set the linked twitch page: ?config set twitch_url https://www.twitch.tv/somechannel/ and finally, you can clear the activity by using the command ?activity clear |
    
 

@@ -14,6 +14,7 @@ To add any of the plugins listed below, do `?plugins add plugin-name`, where `pl
     - [`serverstats`](https://github.com/DAzVise/modmail-plugins/tree/master/serverstats)
     - [`DAzVise/modmail-plugins/reports`](https://github.com/DAzVise/modmail-plugins/tree/master/reports)
     - [`DAzVise/modmail-plugins/reaction-role`](https://github.com/DAzVise/modmail-plugins/tree/master/reaction-role)
+    - [`DAzVise/modmail-plugins/role`](https://github.com/DAzVise/modmail-plugins/tree/master/role)
  - **SnailDOS**:
     - [`snaildos/modmail-plugins/sudo`](https://github.com/snaildos/modmail-plugins/tree/master/sudo)
  - **RealCyGuy**:

@@ -19,6 +19,8 @@ To add any of the plugins listed below, do `?plugins add plugin-name`, where `pl
     - [`snaildos/modmail-plugins/sudo`](https://github.com/snaildos/modmail-plugins/tree/master/sudo)
  - **RealCyGuy**:
     - [`realcyguy/modmail-plugins/8ball`](https://github.com/RealCyGuy/modmail-plugins/tree/master/8ball)
+- **mischievousdev**:
+    - [`githubstats`](https://github.com/mischievousdev/modmail-plugins/tree/master/githubstats)
 
 ---
 

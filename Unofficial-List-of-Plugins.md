@@ -24,7 +24,7 @@ To add any of the plugins listed below, do `?plugins add plugin-name`, where `pl
 - **davidm5375**:
     - [`davidm5375/Musiq-for-Modmail`](https://github.com/davidm5375/Musiq-for-Modmail)
 - **xTeen**:
-    - [`helloplugin`](https://github.com/Teen1/Modmail-Plugins/tree/master/helloplugin)
+    - [`Teen1/Modmail-Plugins/helloplugin`](https://github.com/Teen1/Modmail-Plugins/tree/master/helloplugin)
 ---
 
 **Beware**, this is a community project, all plugins listed above may or may not be safe, only add plugins from developers you trust!

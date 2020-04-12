@@ -1,5 +1,5 @@
 # Installation
-__If you need help beyond this tutorial please join our support server and the support team will be happy to help you__ [https://discord.gg/CGdFk4Q](https://discord.gg/etJNHCQ)
+__If you need help beyond this tutorial please join our support server and the support team will be happy to help you__ [https://discord.gg/etJNHCQ](https://discord.gg/etJNHCQ)
 > **Self Hosting Tutorial**: https://taaku18.github.io/modmail/local-hosting/
 
  ## What you'll need:

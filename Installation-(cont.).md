@@ -44,7 +44,9 @@ The final URI looks similar to this: `mongodb+srv://Username:MyPassword@modmail-
 
 ## 4. Deploying the Log Viewer
 
-You will need to deploy a separate log viewer application from [this repository](https://github.com/kyb3r/logviewer). Scroll down and click the `Deploy to Heroku` button over there. This Heroku application is separate from the bot; it's a simple website that will be used to display your thread logs. 
+[![Deploy](https://www.herokucdn.com/deploy/button.svg)](https://heroku.com/deploy?template=https://github.com/kyb3r/logviewer)
+
+You will need to deploy a separate log viewer application from [this repository](https://github.com/kyb3r/logviewer). This Heroku application is separate from the bot; it's a simple website that will be used to display your thread logs. 
 
 Choose a name for your app and paste your Mongo URI (from your notepad). After you click the `Deploy App` button, it will start creating the website.
 

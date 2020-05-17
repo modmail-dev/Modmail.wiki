@@ -14,7 +14,7 @@ These are currently all the valid configuration variables you can change with th
 | thread_close_title  | Title of the message the user will receive when thread is closed. |
 | thread_close_response | Content message user will receive when the thread is closed. | 
 | thread_close_footer | Footer of message that user will receive when thread is closed.|
-| thread_close_self_response | Message that the user will receive if the thread was closed by themselves.|
+| thread_self_close_response | Message that the user will receive if the thread was closed by themselves.|
 | thread_auto_close |Time that has to pass after no reply from a user before the thread auto closes. If not set, thread will not auto close. |
 | thread_auto_close_response | Custom closing message for when a thread is auto closed. Use the `%t` variable in the message to add human time. |
 | thread_creation_response | Message that shows when user has opened a thread. |

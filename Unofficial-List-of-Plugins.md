@@ -21,8 +21,6 @@ To add any of the plugins listed below, do `?plugins add plugin-name`, where `pl
     - [`realcyguy/modmail-plugins/8ball`](https://github.com/RealCyGuy/modmail-plugins/tree/master/8ball)
 - **mischievousdev**:
     - [`githubstats`](https://github.com/mischievousdev/modmail-plugins/tree/master/githubstats)
-- **davidm5375**:
-    - [`davidm5375/Musiq-for-Modmail`](https://github.com/davidm5375/Musiq-for-Modmail)
 - **xTeen**:
     - [`Teen1/Modmail-Plugins/helloplugin`](https://github.com/Teen1/Modmail-Plugins/tree/master/helloplugin)
     - [`Teen1/Modmail-Plugins/nitroboost`](https://github.com/Teen1/Modmail-Plugins/tree/master/nitroboost)

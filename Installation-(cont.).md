@@ -62,24 +62,26 @@ After that's done configuring, click the `View` button. It will redirect you to 
 
 **5.2.** Put your [bot's token](https://github.com/kyb3r/modmail/wiki/Installation#creating-a-bot-account) in the `TOKEN` field.
 
-**5.3.** Put the [ID of your Server](https://support.discordapp.com/hc/en-us/articles/206346498-Where-can-I-find-my-User-Server-Message-ID-) into the `GUILD_ID` field.
+**5.3.** In the `DATABASE_TYPE` You may fillout: `mongodb`
 
-**5.4.** Put your own ID in the `OWNERS` field. If there are multiple owners, separate them by a comma: `180314310298304512, 355790471219511297, 325012556940836864`.
+**5.4.** Put the [ID of your Server](https://support.discordapp.com/hc/en-us/articles/206346498-Where-can-I-find-my-User-Server-Message-ID-) into the `GUILD_ID` field.
 
-**5.5.** Put your Mongo connection URI from the previous section in the `CONNECTION_URI` field.
+**5.5.** Put your own ID in the `OWNERS` field. If there are multiple owners, separate them by a comma: `180314310298304512, 355790471219511297, 325012556940836864`.
 
-**5.6.** Put the URL of your log viewer Heroku app (`https://yourlogviewerappname.herokuapp.com`) in the `LOG_URL` field.
+**5.6.** Put your Mongo connection URI from the previous section in the `CONNECTION_URI` field.
 
-**5.7.** Click the `deploy app` button and wait for it to finish.
+**5.7.** Put the URL of your log viewer Heroku app (`https://yourlogviewerappname.herokuapp.com`) in the `LOG_URL` field.
 
-**5.8.** Click `Manage App` and go into the `Resources` tab, where you need to turn on the worker by clicking the pencil icon next to it.
+**5.8.** Click the `deploy app` button and wait for it to finish.
 
-**5.9.** If you want, you can go over and check the application logs to see if everything is running smoothly. If any unexpected errors pop up, join our [Discord server](https://discord.gg/etJNHCQ) and DM Modmail. The support members will help you figure out the issue and show you how to fix it.
+**5.9.** Click `Manage App` and go into the `Resources` tab, where you need to turn on the worker by clicking the pencil icon next to it.
 
-**5.10.** Once the bot is online in your server, 
+**5.10.** If you want, you can go over and check the application logs to see if everything is running smoothly. If any unexpected errors pop up, join our [Discord server](https://discord.gg/etJNHCQ) and DM Modmail. The support members will help you figure out the issue and show you how to fix it.
+
+**5.11.** Once the bot is online in your server, 
 make sure to give it `Manage Channels`, `Manage Messages` and `View Audit Logs` permissions. If your bot is not online, recheck the previous steps above.
 
-**5.11.** Do the `?setup` command and you are good to go!
+**5.12.** Do the `?setup` command and you are good to go!
 
 ---
 

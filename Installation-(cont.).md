@@ -66,7 +66,7 @@ After that's done configuring, click the `View` button. It will redirect you to 
 
 **5.4.** Put your own ID in the `OWNERS` field. If there are multiple owners, separate them by a comma: `180314310298304512, 355790471219511297, 325012556940836864`.
 
-**5.5.** Put your Mongo connection URI from the previous section in the `MONGO_URI` field.
+**5.5.** Put your Mongo connection URI from the previous section in the `CONNECTION_URI` field.
 
 **5.6.** Put the URL of your log viewer Heroku app (`https://yourlogviewerappname.herokuapp.com`) in the `LOG_URL` field.
 

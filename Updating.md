@@ -1,6 +1,7 @@
 # Updating Modmail
 
-You can update Modmail on your Heroku account whenever changes are made to the repository. If you want to update locally, simply type `git pull` in your terminal.
+You can update Modmail on your Heroku account whenever changes are made to the repository. 
+If you want to update while hosting locally (not Heroku), simply type `git pull` in your terminal.
 
 # Forking the repo
 

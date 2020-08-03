@@ -26,7 +26,7 @@ To add any of the plugins listed below, do `?plugins add plugin-name`, where `pl
     - [`Teen1/Modmail-Plugins/nitroboost`](https://github.com/Teen1/Modmail-Plugins/tree/master/nitroboost)
     - [`slowmode`](https://github.com/Teen1/Modmail-Plugins/tree/master/slowmode)
 - **codeinteger6**:
-    - [`publish`](https://github.com/codeinteger6/modmail-plugins/tree/master/publish)
+    - [`codeinteger6/modmail-plugins/publish`](https://github.com/codeinteger6/modmail-plugins/tree/master/publish)
 ---
 
 **Beware**, this is a community project, all plugins listed above may or may not be safe, only add plugins from developers you trust!

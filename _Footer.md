@@ -1,1 +1,1 @@
-Sup peeps!
+Discord Modmail bot!

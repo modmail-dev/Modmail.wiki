@@ -41,6 +41,9 @@ Join our [Discord server](https://discord.gg/etJNHCQ) and DM Modmail. One of our
 
 You can support the developers on the [Patreon page](https://patreon.com/kyber). You will also receive various rewards for it.
 
+#### Does anyone get any info when i create my own modmail?
+
+There is not much information we get about your instance of modmail, The only thing what we recieve is the guild-info, For example The guildname, The amount of members of the guild, the botname, and the bot-owner. Using this we keep track of how many modmail-instances get created on a monthly/yearly base. ( Only patrons, Server-Boosters, modmail-supporters and modmail-developers can see this )
 ---
 
 #### Answer not found?

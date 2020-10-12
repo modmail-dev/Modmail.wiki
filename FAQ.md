@@ -1,5 +1,5 @@
 # Frequently Asked Questions
->  Last Updated: October 12th, 2019
+>  Last Updated: October 12th, 2020
 
 #### What is Modmail?
 

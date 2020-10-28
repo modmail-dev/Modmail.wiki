@@ -1,0 +1,1 @@
+These are the commands to the ModMail bot, if you have any issues, feel free to join our discord.

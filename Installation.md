@@ -31,7 +31,13 @@ After this, a dashboard for your bot will open. Give your bot a nice profile pic
 
 ![Discord Token](https://i.imgur.com/w8aR2bK.png)
 
-## 2.3. Get an invite link
+## 2.3. Enable Privileged Intents
+
+Enable both "Presence Intent" and "Server Members Intent" within the dashboard.
+
+![Intents](https://i.imgur.com/OcZ8a43.png)
+
+## 2.4. Get an invite link
 
 The last thing you need to do in Discord's developer portal is to obtain an invite link for the bot. To do this, head over to the `OAuth2` tab. Scroll down a bit and select the `Bot` section. Scroll a bit further down and you will see a few permissions. Make sure to select `View Audit Log`, `Manage Channels` and `Manage Messages`. 
 
@@ -41,7 +47,7 @@ Before you press "copy", scroll down and select the following permissions:
 
 ![Permissions](https://i.imgur.com/KT6thXx.png)
 
-## 2.4. Invite the bot
+## 2.5. Invite the bot
 
 `Copy` the link and paste it in your address bar. A new screen will open: choose your server and select all options. Click on `Authorize` and your bot should be offline in your server.
 

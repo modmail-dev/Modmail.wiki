@@ -44,7 +44,7 @@ The final URI looks similar to this: `mongodb+srv://Username:MyPassword@modmail-
 
 ## 4. Deploying the Log Viewer
 
-[![Deploy](https://www.herokucdn.com/deploy/button.svg)](https://heroku.com/deploy?template=https://github.com/godspray/logviewer)
+[![Deploy](https://www.herokucdn.com/deploy/button.svg)](https://heroku.com/deploy?template=https://github.com/kyb3r/logviewer)
 
 You will need to deploy a separate log viewer application from [this repository](https://github.com/godspray/logviewer). This Heroku application is separate from the bot; it's a simple website that will be used to display your thread logs. 
 

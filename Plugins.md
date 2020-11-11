@@ -90,7 +90,7 @@ python3 -m pip install -r requirements.txt --user -q -q
 
 The bot dispatches custom events to aid plugin developers to extend Modmail functionality.
 
-Currently, we have two custom events:
+Currently, we have these custom events:
 - `on_plugins_ready()` which is dispatched when the all plugins are fully loaded and ready to be used.
 
 - `on_thread_initiate(thread)` which is dispatched at the beginning of setup process. It is recommended to use the other events instead.

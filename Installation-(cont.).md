@@ -53,8 +53,8 @@ Generate a new token
 Click on the Generate new token button in the top right of the view.
 ![Generate a new token](https://i.imgur.com/VZ4UaWa.png)
 
-Give the token a name, such as: `modmail github_token`. Then check all scopes.
-![Name your github Token](https://i.imgur.com/VfuBmkv.png)
+Give the token a name, such as: `modmail github_token`. Then check the `repo` scope.
+![Name your github Token](https://i.imgur.com/1vpWTSa.png)
 
 Click `Generate token` and GitHub will take you back to the list of tokens from before. Copy the code into your clipboard.
 ![Github token Copy](https://i.imgur.com/oFb2zB6.png)

@@ -43,11 +43,13 @@ The final URI looks similar to this: `mongodb+srv://Username:MyPassword@modmail-
 ![Connection String - 2](https://i.imgur.com/UIAhrZ1.png)
 
 ## 4. How to obtain your `github_token`  ( Required for the update command )
+Note: This is not required when you are hosting using a vps.
 
 Start off by going to your [Github personal access tokens](https://github.com/settings/tokens)
 ![Personal access tokens](https://i.imgur.com/OkTue0p.png)
 
 Generate a new token
+
 Click on the Generate new token button in the top right of the view.
 ![Generate a new token](https://i.imgur.com/VZ4UaWa.png)
 
@@ -58,7 +60,7 @@ Click `Generate token` and GitHub will take you back to the list of tokens from 
 ![Github token Copy](https://i.imgur.com/oFb2zB6.png)
 
 If those steps are done correctly you can use the `?update` command to update your bot to the latest version!
-
+ 
 ## 5. Deploying the Log Viewer
 
 [![Deploy](https://www.herokucdn.com/deploy/button.svg)](https://heroku.com/deploy?template=https://github.com/kyb3r/logviewer)

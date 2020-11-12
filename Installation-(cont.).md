@@ -44,11 +44,8 @@ The final URI looks similar to this: `mongodb+srv://Username:MyPassword@modmail-
 
 ## 4. How to obtain your `github_token`  ( Required for the update command )
 
-Start off by going to your [GitHub Settings page](https://github.com/settings/profile)
-![Github settings page](https://i.imgur.com/VaEDN2e.png)
-
-Use the sidebar to access [Personal access tokens](https://github.com/settings/tokens).
-![Personal access tokens](https://i.imgur.com/acVkJJs.png)
+Start off by going to your [Github personal access tokens](https://github.com/settings/tokens)
+![Personal access tokens](https://i.imgur.com/OkTue0p.png)
 
 Generate a new token
 Click on the Generate new token button in the top right of the view.
@@ -59,12 +56,6 @@ Give the token a name, such as: `modmail github_token`. Then check all scopes.
 
 Click `Generate token` and GitHub will take you back to the list of tokens from before. Copy the code into your clipboard.
 ![Github token Copy](https://i.imgur.com/oFb2zB6.png)
-
-Put the code in your environment
-Now you need to edit the `.env` file and add the following (or change the default value if you're a new installation).
-![Github environment](https://i.imgur.com/TPkbsfq.png)
-or 
-![Github environment2](https://i.imgur.com/SWjep6P.png)
 
 If those steps are done correctly you can do `?update` to update your bot to the latest version!
 

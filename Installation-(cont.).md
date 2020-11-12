@@ -57,7 +57,7 @@ Give the token a name, such as: `modmail github_token`. Then check all scopes.
 Click `Generate token` and GitHub will take you back to the list of tokens from before. Copy the code into your clipboard.
 ![Github token Copy](https://i.imgur.com/oFb2zB6.png)
 
-If those steps are done correctly you can do `?update` to update your bot to the latest version!
+If those steps are done correctly you can use the `?update` command to update your bot to the latest version!
 
 ## 5. Deploying the Log Viewer
 

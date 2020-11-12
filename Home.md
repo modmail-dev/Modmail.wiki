@@ -2,7 +2,7 @@
 
 Welcome to the wiki page for Modmail. This wiki contains information about the project and is updated regularly. To discuss changes, please head over to our [Discord server](https://discord.gg/etJNHCQ).
 
-- Get started with the [installation guide](https://github.com/kyb3r/modmail/wiki/Installation-(cont.)).
+- Get started with the [installation guide](https://github.com/kyb3r/modmail/wiki/Installation).
 
 - Take a look at some [frequently asked questions](https://github.com/kyb3r/modmail/wiki/FAQ).
 

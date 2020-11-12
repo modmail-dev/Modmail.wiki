@@ -42,7 +42,33 @@ The final URI looks similar to this: `mongodb+srv://Username:MyPassword@modmail-
 
 ![Connection String - 2](https://i.imgur.com/UIAhrZ1.png)
 
-## 4. Deploying the Log Viewer
+## 4. How to obtain your `github_token`  ( Required for the update command )
+
+Start off by going to your [GitHub Settings page](https://github.com/settings/profile)
+![Github settings page](https://i.imgur.com/VaEDN2e.png)
+
+Use the sidebar to access [Personal access tokens](https://github.com/settings/tokens).
+![Personal access tokens](https://i.imgur.com/acVkJJs.png)
+
+Generate a new token
+Click on the Generate new token button in the top right of the view.
+![Generate a new token](https://i.imgur.com/VZ4UaWa.png)
+
+Give the token a name, such as: `modmail github_token`. Then check all scopes.
+![Name your github Token](https://i.imgur.com/VfuBmkv.png)
+
+Click `Generate token` and GitHub will take you back to the list of tokens from before. Copy the code into your clipboard.
+![Github token Copy](https://i.imgur.com/oFb2zB6.png)
+
+Put the code in your environment
+Now you need to edit the `.env` file and add the following (or change the default value if you're a new installation).
+![Github environment](https://i.imgur.com/TPkbsfq.png)
+or 
+![Github environment2](https://i.imgur.com/SWjep6P.png)
+
+If those steps are done correctly you can do `?update` to update your bot to the latest version!
+
+## 5. Deploying the Log Viewer
 
 [![Deploy](https://www.herokucdn.com/deploy/button.svg)](https://heroku.com/deploy?template=https://github.com/kyb3r/logviewer)
 
@@ -54,7 +80,7 @@ After that's done configuring, click the `View` button. It will redirect you to 
 
 ![Heroku Logviewer](https://i.imgur.com/tmiPfTL.png)
 
-## 5. Modmail
+## 6. Modmail
 
 [![Deploy](https://www.herokucdn.com/deploy/button.svg)](https://heroku.com/deploy?template=https://github.com/godspray/modmail)
 

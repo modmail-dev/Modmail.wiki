@@ -1,1 +1,1 @@
-These are the instructions and commands to the ModMail bot. If you have any issues, feel free to join our Discord server.
+pee pee poo poo check

@@ -5,13 +5,20 @@ If you want to update while hosting locally (not Heroku), simply type `git pull`
 
 # Forking the repo
 
-Before you get started, you must fork the repo first if you are using Heroku and want to update the bot. 
+Before you get started, you must [fork](https://github.com/kyb3r/modmail/fork) the repo first if you are using Heroku and want to update the bot. 
 
 **If you proceed to fork the repo and you don't also star the repo, I'm going to be very dissapointed 😢**
 
 ## I want to enable automatic updates
 
-You can register your fork of the repository to the [Pull app](https://github.com/apps/pull), which will check for updates and make those to your copy of the code. Click the `Install` button. A new screen will pop up. Check the `Only select repositories` option and select `yourname/modmail`. Click the `Install` button and enter your password if needed. It will give you a confirmation message and bring you to the settings tab, where you can delete the app if you don't like it. Turn on auto-deploy for the master branch in Heroku, this will deploy the branch every time changes to the repo are made in the future.
+1. Create a github account
+2. [Fork](https://github.com/kyb3r/modmail/fork) the repository
+3. Add GITHUB_TOKEN into your configuration variables frmo https://github.com/settings/tokens with the repo scope ([Guide](https://github.com/kyb3r/modmail/wiki/Installation-(cont.)#4-how-to-obtain-your-github_token---required-for-the-update-command-)).
+4. Link your github account to heroku
+![](https://i.imgur.com/qjWraS0.png)
+5. Turn on automatic deploys
+![](https://i.imgur.com/jgUVl7f.png)
+6. Restart the bot
 
 ## I want to update the bot once
 

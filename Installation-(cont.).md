@@ -65,7 +65,7 @@ If those steps are done correctly you can use the `?update` command to update yo
 
 [![Deploy](https://www.herokucdn.com/deploy/button.svg)](https://heroku.com/deploy?template=https://github.com/kyb3r/logviewer)
 
-You will need to deploy a separate log viewer application from [this repository](https://github.com/godspray/logviewer). This Heroku application is separate from the bot; it's a simple website that will be used to display your thread logs. 
+You will need to deploy a separate log viewer application from [this repository](https://github.com/kyb3r/logviewer). This Heroku application is separate from the bot; it's a simple website that will be used to display your thread logs. 
 
 Choose a name for your app and paste your Mongo URI (from your notepad). After you click the `Deploy App` button, it will start creating the website.
 
@@ -79,7 +79,7 @@ After that's done configuring, click the `View` button. It will redirect you to 
 
 **5.1.** Choose any name for your app. Note: this name doesn't matter at all.
 
-**5.2.** Put your [bot's token](https://github.com/godspray/modmail/wiki/Installation#creating-a-bot-account) in the `TOKEN` field.
+**5.2.** Put your [bot's token](https://github.com/kyb3r/modmail/wiki/Installation#creating-a-bot-account) in the `TOKEN` field.
 
 **5.3.** In the `DATABASE_TYPE` You may fillout: `mongodb`
 
@@ -97,7 +97,7 @@ After that's done configuring, click the `View` button. It will redirect you to 
 
 **5.10.** Click `Manage App` and go into the `Resources` tab, where you need to turn on the worker by clicking the pencil icon next to it.
 
-**5.11.** If you want, you can go over and check the application logs to see if everything is running smoothly. If any unexpected errors pop up, join our [Discord server](https://discord.gg/eye) and DM Modmail. The support members will help you figure out the issue and show you how to fix it.
+**5.11.** If you want, you can go over and check the application logs to see if everything is running smoothly. If any unexpected errors pop up, join our [Discord server](https://discord.gg/etJNHCQ) and DM Modmail. The support members will help you figure out the issue and show you how to fix it.
 
 **5.11.** Once the bot is online in your server, 
 make sure to give it `Manage Channels`, `Manage Messages` and `View Audit Logs` permissions. If your bot is not online, recheck the previous steps above.

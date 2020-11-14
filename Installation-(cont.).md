@@ -75,7 +75,7 @@ After that's done configuring, click the `View` button. It will redirect you to 
 
 ## 6. Modmail
 
-[![Deploy](https://www.herokucdn.com/deploy/button.svg)](https://heroku.com/deploy?template=https://github.com/godspray/modmail)
+[![Deploy](https://www.herokucdn.com/deploy/button.svg)](https://heroku.com/deploy?template=https://github.com/kyb3r/modmail)
 
 **5.1.** Choose any name for your app. Note: this name doesn't matter at all.
 

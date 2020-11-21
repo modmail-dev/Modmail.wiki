@@ -1,8 +1,4 @@
-- [Home](https://github.com/kyb3r/modmail/wiki)
-- [FAQ](https://github.com/kyb3r/modmail/wiki/FAQ)
-- [Installation](https://github.com/kyb3r/modmail/wiki/Installation)
-  - [Installation (cont.)](https://github.com/kyb3r/modmail/wiki/Installation-(cont.))
-  - [Separate Server Setup](https://github.com/kyb3r/modmail/wiki/Seperate-Server-Setup)
+
   - [Updating](https://github.com/kyb3r/modmail/wiki/updating)
 - [Permissions](https://github.com/kyb3r/modmail/wiki/Permissions)
 - [Config](https://github.com/kyb3r/modmail/wiki/Config)

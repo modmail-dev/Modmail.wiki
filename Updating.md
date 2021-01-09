@@ -13,7 +13,7 @@ Before you get started, you must [fork](https://github.com/kyb3r/modmail/fork) t
 
 1. Create a github account
 2. [Fork](https://github.com/kyb3r/modmail/fork) the repository
-3. Add GITHUB_TOKEN into your configuration variables frmo https://github.com/settings/tokens with the repo scope ([Guide](https://github.com/kyb3r/modmail/wiki/Installation-(cont.)#4-how-to-obtain-your-github_token---required-for-the-update-command-)).
+3. Add GITHUB_TOKEN into your configuration variables from https://github.com/settings/tokens with the repo scope ([Guide](https://github.com/kyb3r/modmail/wiki/Installation-(cont.)#4-how-to-obtain-your-github_token---required-for-the-update-command-)).
 4. Link your github account to heroku
 ![](https://i.imgur.com/qjWraS0.png)
 5. Turn on automatic deploys

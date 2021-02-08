@@ -72,7 +72,7 @@ Users will always be updated to the latest version. Thus, if there is a broken p
 4. Update your plugin! 
 
 ## Database Interfacing
-Do **not** interact with `bot.db` directly. Fetch a partition and use it:
+Do **not** interact with `bot.api` directly. Fetch a partition and use it:
 ```python
 def __init__(self, bot):  # in the class init
     self.coll = bot.api.get_plugin_partition(self)

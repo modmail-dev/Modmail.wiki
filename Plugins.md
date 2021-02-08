@@ -75,7 +75,7 @@ Users will always be updated to the latest version. Thus, if there is a broken p
 Do **not** interact with `bot.db` directly. Fetch a partition and use it:
 ```python
 def __init__(self, bot):  # in the class init
-    self.coll = bot.plugin_db.get_partition(self)
+    self.coll = bot.api.get_plugin_partition(self)
 ```
 
 `self.coll` is a [motor.motor_asyncio.AsyncIOMotorCollection](https://motor.readthedocs.io/en/stable/api-asyncio/asyncio_motor_collection.html)
@@ -91,13 +91,13 @@ python3 -m pip install -r requirements.txt --user -q -q
 The bot dispatches custom events to aid plugin developers to extend Modmail functionality.
 
 Currently, we have these custom events:
-- `on_plugins_ready()` which is dispatched when the all plugins are fully loaded and ready to be used.
+- `on_plugins_ready()` which is dispatched when all the plugins are fully loaded and ready to be used.
 
 - `on_thread_initiate(thread)` which is dispatched at the beginning of setup process. It is recommended to use the other events instead.
 - `on_thread_create(thread)` which is dispatched when the thread is registered as a thread by Modmail (i.e., when channel topic is edited).
 - `on_thread_ready(thread)` which is dispatched when a thread channel is created and the `genesis_message` (info embed) is sent. It is recommended to use this event.
 - `on_thread_close(thread, closer, silent, delete_channel, message, scheduled)` which is dispatched when a thread is closed, after channel deletion.
-- `on_thread_reply(thread, from_mod, message, anonymous, plain)` which is dispatched upon any reply
+- `on_thread_reply(thread, from_mod, message, anonymous, plain)` which is dispatched upon any reply.
 
 e.g. 
 

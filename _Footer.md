@@ -1,1 +1,1 @@
-Naffy Dharni, PhantomGhostX and ahnaf-zamil used this
+Naffy Dharni, PhantomGhostX and ahnaf-zam

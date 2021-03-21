@@ -30,6 +30,7 @@ This will show a URI under "Copy the SRV address:", copy that, and replace `<PAS
 If your URI is followed by `test?retryWrites=true` or anything else, don't include it.
 
 # Deploying the Log Viewer
+[![Deploy](https://www.herokucdn.com/deploy/button.svg)](https://heroku.com/deploy?template=https://github.com/kyb3r/logviewer)
 
 You will also need to deploy another separate log viewer application from [this repo](https://github.com/kyb3r/logviewer). Click on the deploy button over there and fill in the configurations upon request. This is a **separate** Heroku application from the bot and is a simple website that will be used to display your thread logs.
 

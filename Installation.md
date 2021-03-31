@@ -9,7 +9,7 @@ __If you need help beyond this tutorial please join our support server and the s
 
 ## 1. Heroku Account
 
-In this guide, we will be using Heroku to deploy our Modmail bot. Make an account on their [website](https://heroku.com) to get started.
+In this guide, we will be using Heroku to deploy our Modmail bot. Make an account on their [website](https://www.heroku.com/) to get started.
 
 ## 2. Discord Bot Account
 

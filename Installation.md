@@ -50,7 +50,7 @@ Before you press "copy", scroll down and select the following permissions:
 ## 2.5. Invite the bot
 
 `Copy` the link and paste it in your address bar. A new screen will open: choose your server and select all options. Click on `Authorize` and your bot should be offline in your server.
-
+f
 ![Discord Invite](https://i.imgur.com/iAQ2u0w.png)
 ---
 **[To continue the setup, head over to the second page of this guide.](https://github.com/kyb3r/modmail/wiki/Installation-(cont.))**

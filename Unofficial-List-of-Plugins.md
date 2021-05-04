@@ -27,6 +27,10 @@ To add any of the plugins listed below, do `?plugins add plugin-name`, where `pl
     - [`slowmode`](https://github.com/Teen1/Modmail-Plugins/tree/master/slowmode)
 - **codeinteger6**:
     - [`codeinteger6/modmail-plugins/publish`](https://github.com/codeinteger6/modmail-plugins/tree/master/publish)
+- **Jerrie**:
+    - [`Jerrie-Aries/modmail-plugins/trivia`](https://github.com/Jerrie-Aries/modmail-plugins/tree/master/trivia)
+    - [`Jerrie-Aries/modmail-plugins/embedmanager`](https://github.com/Jerrie-Aries/modmail-plugins/tree/master/embedmanager)
+    - [`Jerrie-Aries/modmail-plugins/rolemanager`](https://github.com/Jerrie-Aries/modmail-plugins/tree/master/rolemanager)
 ---
 
 **Beware**, this is a community project, all plugins listed above may or may not be safe, only add plugins from developers you trust!

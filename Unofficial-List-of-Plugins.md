@@ -31,6 +31,9 @@ To add any of the plugins listed below, do `?plugins add plugin-name`, where `pl
     - [`Jerrie-Aries/modmail-plugins/trivia`](https://github.com/Jerrie-Aries/modmail-plugins/tree/master/trivia)
     - [`Jerrie-Aries/modmail-plugins/embedmanager`](https://github.com/Jerrie-Aries/modmail-plugins/tree/master/embedmanager)
     - [`Jerrie-Aries/modmail-plugins/rolemanager`](https://github.com/Jerrie-Aries/modmail-plugins/tree/master/rolemanager)
+
+- **Mr Sims**:
+    - [`RealMrSims/modmail-plugins/dm-on-join`](https://github.com/realmrsims/modmail-plugins/master/dm-on-join)
 ---
 
 **Beware**, this is a community project, all plugins listed above may or may not be safe, only add plugins from developers you trust!

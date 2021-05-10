@@ -12,7 +12,7 @@ To get approved and officially verified, you need to ensure you follow these gui
 - It cannot be the same class name as another approved plugin.
 
 # Creating Plugins
-We use [discord.py](https://discordpy.readthedocs.io/en/latest/) for the bot and plugins take the form of [Cog](https://discordpy.readthedocs.io/en/latest/ext/commands/cogs.html).
+We use [discord.py](https://discordpy.readthedocs.io/en/stable/) for the bot and plugins take the form of [Cog](https://discordpy.readthedocs.io/en/stable/ext/commands/cogs.html).
 
 Short example:
 ```py

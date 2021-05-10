@@ -35,7 +35,7 @@ def setup(bot):
 ```
 
 ## Folder Structure
-Your plugin has to be uploaded on Github on a **public repository** (private repositories might be supported in the future). The repository folder structure has to be as follows:
+Your plugin has to be uploaded on Github on a **public repository.** (Note: private repositories are supported, but they require additional setup. Ask in the [discord support server](https://discord.gg/modmail) for help.) The repository folder structure has to be as follows:
 ```yaml
 root:
     plugin_name:

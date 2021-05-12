@@ -1,5 +1,7 @@
 # Installation (continued)
 
+## 3. Create a Database
+
 To be able to store data such as logs, you will need to use your own database. A database is required, as the database also stores configuration data for your bot.
 
 Modmail supports MongoDB and you are required to provide a MongoDB connection string to the bot. You can get a free 500MB cluster from [MongoDB Atlas](https://www.mongodb.com/cloud/atlas), which is enough to store around 3 million message logs.

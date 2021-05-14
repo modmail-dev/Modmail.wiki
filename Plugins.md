@@ -9,16 +9,16 @@ To get approved and officially verified, you need to ensure you follow these gui
 - The plugin cannot be a feature pending to be added into [Modmail](https://github.com/kyb3r/modmail/issues). You can submit a PR to add it to the core Modmail.
 - Core Modmail still needs to 100% function.
 - Cog name cannot be the same as any current class (`Core`, `Modmail`).
-- It cannot be the same class name as another approved plugin.
+- It cannot have the same name as another approved plugin.
 
 # Creating Plugins
-We use [discord.py](https://discordpy.readthedocs.io/en/stable/) for the bot and plugins take the form of [Cog](https://discordpy.readthedocs.io/en/stable/ext/commands/cogs.html).
+We use [discord.py](https://discordpy.readthedocs.io/en/stable/) for the bot and plugins take the form of [Cogs](https://discordpy.readthedocs.io/en/stable/ext/commands/cogs.html).
 
 Short example:
 ```py
 from discord.ext import commands
 
-class MyCog(commands.Cog):
+class Hello(commands.Cog):
     def __init__(self, bot):
         self.bot = bot
 
@@ -31,11 +31,11 @@ class MyCog(commands.Cog):
         await ctx.send(message)
 
 def setup(bot):
-    bot.add_cog(MyCog(bot))
+    bot.add_cog(Hello(bot))
 ```
 
 ## Folder Structure
-Your plugin has to be uploaded on Github on a **public repository.** (Note: private repositories are supported, but they require additional setup. Ask in the [discord support server](https://discord.gg/modmail) for help.) The repository folder structure has to be as follows:
+Your plugin has to be uploaded on Github on a **public repository.**\* (Note: private repositories are supported, but they require additional setup. Ask in the [discord support server](https://discord.gg/modmail) for help.) The repository folder structure has to be as follows:
 ```yaml
 root:
     plugin_name:
@@ -65,6 +65,13 @@ The branch parameter is **optional** (default to `master`) and can be used to te
 
 Users will always be updated to the latest version. Thus, if there is a broken plugin on the latest version, users would not be able to use the plugin. 
 
+### @local (For Developers)
+To make it easier to develop a plugin, there's a folder named `@local` in the plugins folder. You can directly put a folder for each plugin in it.
+
+Using the example cog above, the load command would be
+```
+?plugin load @local/hello/hello.py
+```
 #### Best Practices 
 1. Create a development branch 
 2. Push to it until you are confident that your code is stable 
@@ -86,11 +93,11 @@ Create a [`requirements.txt` file](https://pip.pypa.io/en/stable/user_guide/#req
 python3 -m pip install -r requirements.txt --user -q -q
 ```
 
-## Exposed events
+## Exposed Events
 
 The bot dispatches custom events to aid plugin developers to extend Modmail functionality.
 
-Currently, we have these custom events:
+Currently, we have these custom coroutines:
 - `on_plugins_ready()` which is dispatched when all the plugins are fully loaded and ready to be used.
 
 - `on_thread_initiate(thread)` which is dispatched at the beginning of setup process. It is recommended to use the other events instead.

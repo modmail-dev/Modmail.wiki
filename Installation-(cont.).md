@@ -65,7 +65,11 @@ If those steps are done correctly you can use the `?update` command to update yo
  
 ## 5. Deploying the Log Viewer
 
+### **Click the button below to deploy the logviewer to heroku!**
+
 [![Deploy](https://www.herokucdn.com/deploy/button.svg)](https://heroku.com/deploy?template=https://github.com/kyb3r/logviewer)
+
+**This is not the bot!**
 
 You will need to deploy a separate log viewer application from [this repository](https://github.com/kyb3r/logviewer). This Heroku application is separate from the bot; it's a simple website that will be used to display your thread logs. 
 
@@ -77,7 +81,11 @@ After that's done configuring, click the `View` button. It will redirect you to 
 
 ## 6. Modmail
 
+### **Click the button below to deploy the bot to heroku.**
+This is the second application you will be deploying**
+
 [![Deploy](https://www.herokucdn.com/deploy/button.svg)](https://heroku.com/deploy?template=https://github.com/kyb3r/modmail)
+
 
 **6.1.** Choose any name for your app. Note: this name doesn't matter at all.
 

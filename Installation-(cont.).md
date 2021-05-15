@@ -8,11 +8,11 @@ Modmail supports MongoDB and you are required to provide a MongoDB connection st
 
 Upon creating an account, you will be greeted with this page. Make sure you select Starter Cluster.
 
-![Cluster selection](https://user-images.githubusercontent.com/44692189/64170897-1297a600-ce73-11e9-910e-38b78c3ac315.jpg)
+![Cluster selection](https://i.imgur.com/8P1XU8K.png)
 
 After this, you will be taken to the below screen:
 
-![Server selection](https://user-images.githubusercontent.com/44692189/64170901-14fa0000-ce73-11e9ok-8f17-dc0f751a7492.jpg)
+![Server selection](https://i.imgur.com/5b2Naw0.png)
 
 Select one of the servers marked with `FREE TIER AVAILABLE` and click on `Create Cluster`. It will only take a couple of minutes to configure everything for you.
 

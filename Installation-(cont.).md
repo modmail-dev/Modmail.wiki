@@ -82,7 +82,7 @@ After that's done configuring, click the `View` button. It will redirect you to 
 ## 6. Modmail
 
 ### **Click the button below to deploy the bot to heroku.**
-This is the second application you will be deploying**
+**This is the second application you will be deploying**
 
 [![Deploy](https://www.herokucdn.com/deploy/button.svg)](https://heroku.com/deploy?template=https://github.com/kyb3r/modmail)
 

@@ -7,8 +7,6 @@ If you want to update while hosting locally (not Heroku), simply type `git pull`
 
 Before you get started, you must [fork](https://github.com/kyb3r/modmail/fork) the repo first if you are using Heroku and want to update the bot. 
 
-**If you proceed to fork the repo and you don't also star the repo, I'm going to be very disappointed 😢**
-
 ## I want to enable automatic updates
 
 1. Create a GitHub account

@@ -35,7 +35,7 @@ def setup(bot):
 ```
 
 ## Folder Structure
-Your plugin has to be uploaded on Github on a **public repository.**\* (Note: private repositories are supported, but they require additional setup. Ask in the [discord support server](https://discord.gg/modmail) for help.) The repository folder structure has to be as follows:
+Your plugin has to be uploaded on Github on a **public repository.** (Note: private repositories are supported, but they require extra setup, see [Private Plugins](https://docs.github.com/en/github/authenticating-to-github/keeping-your-account-and-data-secure/creating-a-personal-access-token)). The repository folder structure has to be as follows:
 ```yaml
 root:
     plugin_name:
@@ -73,17 +73,17 @@ Using the example cog above, the load command would be
 ?plugin load @local/hello/hello.py
 ```
 
-### Private Plugins
-- Obtain a [Github Personal Access Token](https://docs.github.com/en/github/authenticating-to-github/keeping-your-account-and-data-secure/creating-a-personal-access-token) with `repo` scope
-- Include `GITHUB_TOKEN` as a config variable (or in .env) with the token as the value.
-- Upload your code to a private Github repository.
-- Install just like a normal public plugin.
-
-#### Best Practices 
+### Best Practices 
 1. Create a development branch 
 2. Push to it until you are confident that your code is stable 
 3. Merge it into `master` using pull requests or `git merge -v dev --squash `
 4. Update your plugin! 
+
+## Private Plugins
+- Obtain a [Github Personal Access Token](https://docs.github.com/en/github/authenticating-to-github/keeping-your-account-and-data-secure/creating-a-personal-access-token) with `repo` scope
+- Include `GITHUB_TOKEN` as a config variable (or in .env) with the token as the value.
+- Upload your code to a private Github repository.
+- Install just like a normal public plugin.
 
 ## Database Interfacing
 Do **not** interact with `bot.api` directly. Fetch a partition and use it:

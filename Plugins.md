@@ -72,6 +72,13 @@ Using the example cog above, the load command would be
 ```
 ?plugin load @local/hello/hello.py
 ```
+
+### Private Plugins
+- Obtain a [Github Personal Access Token](https://docs.github.com/en/github/authenticating-to-github/keeping-your-account-and-data-secure/creating-a-personal-access-token) with `repo` scope
+- Include `GITHUB_TOKEN` as a config variable (or in .env) with the token as the value.
+- Upload your code to a private Github repository.
+- Install just like a normal public plugin.
+
 #### Best Practices 
 1. Create a development branch 
 2. Push to it until you are confident that your code is stable 

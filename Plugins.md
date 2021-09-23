@@ -70,7 +70,7 @@ To make it easier to develop a plugin, there's a folder named `@local` in the pl
 
 Using the example cog above, the load command would be
 ```
-?plugin load @local/hello/hello.py
+?plugin load @local/hello
 ```
 
 ### Best Practices 
@@ -107,9 +107,9 @@ The bot dispatches custom events to aid plugin developers to extend Modmail func
 Currently, we have these custom coroutines:
 - `on_plugins_ready()` which is dispatched when all the plugins are fully loaded and ready to be used.
 
-- `on_thread_initiate(thread)` which is dispatched at the beginning of setup process. It is recommended to use the other events instead.
+- `on_thread_initiate(thread, creator, category, initial_message)` which is dispatched at the beginning of setup process. It is recommended to use the other events instead.
 - `on_thread_create(thread)` which is dispatched when the thread is registered as a thread by Modmail (i.e., when channel topic is edited).
-- `on_thread_ready(thread)` which is dispatched when a thread channel is created and the `genesis_message` (info embed) is sent. It is recommended to use this event.
+- `on_thread_ready(thread, creator, category, initial_message)` which is dispatched when a thread channel is created and the `genesis_message` (info embed) is sent. It is recommended to use this event.
 - `on_thread_close(thread, closer, silent, delete_channel, message, scheduled)` which is dispatched when a thread is closed, after channel deletion.
 - `on_thread_reply(thread, from_mod, message, anonymous, plain)` which is dispatched upon any reply.
 
@@ -117,7 +117,7 @@ e.g.
 
 ```py
 @commands.Cog.listener()
-async def on_thread_ready(self, thread):
+async def on_thread_ready(self, thread, creator, category, initial_message):
     msg = thread.genesis_message
     ... # do stuff
 ```

@@ -1,4 +1,4 @@
-# Modmail Wiki
+# Modmail Wiki page2
 
 Welcome to the wiki page for Modmail. This wiki contains information about the project and is updated regularly. To discuss changes, please head over to our [Discord server](https://discord.gg/etJNHCQ).
 

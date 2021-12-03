@@ -1,2 +1,2 @@
-Modmail Wiki Page 2 
-Hope you Setupped Correct:)
+Modmail Wiki
+Hope you Setuped Correct :)

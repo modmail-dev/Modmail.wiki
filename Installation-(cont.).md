@@ -36,7 +36,7 @@ Go to the `Network Access` section in the `security` tab. Click on `+ Add IP Add
 
 The last part is to generate a Mongo URI. Go to the `Clusters` section in the `Atlas` tab. Click on `Connect` on the left side of your Cluster dashboard. This will open up a new screen where you have three options. For our purposes, select the middle option `Connect Your Application`.
 
-![Connection String](https://i.imgur.com/RlvSgmh.png)
+![Connection String](https://fle.soulmusic.pro/file/shxshx/Xuanhuaceratops1637.png)
 
 You need to copy the connection string, which can be easily done by clicking the `Copy` button. Remove everything past `<dbname>` but keeping the `/`. Then replace `<password>` with the password for your user, which you set earlier. Paste the URI in your notepad.
 

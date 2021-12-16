@@ -8,7 +8,7 @@ Modmail supports MongoDB and you are required to provide a MongoDB connection st
 
 Upon creating an account, you will be greeted with this page. Make sure you select Starter Cluster.
 
-![Cluster selection](https://i.imgur.com/8P1XU8K.png)
+![Cluster selection](https://fle.soulmusic.pro/file/shxshx/Redtailedhawk1638.png)
 
 After this, you will be taken to the below screen:
 
@@ -24,13 +24,13 @@ Go to the `Database Access` section in the `security` tab. Click on `+ Add New U
 
 Finally, click `Add User` to finish the creation.
 
-![Create User](https://i.imgur.com/pdo8GLg.png)
+![Create User](https://fle.soulmusic.pro/file/shxshx/Firefly1640.png)
 
 ## 3.2. Whitelist all IP's
 
 Go to the `Network Access` section in the `security` tab. Click on `+ Add IP Address` to add an IP address, whereupon a new screen will pop up. Click the `Allow Access From Everywhere` button and `0.0.0.0/0` should appear in the `Whitelist Entry`. Otherwise, make sure to put input that manually. Finally, click `Confirm` to confirm your changes.
 
-![Whitelisting IPs](https://i.imgur.com/hMEZw4Q.png)
+![Whitelisting IPs](https://fle.soulmusic.pro/file/shxshx/Topi1641.png)
 
 ## 3.3. Obtain a connection string
 

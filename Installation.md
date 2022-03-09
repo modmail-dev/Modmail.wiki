@@ -23,7 +23,7 @@ A new screen should pop up. Navigate to the `Bot` section and click on `Add Bot`
 
 ![Discord Build-A-Bot](https://i.imgur.com/6MikkYq.png)
 
-## 2.2. Obtain a toke
+## 2.2. Obtain a token
 
 After this, a dashboard for your bot will open. Give your bot a nice profile picture if you want to. It's recommended you switch off the `Public Bot` option. That way,  no one except yourself will be able to add this bot to their server. Lastly, copy the token and paste this in your notepad.
 

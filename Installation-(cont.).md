@@ -38,7 +38,7 @@ The last part is to generate a Mongo URI. Go to the `Clusters` section in the `A
 
 ![Connection String](https://fle.soulmusic.pro/file/shxshx/Xuanhuaceratops1637.png)
 
-You need to copy the connection string, which can be easily done by clicking the `Copy` button. Remove everything past `<dbname>` but keeping the `/`. Then replace `<password>` with the password for your user and <usernamer>  with your database-username, which you set earlier. Paste the URI in your notepad.
+You need to copy the connection string, which can be easily done by clicking the `Copy` button. Remove everything past `<dbname>` but keeping the `/`. Then replace `<password>` with the password for your user and `<usernamer>`  with your database-username, which you set earlier. Paste the URI in your notepad.
 
 The final URI looks similar to this: `mongodb+srv://Username:MyPassword@modmail-kjvn21.mongodb.net/`.
 

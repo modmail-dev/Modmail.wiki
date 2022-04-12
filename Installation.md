@@ -29,13 +29,13 @@ After this, a dashboard for your bot will open. Give your bot a nice profile pic
 
 **Make sure to keep this token private, since anyone who has it can control (or "hack") your bot and potentially cause malicious damage. If you feel that your token has been leaked, click on `Regenerate` to invalidate the old one and create a new bot token.**
 
-![Discord Token](https://i.imgur.com/w8aR2bK.png)
+![Discord Token](https://i.imgur.com/5aEtFQx.png)
 
 ## 2.3. Enable Privileged Intents
 
-Enable both "Presence Intent" and "Server Members Intent" within the dashboard.
+Enable the "Presence Intent", "Server Members" and "Message content" intent within the dashboard.
 
-![Intents](https://i.imgur.com/OcZ8a43.png)
+![Intents](https://i.imgur.com/bcXccf5.png)
 
 ## 2.4. Get an invite link
 

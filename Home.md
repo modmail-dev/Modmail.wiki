@@ -1,3 +1,5 @@
+[![Stand With Ukraine](https://raw.githubusercontent.com/vshymanskyy/StandWithUkraine/main/banner2-direct.svg)](https://standwithukraine.pp.ua)
+
 # Modmail Wiki page2
 
 Welcome to the wiki page for Modmail. This wiki contains information about the project and is updated regularly. To discuss changes, please head over to our [Discord server](https://discord.gg/etJNHCQ).

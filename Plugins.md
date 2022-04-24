@@ -105,8 +105,8 @@ python3 -m pip install -r requirements.txt --user -q -q
 The bot dispatches custom events to aid plugin developers to extend Modmail functionality.
 
 Currently, we have these custom coroutines:
+- `Bot.format_channel_name(bot, author, exclude_channel=None, force_null=False)` can be overwritten for custom behaviour.
 - `on_plugins_ready()` which is dispatched when all the plugins are fully loaded and ready to be used.
-
 - `on_thread_initiate(thread, creator, category, initial_message)` which is dispatched at the beginning of setup process. It is recommended to use the other events instead.
 - `on_thread_create(thread)` which is dispatched when the thread is registered as a thread by Modmail (i.e., when channel topic is edited).
 - `on_thread_ready(thread, creator, category, initial_message)` which is dispatched when a thread channel is created and the `genesis_message` (info embed) is sent. It is recommended to use this event.

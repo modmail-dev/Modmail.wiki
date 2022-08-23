@@ -30,6 +30,9 @@ To add any of the plugins listed below, do `?plugins add plugin-name`, where `pl
     - [`Jerrie-Aries/modmail-plugins/embedmanager`](https://github.com/Jerrie-Aries/modmail-plugins/tree/master/embedmanager)
     - [`Jerrie-Aries/modmail-plugins/rolemanager`](https://github.com/Jerrie-Aries/modmail-plugins/tree/master/rolemanager)
 
+- **Nziie**: 
+  - [`Nzii3/modmail-plugins/raw-content`](https://github.com/Nzii3/modmail-plugins/tree/main/raw-content)
+
 ---
 
 **Beware**, this is a community project, all plugins listed above may or may not be safe, only add plugins from developers you trust!

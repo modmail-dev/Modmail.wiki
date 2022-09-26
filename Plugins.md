@@ -4,7 +4,7 @@ Visit the [Unofficial List of Plugins](https://github.com/kyb3r/modmail/wiki/Uno
 
 # Guidelines
 To get approved and officially verified, you need to ensure you follow these guidelines:
-- Supporting Python 3.7 (and above).
+- Supporting Python 3.8 (and above).
 - No malicious intent.
 - The plugin cannot be a feature pending to be added into [Modmail](https://github.com/kyb3r/modmail/issues). You can submit a PR to add it to the core Modmail.
 - Core Modmail still needs to 100% function.
@@ -30,8 +30,8 @@ class Hello(commands.Cog):
     async def say(self, ctx, *, message):
         await ctx.send(message)
 
-def setup(bot):
-    bot.add_cog(Hello(bot))
+async def setup(bot):
+    await bot.add_cog(Hello(bot))
 ```
 
 ## Folder Structure
@@ -50,7 +50,7 @@ root:
 
 The plugin will be loaded with something similar to
 ```py
-bot.load_extension('username.plugin_name.plugin_name')
+await bot.load_extension('username.plugin_name.plugin_name')
 ```
 
 To install a plugin that is not in the official registry, type:

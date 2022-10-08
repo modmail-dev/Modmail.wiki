@@ -7,6 +7,18 @@ If you want to update while hosting locally (not Heroku), simply type `git pull`
 
 Before you get started, you must [fork](https://github.com/kyb3r/modmail/fork) the repo first if you are using Heroku and want to update the bot. 
 
+## Syncing a fork branch from the web UI
+
+1. On GitHub, navigate to the main page of the forked repository that you want to sync with the upstream repository.
+2. Select the Sync fork dropdown.
+<img width="327" alt="sync-fork-dropdown" src="https://user-images.githubusercontent.com/70805800/194696934-5333af5d-165e-4873-b5b7-bd01f0461185.png">
+
+3. Then click Update branch.
+<img width="408" alt="update-branch-button" src="https://user-images.githubusercontent.com/70805800/194696947-68891d50-a624-4901-a03d-e49564852a23.png">
+
+
+If the changes from the upstream repository cause conflicts, GitHub will prompt you to create a pull request to resolve the conflicts.
+
 ## I want to enable automatic updates
 
 1. Create a GitHub account
